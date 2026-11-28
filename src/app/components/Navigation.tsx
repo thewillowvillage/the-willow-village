@@ -201,14 +201,14 @@ export function Navigation() {
                 href="tel:+923220277871"
                 className="hidden 2xl:flex items-center gap-1.5 text-[13px] font-medium text-gray-600 hover:text-[#4E6327] transition-colors whitespace-nowrap"
               >
-                <Phone className="w-4 h-4 text-[#67843A]" />
+                <Phone className="w-4 h-4 text-[#6FA83C]" />
                 +92 322 0277871
               </a>
 
               {/* CTA */}
               <Link
                 to="/admissions/apply"
-                className="hidden md:inline-block whitespace-nowrap rounded-full bg-[#4E6327] px-5 py-2.5 text-[13px] font-semibold text-white shadow-md shadow-[#4E6327]/20 transition-all hover:bg-[#42581F] hover:shadow-lg active:scale-95"
+                className="hidden md:inline-block whitespace-nowrap rounded-full bg-gradient-to-r from-[#6FA83C] to-[#4E6327] px-5 py-2.5 text-[13px] font-semibold text-white shadow-md shadow-[#4E6327]/20 transition-all hover:brightness-110 hover:shadow-lg hover:scale-105 active:scale-95"
               >
                 Apply Now
               </Link>
@@ -290,7 +290,7 @@ export function Navigation() {
               <div className="mt-5 pt-5 border-t border-[#E4DCC6] space-y-3">
                 <Link
                   to="/admissions/apply"
-                  className="block text-center rounded-full bg-[#4E6327] px-5 py-3 text-sm font-semibold text-white"
+                  className="block text-center rounded-full bg-gradient-to-r from-[#6FA83C] to-[#4E6327] px-5 py-3 text-sm font-semibold text-white shadow-md transition-all hover:brightness-110"
                 >
                   Apply Now
                 </Link>
@@ -298,13 +298,13 @@ export function Navigation() {
                   href="tel:+923220277871"
                   className="flex items-center justify-center gap-2 text-sm font-medium text-gray-700"
                 >
-                  <Phone className="w-4 h-4 text-[#67843A]" /> +92 322 0277871
+                  <Phone className="w-4 h-4 text-[#6FA83C]" /> +92 322 0277871
                 </a>
                 <a
                   href="mailto:thewillovillage@gmail.com"
                   className="flex items-center justify-center gap-2 text-sm font-medium text-gray-700"
                 >
-                  <Mail className="w-4 h-4 text-[#67843A]" /> thewillovillage@gmail.com
+                  <Mail className="w-4 h-4 text-[#6FA83C]" /> thewillovillage@gmail.com
                 </a>
               </div>
             </motion.div>

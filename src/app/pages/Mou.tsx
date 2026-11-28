@@ -33,7 +33,7 @@ export function Mou() {
             transition={{ duration: 0.7 }}
             className="max-w-2xl text-white"
           >
-            <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-[#D9A441]">A partnership with purpose</p>
+            <p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-[#F5A623]">A partnership with purpose</p>
             <h1 className="mb-5 text-4xl font-bold leading-tight sm:text-6xl">Building a stronger future for inclusive education</h1>
             <p className="max-w-xl text-lg leading-relaxed text-white/90 sm:text-xl">
               The Willow Village and Sohail University have joined hands through a Memorandum of Understanding to expand learning, training, and support opportunities for children and the people who care for them.
@@ -41,7 +41,7 @@ export function Mou() {
             <div className="mt-8 flex flex-wrap gap-4">
               <a
                 href="#collaboration"
-                className="inline-flex items-center gap-2 rounded-full bg-[#D9A441] px-6 py-3 font-bold text-[#2C3D1C] transition-transform hover:scale-105"
+                className="inline-flex items-center gap-2 rounded-full bg-[#F5A623] px-6 py-3 font-bold text-[#2C3D1C] transition-transform hover:scale-105"
               >
                 Explore the partnership <ArrowRight className="h-5 w-5" />
               </a>
@@ -69,7 +69,7 @@ export function Mou() {
             <p className="text-lg leading-relaxed text-gray-600">
               This collaboration brings together Sohail University&apos;s academic community and The Willow Village&apos;s hands-on experience in Montessori and therapeutic support. Together, we can turn shared knowledge into practical action.
             </p>
-            <div className="mt-8 flex items-center gap-4 border-l-4 border-[#D9A441] bg-[#F7F4EC] px-5 py-4">
+            <div className="mt-8 flex items-center gap-4 border-l-4 border-[#F5A623] bg-[#F7F4EC] px-5 py-4">
               <Clock className="h-6 w-6 shrink-0 text-[#A67C52]" />
               <p className="font-semibold text-[#42581F]">School timing: Monday to Friday, 9:00 AM to 9:00 PM</p>
             </div>
@@ -84,7 +84,7 @@ export function Mou() {
           >
             {collaborationPoints.map((point) => (
               <div key={point} className="border border-[#E4DCC6] bg-[#F7F4EC] p-5">
-                <CheckCircle2 className="mb-3 h-7 w-7 text-[#67843A]" />
+                <CheckCircle2 className="mb-3 h-7 w-7 text-[#6FA83C]" />
                 <p className="font-semibold leading-relaxed text-[#42581F]">{point}</p>
               </div>
             ))}
@@ -129,14 +129,14 @@ export function Mou() {
       <section className="bg-[#42581F] py-16 text-white sm:py-20">
         <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-12">
           <div className="max-w-2xl">
-            <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-[#D9A441]">Open doors, shared impact</p>
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-[#F5A623]">Open doors, shared impact</p>
             <h2 className="text-3xl font-bold sm:text-4xl">Want to collaborate with The Willow Village?</h2>
             <p className="mt-4 text-lg leading-relaxed text-white/85">
               We welcome universities, schools, therapists, organizations, and community groups who want to create meaningful opportunities for children and families.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-3">
-            <Link to="/contact" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-[#42581F] hover:bg-[#D9A441]">
+            <Link to="/contact" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-bold text-[#42581F] hover:bg-[#F5A623]">
               <Users className="h-5 w-5" /> Contact our team
             </Link>
             <a

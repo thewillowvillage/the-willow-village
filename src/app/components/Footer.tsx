@@ -4,6 +4,7 @@ import { Phone, Mail, MapPin, Clock, Heart, Leaf } from "lucide-react";
 export function Footer() {
   return (
     <footer className="bg-[#2C3D1C] text-white">
+      <div aria-hidden className="h-1.5 bg-gradient-to-r from-[#6FA83C] via-[#F5A623] to-[#EF7D5C]" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* About */}

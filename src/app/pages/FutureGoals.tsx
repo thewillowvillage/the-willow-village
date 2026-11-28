@@ -7,25 +7,25 @@ export function FutureGoals() {
       icon: TrendingUp,
       title: "Academic Growth at Individual Pace",
       description: "We aim to help every child achieve their personal academic potential through individualized learning plans",
-      color: "#67843A"
+      color: "#6FA83C"
     },
     {
       icon: Sparkles,
       title: "Confidence & Independence",
       description: "Develop self-confidence, independence, and decision-making skills from an early age",
-      color: "#7C9A52"
+      color: "#7FB069"
     },
     {
       icon: Heart,
       title: "Emotional & Social Development",
       description: "Help children build emotional regulation, positive behavior, communication skills, and social interaction abilities",
-      color: "#C08A5B"
+      color: "#EF7D5C"
     },
     {
       icon: GraduationCap,
       title: "Strong Foundation for Primary Education",
       description: "Prepare Montessori students for smooth transition into mainstream primary schooling",
-      color: "#D9A441"
+      color: "#F5A623"
     },
     {
       icon: Users,
@@ -37,7 +37,7 @@ export function FutureGoals() {
       icon: Lightbulb,
       title: "Life Skills Development",
       description: "Teach problem solving, responsibility, respect, and teamwork",
-      color: "#67843A"
+      color: "#6FA83C"
     }
   ];
 
@@ -106,7 +106,7 @@ export function FutureGoals() {
   return (
     <div className="pt-24 pb-16">
       {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white py-20">
+      <section className="bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -209,7 +209,7 @@ export function FutureGoals() {
                 viewport={{ once: true }}
                 className="bg-gradient-to-br from-white to-[#F7F4EC] rounded-2xl shadow-lg hover:shadow-xl transition-all border-2 border-[#E4DCC6] overflow-hidden hover:scale-105"
               >
-                <div className="bg-gradient-to-r from-[#67843A] to-[#4E6327] p-4 flex items-center justify-between">
+                <div className="bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient p-4 flex items-center justify-between">
                   <div className="flex items-center gap-3">
                     <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
                       <goal.icon className="w-6 h-6 text-white" />
@@ -237,7 +237,7 @@ export function FutureGoals() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border-4 border-[#67843A]"
+            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border-4 border-[#6FA83C]"
           >
             <div className="text-center max-w-3xl mx-auto">
               <div className="text-6xl mb-6">🌳</div>
@@ -278,7 +278,7 @@ export function FutureGoals() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-[#67843A] to-[#4E6327] text-white rounded-2xl shadow-lg hover:shadow-xl transition-all p-8 text-center hover:scale-105"
+                className="bg-gradient-to-br from-[#6FA83C] to-[#4E6327] text-white rounded-2xl shadow-lg hover:shadow-xl transition-all p-8 text-center hover:scale-105"
               >
                 <div className="text-6xl mb-4">{item.icon}</div>
                 <h3 className="text-xl font-bold mb-3">{item.title}</h3>
@@ -316,7 +316,7 @@ export function FutureGoals() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-16 bg-gradient-to-r from-[#67843A] to-[#7C9A52] text-white">
+      <section className="py-16 bg-gradient-to-r from-[#6FA83C] to-[#7FB069] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -333,13 +333,13 @@ export function FutureGoals() {
             <div className="flex flex-wrap justify-center gap-4">
               <a
                 href="/admissions"
-                className="bg-white text-[#67843A] px-10 py-4 rounded-full font-bold text-lg hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-white text-[#6FA83C] px-10 py-4 rounded-full font-bold text-lg hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Enroll Your Child
               </a>
               <a
                 href="/contact"
-                className="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#67843A] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#6FA83C] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Learn More
               </a>

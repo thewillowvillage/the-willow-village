@@ -57,7 +57,7 @@ export function OurPartners() {
 
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Our Partners</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">
           Trusted organizations and institutions we collaborate with to give every child the best possible care and education
@@ -82,7 +82,7 @@ export function OurPartners() {
                 .filter((p) => p.category === category)
                 .map((partner) => (
                   <div key={partner.name} className="bg-white rounded-2xl p-6 shadow-md border border-[#E4DCC6] hover:shadow-lg transition-shadow">
-                    <div className="w-12 h-12 rounded-full bg-[#67843A]/15 text-[#4E6327] font-bold flex items-center justify-center mb-4">
+                    <div className="w-12 h-12 rounded-full bg-[#6FA83C]/15 text-[#4E6327] font-bold flex items-center justify-center mb-4">
                       {partner.icon}
                     </div>
                     <h3 className="text-base font-bold text-[#4E6327] mb-1">{partner.name}</h3>
@@ -91,7 +91,7 @@ export function OurPartners() {
                     {((partner as any).instagram || (partner as any).facebook || (partner as any).whatsapp || (partner as any).email || (partner as any).location || (partner as any).link) && (
                       <div className="space-y-1.5 mt-2 border-t border-gray-100 pt-3">
                         {(partner as any).link && (
-                          <a href={(partner as any).link} className="flex items-center gap-2 text-xs text-[#4E6327] hover:text-[#67843A] font-bold">
+                          <a href={(partner as any).link} className="flex items-center gap-2 text-xs text-[#4E6327] hover:text-[#6FA83C] font-bold">
                             View MOU details →
                           </a>
                         )}
@@ -111,7 +111,7 @@ export function OurPartners() {
                           </a>
                         )}
                         {(partner as any).email && (
-                          <a href={`mailto:${(partner as any).email}`} className="flex items-center gap-2 text-xs text-[#4E6327] hover:text-[#67843A] font-medium">
+                          <a href={`mailto:${(partner as any).email}`} className="flex items-center gap-2 text-xs text-[#4E6327] hover:text-[#6FA83C] font-medium">
                             <span>Email:</span> {(partner as any).email}
                           </a>
                         )}
@@ -128,7 +128,7 @@ export function OurPartners() {
           </div>
         ))}
 
-        <div className="bg-[#67843A] rounded-2xl p-10 text-white text-center mt-6">
+        <div className="bg-[#6FA83C] rounded-2xl p-10 text-white text-center mt-6">
           <h2 className="text-3xl font-bold mb-3">Become a Partner</h2>
           <p className="text-white/90 mb-2 max-w-xl mx-auto leading-relaxed">
             Are you an organization, clinic, studio, or institution that shares our commitment to inclusive, compassionate education?

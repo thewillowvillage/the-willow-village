@@ -38,7 +38,7 @@ export function AboutUs() {
   return (
     <div className="pt-24 pb-16">
       {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white py-20">
+      <section className="bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -65,8 +65,8 @@ export function AboutUs() {
               viewport={{ once: true }}
             >
               <div className="flex items-center gap-4 mb-6">
-                <div className="w-16 h-16 bg-[#67843A]/20 rounded-full flex items-center justify-center">
-                  <Eye className="w-8 h-8 text-[#67843A]" />
+                <div className="w-16 h-16 bg-[#6FA83C]/20 rounded-full flex items-center justify-center">
+                  <Eye className="w-8 h-8 text-[#6FA83C]" />
                 </div>
                 <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327]">Our Vision</h2>
               </div>
@@ -116,8 +116,8 @@ export function AboutUs() {
               className="order-1 lg:order-2"
             >
               <div className="flex items-center gap-4 mb-6">
-                <div className="w-16 h-16 bg-[#7C9A52]/20 rounded-full flex items-center justify-center">
-                  <Target className="w-8 h-8 text-[#7C9A52]" />
+                <div className="w-16 h-16 bg-[#7FB069]/20 rounded-full flex items-center justify-center">
+                  <Target className="w-8 h-8 text-[#7FB069]" />
                 </div>
                 <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327]">Our Mission</h2>
               </div>
@@ -126,15 +126,15 @@ export function AboutUs() {
               </p>
               <div className="space-y-3">
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-6 h-6 text-[#67843A] mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-[#6FA83C] mt-1 flex-shrink-0" />
                   <p className="text-gray-700">Foster independence and confidence in every child</p>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-6 h-6 text-[#67843A] mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-[#6FA83C] mt-1 flex-shrink-0" />
                   <p className="text-gray-700">Provide individualized learning plans for diverse needs</p>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-6 h-6 text-[#67843A] mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-[#6FA83C] mt-1 flex-shrink-0" />
                   <p className="text-gray-700">Create a supportive community for families and children</p>
                 </div>
               </div>
@@ -171,8 +171,8 @@ export function AboutUs() {
                 viewport={{ once: true }}
                 className="bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] hover:scale-105"
               >
-                <div className="w-14 h-14 bg-[#67843A]/20 rounded-full flex items-center justify-center mb-4">
-                  <item.icon className="w-7 h-7 text-[#67843A]" />
+                <div className="w-14 h-14 bg-[#6FA83C]/20 rounded-full flex items-center justify-center mb-4">
+                  <item.icon className="w-7 h-7 text-[#6FA83C]" />
                 </div>
                 <h3 className="text-xl font-bold text-[#4E6327] mb-3">{item.title}</h3>
                 <p className="text-gray-600 leading-relaxed">{item.description}</p>
@@ -183,7 +183,7 @@ export function AboutUs() {
       </section>
 
       {/* Trust & Confidentiality */}
-      <section className="py-16 bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white">
+      <section className="py-16 bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

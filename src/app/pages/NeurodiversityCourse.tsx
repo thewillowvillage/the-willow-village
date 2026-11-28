@@ -38,33 +38,33 @@ const carouselSlides = [
 ];
 
 const modules = [
-  { title: "Behaviour Therapy (BT)", teacher: "Ms. Amna Qamar" },
-  { title: "Speech Therapy (ST)", teacher: "Syed Naushad" },
-  { title: "Occupational Therapy (OT)", teacher: "Dr. Maliha Sajid" },
-  { title: "Remedial Therapy (RT)", teacher: "Ms. Urooj Anees" },
+  { title: "Behaviour Therapy (BT)", teacher: "Ms. Amna Qamar", color: "#EF7D5C" },
+  { title: "Speech Therapy (ST)", teacher: "Syed Naushad", color: "#45A5C9" },
+  { title: "Occupational Therapy (OT)", teacher: "Dr. Maliha Sajid", color: "#2FB3A3" },
+  { title: "Remedial Therapy (RT)", teacher: "Ms. Urooj Anees", color: "#F5A623" },
 ];
 
 export function NeurodiversityCourse() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
-        <h1 className="text-4xl sm:text-5xl font-bold mb-3">Understanding Neurodiversity</h1>
-        <p className="text-white/90 text-lg max-w-2xl mx-auto">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
+        <h1 className="hero-text-in text-4xl sm:text-5xl font-bold mb-3">Understanding Neurodiversity</h1>
+        <p className="hero-text-in hero-text-in-d2 text-white/90 text-lg max-w-2xl mx-auto">
           A Learning Journey for Parents, Teachers &amp; Caregivers
         </p>
       </div>
 
       <div className="max-w-4xl mx-auto px-4 py-14 space-y-8">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
-          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6] text-center">
+          <div className="card-lift bg-white rounded-3xl p-6 shadow-lg border border-t-4 border-[#E4DCC6] text-center" style={{ borderTopColor: "#F5A623" }}>
             <h3 className="font-bold text-[#4E6327] text-base mb-2">Course Dates</h3>
             <p className="text-lg font-bold text-[#A67C52]">5 December 2026 – 3 January 2027</p>
           </div>
-          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6] text-center">
+          <div className="card-lift bg-white rounded-3xl p-6 shadow-lg border border-t-4 border-[#E4DCC6] text-center" style={{ borderTopColor: "#EF7D5C" }}>
             <h3 className="font-bold text-[#4E6327] text-base mb-2">Course Fee</h3>
             <p className="text-lg font-bold text-[#A67C52]">PKR 20,000</p>
           </div>
-          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6] text-center">
+          <div className="card-lift bg-white rounded-3xl p-6 shadow-lg border border-t-4 border-[#E4DCC6] text-center" style={{ borderTopColor: "#45A5C9" }}>
             <h3 className="font-bold text-[#4E6327] text-base mb-2">Registration Closes</h3>
             <p className="text-lg font-bold text-[#A67C52]">Saturday, 28 November 2026</p>
           </div>
@@ -97,12 +97,17 @@ export function NeurodiversityCourse() {
         <div className="bg-white rounded-3xl p-8 shadow-lg border border-[#E4DCC6]">
           <h2 className="text-2xl font-bold text-[#4E6327] mb-4">Who Is This Course For?</h2>
           <div className="flex flex-wrap gap-3 mb-6">
-            {["Parents", "Teachers", "Caregivers"].map((who) => (
+            {[
+              { label: "Parents", color: "#6FA83C" },
+              { label: "Teachers", color: "#EF7D5C" },
+              { label: "Caregivers", color: "#45A5C9" },
+            ].map((who) => (
               <span
-                key={who}
-                className="bg-[#67843A] text-white font-semibold px-6 py-2.5 rounded-full text-sm"
+                key={who.label}
+                className="text-white font-semibold px-6 py-2.5 rounded-full text-sm shadow-md transition-transform hover:scale-105"
+                style={{ backgroundColor: who.color }}
               >
-                {who}
+                {who.label}
               </span>
             ))}
           </div>
@@ -119,7 +124,8 @@ export function NeurodiversityCourse() {
             {modules.map((module) => (
               <div
                 key={module.title}
-                className="bg-[#F7F4EC] rounded-2xl p-6 border border-[#E4DCC6] text-center"
+                className="card-lift bg-[#F7F4EC] rounded-2xl p-6 border border-t-4 border-[#E4DCC6] text-center shadow-sm hover:shadow-md"
+                style={{ borderTopColor: module.color }}
               >
                 <h3 className="font-bold text-[#4E6327] text-base mb-2">{module.title}</h3>
                 <p className="text-lg font-bold text-[#A67C52]">{module.teacher}</p>
@@ -173,18 +179,22 @@ export function NeurodiversityCourse() {
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {carouselSlides.map((slide) => (
-              <img
+              <div
                 key={slide.src}
-                src={slide.src}
-                alt={slide.alt}
-                loading="lazy"
-                className="w-full h-auto rounded-xl border border-[#E4DCC6] shadow-md hover:shadow-xl transition-shadow"
-              />
+                className="img-zoom rounded-xl border border-[#E4DCC6] shadow-md hover:shadow-xl transition-shadow"
+              >
+                <img
+                  src={slide.src}
+                  alt={slide.alt}
+                  loading="lazy"
+                  className="w-full h-auto block"
+                />
+              </div>
             ))}
           </div>
         </div>
 
-        <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] rounded-3xl p-8 shadow-lg text-center">
+        <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient rounded-3xl p-8 shadow-lg text-center">
           <h2 className="text-2xl font-bold text-white mb-4">Register Now</h2>
           <p className="text-white/85 text-sm leading-relaxed mb-6 max-w-xl mx-auto">
             Registration closes Saturday, 28 November 2026. Fill in the registration form to book
@@ -197,7 +207,7 @@ export function NeurodiversityCourse() {
             href="https://docs.google.com/forms/d/e/1FAIpQLSf-1KE_KtVZTSEV-jnqyURHjOg1N2hVWZ_OHwzuqRnaLyGljQ/viewform"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-white text-[#4E6327] font-semibold px-10 py-3.5 rounded-full shadow-md hover:bg-[#F1E7CE] transition-colors text-base mb-8"
+            className="inline-block bg-white text-[#4E6327] font-semibold px-10 py-3.5 rounded-full shadow-md hover:bg-[#F1E7CE] transition-all hover:scale-105 text-base mb-8"
           >
             Register Now
           </a>

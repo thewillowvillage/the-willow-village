@@ -88,31 +88,31 @@ const features = [
     icon: Heart,
     title: "Safe & Nurturing Environment",
     description: "A peaceful, inclusive space where every child feels valued and protected",
-    color: "#67843A"
+    color: "#EF7D5C"
   },
   {
     icon: Users,
     title: "Individual Attention",
     description: "Small class sizes ensure personalized care and focused learning",
-    color: "#A67C52"
+    color: "#45A5C9"
   },
   {
     icon: Award,
     title: "Professional Support",
     description: "Trained Montessori teachers and special education professionals",
-    color: "#D9A441"
+    color: "#F5A623"
   },
   {
     icon: Sparkles,
     title: "Small Class Size",
     description: "Limited seats for quality education and meaningful interactions",
-    color: "#7C9A52"
+    color: "#7FB069"
   },
   {
     icon: Brain,
     title: "Therapy / Support Sessions",
     description: "Specialized programs including speech, occupational, and behavioral therapy",
-    color: "#C08A5B"
+    color: "#2FB3A3"
   },
 ];
 
@@ -121,7 +121,7 @@ const signaturePrograms = [
     icon: School,
     title: "Care Bridge Initiative",
     description: "We collaborate with mainstream schools to make classrooms more inclusive for children with special needs.",
-    color: "#67843A",
+    color: "#6FA83C",
     points: [
       "Teacher guidance for inclusive classroom strategies",
       "Parent meetings to build practical home-school support",
@@ -134,7 +134,7 @@ const signaturePrograms = [
     icon: Ribbon,
     title: "Aanchal Circle",
     description: "Inspired by a mother's protective care, this circle gives mothers a safe space for emotional support and mental health.",
-    color: "#A67C52",
+    color: "#D96C7B",
     points: [
       "Support circles for mothers and caregivers",
       "Mental health guidance in a warm, private environment",
@@ -147,7 +147,7 @@ const signaturePrograms = [
     icon: HandHeart,
     title: "Together We Care",
     description: "Our community service program provides free workshops and camps for parents who want to support and empower their children.",
-    color: "#7C9A52",
+    color: "#2FB3A3",
     points: [
       "Free parent workshops and awareness camps",
       "Guidance on child development and behavior support",
@@ -172,22 +172,26 @@ const afterSchoolTherapies = [
   {
     icon: Brain,
     title: "Behavioral Therapy",
-    description: "Support for attention, emotional regulation, behavior routines, social skills, and confidence."
+    description: "Support for attention, emotional regulation, behavior routines, social skills, and confidence.",
+    color: "#EF7D5C"
   },
   {
     icon: BookOpen,
     title: "Remedial Therapy",
-    description: "Academic support for reading, writing, concepts, learning gaps, and school readiness."
+    description: "Academic support for reading, writing, concepts, learning gaps, and school readiness.",
+    color: "#F5A623"
   },
   {
     icon: Users,
     title: "Physio Support",
-    description: "Movement-based support that helps children improve strength, posture, balance, and coordination."
+    description: "Movement-based support that helps children improve strength, posture, balance, and coordination.",
+    color: "#45A5C9"
   },
   {
     icon: Heart,
     title: "Speech Therapy",
-    description: "Language, communication, articulation, expression, and confidence-building support."
+    description: "Language, communication, articulation, expression, and confidence-building support.",
+    color: "#2FB3A3"
   }
 ];
 
@@ -233,25 +237,32 @@ export function Home() {
     ))}
   </Slider>
 
+  {/* Decorative floating colour shapes over the hero photos */}
+  <div aria-hidden className="pointer-events-none absolute inset-0 z-[5] overflow-hidden">
+    <div className="animate-float absolute -top-10 right-[12%] h-40 w-40 rounded-full bg-[#F5A623]/30 blur-2xl" />
+    <div className="animate-float-slow absolute bottom-6 right-[30%] h-28 w-28 rounded-full bg-[#2FB3A3]/35 blur-2xl" />
+    <div className="animate-float absolute top-1/3 left-[45%] h-20 w-20 rounded-full bg-[#EF7D5C]/25 blur-xl" style={{ animationDelay: "1.2s" }} />
+  </div>
+
   <div className="absolute inset-0 z-10 flex items-center">
     <div className="w-full px-5 sm:px-8 lg:px-16">
-      <div className="max-w-xl">
-        <h1 className="text-2xl sm:text-4xl lg:text-6xl font-bold text-white mb-3">
+      <div className="max-w-xl" key={activeSlide}>
+        <h1 className="hero-text-in text-2xl sm:text-4xl lg:text-6xl font-bold text-white mb-3">
           {currentSlide.title}
         </h1>
 
-        <p className="text-base sm:text-xl lg:text-2xl text-[#F1E7CE] mb-3 font-bold italic">
+        <p className="hero-text-in hero-text-in-d1 text-base sm:text-xl lg:text-2xl text-[#F1E7CE] mb-3 font-bold italic">
           {currentSlide.subtitle}
         </p>
 
-        <p className="text-sm sm:text-lg text-white mb-5">
+        <p className="hero-text-in hero-text-in-d2 text-sm sm:text-lg text-white mb-5">
           {currentSlide.description}
         </p>
 
-        <div className="flex flex-nowrap gap-2 sm:gap-3">
+        <div className="hero-text-in hero-text-in-d3 flex flex-nowrap gap-2 sm:gap-3">
           <Link
             to={currentSlide.primaryLink}
-            className="inline-block whitespace-nowrap rounded-full bg-[#67843A] px-3 py-3 text-xs font-semibold text-white sm:px-8 sm:py-4 sm:text-base"
+            className="inline-block whitespace-nowrap rounded-full bg-gradient-to-r from-[#6FA83C] to-[#2FB3A3] px-3 py-3 text-xs font-semibold text-white shadow-lg transition-all hover:scale-105 hover:shadow-xl sm:px-8 sm:py-4 sm:text-base"
           >
             {currentSlide.primaryButton}
           </Link>
@@ -300,15 +311,15 @@ export function Home() {
         <img src="/ceo-urooj.jpeg" alt="Urooj Shahzad" style={{width: '100%', height: '100%', minHeight: '400px', objectFit: 'cover', objectPosition: 'top'}} />
       </div>
       <div style={{flex: '1', minWidth: '300px', padding: '40px'}}>
-        <p style={{fontSize: '80px', color: '#67843A', opacity: 0.3, lineHeight: 1, marginBottom: '10px'}}>"</p>
+        <p style={{fontSize: '80px', color: '#6FA83C', opacity: 0.3, lineHeight: 1, marginBottom: '10px'}}>"</p>
         <p style={{color: '#555', lineHeight: '1.8', marginBottom: '20px'}}>I am committed to creating a community where differences are celebrated, kindness is lived every day, and every child truly belongs. Inclusion is not just my mission — it is my heart.</p>
-        <div style={{borderLeft: '4px solid #67843A', paddingLeft: '16px', marginBottom: '20px', background: '#F7F4EC', padding: '16px', borderRadius: '0 12px 12px 0'}}>
+        <div style={{borderLeft: '4px solid #6FA83C', paddingLeft: '16px', marginBottom: '20px', background: '#F7F4EC', padding: '16px', borderRadius: '0 12px 12px 0'}}>
           <p style={{color: '#4E6327', fontWeight: 'bold', textAlign: 'right', direction: 'rtl', fontSize: '18px'}}>"ہر بچہ ایک روشنی ہے، بس اُسے چمکنے کا موقع چاہیے۔"</p>
           <p style={{color: '#888', fontSize: '13px', fontStyle: 'italic', marginTop: '8px'}}>"Every child is a light — they just need the chance to shine."</p>
         </div>
         <p style={{color: '#555', lineHeight: '1.8', marginBottom: '24px'}}>Together, we are building a place where every child can shine. 🌿</p>
         <div style={{borderTop: '1px solid #E4DCC6', paddingTop: '16px', display: 'flex', alignItems: 'center', gap: '12px'}}>
-          <div style={{width: '48px', height: '48px', background: '#67843A', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 'bold', fontSize: '18px'}}>U</div>
+          <div style={{width: '48px', height: '48px', background: '#6FA83C', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 'bold', fontSize: '18px'}}>U</div>
           <div>
             <p style={{fontWeight: 'bold', color: '#4E6327'}}>Urooj Shahzad</p>
             <p style={{fontSize: '13px', color: '#A67C52'}}>CEO & Founder, The Willow Village</p>
@@ -329,7 +340,7 @@ export function Home() {
     </div>
 
     <div className="mb-8 text-center">
-      <Link to="/courses/neurodiversity" className="inline-block bg-[#67843A] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#4E6327] transition-colors">
+      <Link to="/courses/neurodiversity" className="inline-block bg-[#6FA83C] text-white font-semibold px-8 py-3 rounded-full shadow-md hover:bg-[#4E6327] transition-all hover:scale-105">
         🧠 Understanding Neurodiversity Course — Registration Open, Register Now →
       </Link>
     </div>
@@ -340,7 +351,7 @@ export function Home() {
           <div key={index} className="px-3">
             <motion.div 
               whileHover={{ y: -10 }}
-              className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 transition-shadow hover:shadow-xl"
+              className="img-zoom card-lift bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 transition-shadow hover:shadow-xl"
             >
               <img 
   src={src} 
@@ -377,7 +388,7 @@ export function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] hover:scale-105"
+                className="card-lift bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] hover:scale-105"
               >
                 <div
                   className="w-16 h-16 rounded-full flex items-center justify-center mb-4"
@@ -491,10 +502,13 @@ export function Home() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="bg-[#F7F4EC] rounded-2xl p-6 border border-[#E4DCC6] shadow-md hover:shadow-lg transition-shadow"
+                  className="card-lift bg-[#F7F4EC] rounded-2xl p-6 border border-[#E4DCC6] shadow-md hover:shadow-lg transition-shadow"
                 >
-                  <div className="w-14 h-14 bg-[#67843A]/15 rounded-full flex items-center justify-center mb-4">
-                    <therapy.icon className="w-7 h-7 text-[#67843A]" />
+                  <div
+                    className="w-14 h-14 rounded-full flex items-center justify-center mb-4"
+                    style={{ backgroundColor: `${therapy.color}20` }}
+                  >
+                    <therapy.icon className="w-7 h-7" style={{ color: therapy.color }} />
                   </div>
                   <h3 className="text-xl font-bold text-[#4E6327] mb-3">{therapy.title}</h3>
                   <p className="text-gray-700 leading-relaxed">{therapy.description}</p>
@@ -513,7 +527,7 @@ export function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-gradient-to-r from-[#4E6327] via-[#67843A] to-[#A67C52] rounded-3xl p-8 md:p-12 text-white shadow-2xl"
+            className="bg-gradient-to-r from-[#4E6327] via-[#2FB3A3] to-[#6FA83C] animated-gradient rounded-3xl p-8 md:p-12 text-white shadow-2xl"
           >
             <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-8 items-center">
               <div>
@@ -534,7 +548,7 @@ export function Home() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {internshipHighlights.map((item) => (
                     <div key={item} className="flex items-start gap-3 bg-[#F7F4EC] rounded-xl p-4">
-                      <BadgeCheck className="w-5 h-5 text-[#67843A] mt-1 flex-shrink-0" />
+                      <BadgeCheck className="w-5 h-5 text-[#6FA83C] mt-1 flex-shrink-0" />
                       <span>{item}</span>
                     </div>
                   ))}
@@ -543,7 +557,7 @@ export function Home() {
                   href={whatsappInternshipLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-block bg-[#67843A] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all"
+                  className="mt-6 inline-block bg-[#6FA83C] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all"
                 >
                   Apply for Internship
                 </a>
@@ -553,7 +567,7 @@ export function Home() {
         </div>
       </section>
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white">
+      <section className="py-20 bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -570,13 +584,13 @@ export function Home() {
             <div className="flex flex-wrap justify-center gap-4">
               <Link
                 to="/admissions"
-                className="bg-white text-[#67843A] px-10 py-4 rounded-full font-bold text-lg hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-white text-[#6FA83C] px-10 py-4 rounded-full font-bold text-lg hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Enroll Today
               </Link>
               <Link
                 to="/contact"
-                className="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#67843A] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#6FA83C] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Schedule Visit
               </Link>

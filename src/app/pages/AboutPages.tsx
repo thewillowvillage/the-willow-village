@@ -3,7 +3,7 @@ import { BadgeCheck, CalendarHeart, HandHeart, Images, Megaphone, Users } from "
 export function OurStory() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Our Story</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">How a dream to serve every child became The Willow Village</p>
       </div>
@@ -30,13 +30,13 @@ export function OurStory() {
               { year: "2026 FEB", event: "Partnered with national organizations for inclusive education" },
             ].map((item) => (
               <div key={item.year} className="flex gap-4 items-start">
-                <div className="w-16 shrink-0 bg-[#67843A] text-white text-sm font-bold rounded-full px-2 py-1 text-center">{item.year}</div>
+                <div className="w-16 shrink-0 bg-[#6FA83C] text-white text-sm font-bold rounded-full px-2 py-1 text-center">{item.year}</div>
                 <p className="text-gray-700 pt-1">{item.event}</p>
               </div>
             ))}
           </div>
         </div>
-        <div className="bg-[#67843A] rounded-2xl p-8 text-white text-center">
+        <div className="bg-[#6FA83C] rounded-2xl p-8 text-white text-center">
           <p className="text-2xl font-bold italic mb-2">"Where Learning Meets Individual Care."</p>
           <p className="text-white/80">— The Willow Village</p>
         </div>
@@ -59,7 +59,7 @@ export function OurTeam() {
   ];
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Our Team</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">Passionate professionals dedicated to every child's growth</p>
       </div>
@@ -83,7 +83,7 @@ export function OurTeam() {
         <div className="mt-14 bg-[#E4DCC6] rounded-2xl p-8 text-center">
           <h2 className="text-2xl font-bold text-[#4E6327] mb-2">Join Our Team</h2>
           <p className="text-gray-600 mb-5">We're always looking for passionate educators and therapists to join The Willow Village family.</p>
-          <a href="/contact" className="inline-block bg-[#67843A] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#4E6327] transition-colors">Get in Touch</a>
+          <a href="/contact" className="inline-block bg-[#6FA83C] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#4E6327] transition-colors">Get in Touch</a>
         </div>
       </div>
     </div>
@@ -93,21 +93,21 @@ export function OurTeam() {
 export function OurMission() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Our Mission</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">The values and vision that drive everything we do</p>
       </div>
       <div className="max-w-4xl mx-auto px-4 py-14 space-y-8">
         <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E4DCC6]">
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-10 h-10 bg-[#67843A] rounded-full flex items-center justify-center text-white text-lg">🎯</div>
+            <div className="w-10 h-10 bg-[#6FA83C] rounded-full flex items-center justify-center text-white text-lg">🎯</div>
             <h2 className="text-2xl font-bold text-[#4E6327]">Our Mission</h2>
           </div>
           <p className="text-gray-700 leading-relaxed">To provide every child with a safe, inclusive, and stimulating learning environment that celebrates their individuality, nurtures their strengths, and empowers them to become independent, confident thinkers — regardless of their learning needs or abilities.</p>
         </div>
         <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E4DCC6]">
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-10 h-10 bg-[#67843A] rounded-full flex items-center justify-center text-white text-lg">🌱</div>
+            <div className="w-10 h-10 bg-[#6FA83C] rounded-full flex items-center justify-center text-white text-lg">🌱</div>
             <h2 className="text-2xl font-bold text-[#4E6327]">Our Vision</h2>
           </div>
           <p className="text-gray-700 leading-relaxed">A Pakistan where every child — regardless of ability, background, or learning style — has access to quality, compassionate education and the therapeutic support they need to reach their full potential and contribute meaningfully to society.</p>
@@ -133,7 +133,7 @@ export function OurMission() {
             ))}
           </div>
         </div>
-        <div className="bg-[#67843A] rounded-2xl p-8 text-white">
+        <div className="bg-[#6FA83C] rounded-2xl p-8 text-white">
           <h2 className="text-2xl font-bold mb-4">Our Approach</h2>
           <p className="text-white/90 leading-relaxed">We combine the proven Montessori philosophy with modern therapeutic practices to create a truly holistic learning experience. Every child who walks through our doors receives an individualized plan, a caring team, and a community that roots for their success — every single day.</p>
         </div>
@@ -177,7 +177,7 @@ export function CommunityService() {
 
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <HandHeart className="w-14 h-14 mx-auto mb-4" />
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Community Service</h1>
         <p className="text-white/90 text-lg max-w-3xl mx-auto">
@@ -196,14 +196,14 @@ export function CommunityService() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E4DCC6]">
-            <div className="w-12 h-12 bg-[#67843A]/15 rounded-full flex items-center justify-center mb-5">
-              <CalendarHeart className="w-7 h-7 text-[#67843A]" />
+            <div className="w-12 h-12 bg-[#6FA83C]/15 rounded-full flex items-center justify-center mb-5">
+              <CalendarHeart className="w-7 h-7 text-[#6FA83C]" />
             </div>
             <h2 className="text-2xl font-bold text-[#4E6327] mb-5">Workshops Conducted at The Willow Village</h2>
             <ul className="space-y-4">
               {workshops.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-gray-700">
-                  <BadgeCheck className="w-5 h-5 text-[#67843A] mt-1 flex-shrink-0" />
+                  <BadgeCheck className="w-5 h-5 text-[#6FA83C] mt-1 flex-shrink-0" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -229,8 +229,8 @@ export function CommunityService() {
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-md border border-[#E4DCC6]">
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-8">
             <div>
-              <div className="w-12 h-12 bg-[#67843A]/15 rounded-full flex items-center justify-center mb-5">
-                <Megaphone className="w-7 h-7 text-[#67843A]" />
+              <div className="w-12 h-12 bg-[#6FA83C]/15 rounded-full flex items-center justify-center mb-5">
+                <Megaphone className="w-7 h-7 text-[#6FA83C]" />
               </div>
               <p className="uppercase tracking-[0.18em] text-sm text-[#A67C52] font-bold mb-3">Conducted Workshop</p>
               <h2 className="text-3xl font-bold text-[#4E6327] mb-3">Autism Awareness and Inclusive Workshop</h2>
@@ -253,7 +253,7 @@ export function CommunityService() {
               "Practical strategies for daily care"
             ].map((item) => (
               <div key={item} className="flex items-start gap-3 bg-[#F7F4EC] rounded-xl p-4">
-                <BadgeCheck className="w-5 h-5 text-[#67843A] mt-1 flex-shrink-0" />
+                <BadgeCheck className="w-5 h-5 text-[#6FA83C] mt-1 flex-shrink-0" />
                 <span className="text-gray-700">{item}</span>
               </div>
             ))}
@@ -286,8 +286,8 @@ export function CommunityService() {
 
         <section className="bg-white rounded-2xl p-6 md:p-8 shadow-md border border-[#E4DCC6]">
           <div className="flex items-center gap-4 mb-6">
-            <div className="w-12 h-12 bg-[#67843A]/15 rounded-full flex items-center justify-center">
-              <CalendarHeart className="w-7 h-7 text-[#67843A]" />
+            <div className="w-12 h-12 bg-[#6FA83C]/15 rounded-full flex items-center justify-center">
+              <CalendarHeart className="w-7 h-7 text-[#6FA83C]" />
             </div>
             <div>
               <p className="uppercase tracking-[0.18em] text-sm text-[#A67C52] font-bold mb-1">Workshop Images</p>
@@ -308,7 +308,7 @@ export function CommunityService() {
           </div>
         </section>
 
-        <div className="bg-[#67843A] rounded-2xl p-8 text-white text-center">
+        <div className="bg-[#6FA83C] rounded-2xl p-8 text-white text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Empowering Families Through Support and Guidance</h2>
           <p className="text-white/90 max-w-3xl mx-auto">
             Free workshops, camps, and guidance sessions help families understand, support, and empower their children.

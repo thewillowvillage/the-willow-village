@@ -3,7 +3,7 @@ export function Admissions() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
       {/* Hero */}
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Admissions</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">
           Begin your child's journey at The Willow Village
@@ -15,7 +15,7 @@ export function Admissions() {
         {/* ── Both Banners Side by Side ── */}
         <section>
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-1 h-8 bg-[#67843A] rounded-full" />
+            <div className="w-1 h-8 bg-[#6FA83C] rounded-full" />
             <h2 className="text-3xl font-bold text-[#4E6327]">Admissions Open</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -27,7 +27,7 @@ export function Admissions() {
             </div>
           </div>
           <div className="mt-6 text-center">
-            <a href="/admissions/apply" className="inline-block bg-[#67843A] text-white font-semibold px-10 py-3 rounded-full hover:bg-[#4E6327] transition-colors text-base">
+            <a href="/admissions/apply" className="inline-block bg-[#6FA83C] text-white font-semibold px-10 py-3 rounded-full hover:bg-[#4E6327] transition-colors text-base">
               Apply Now →
             </a>
           </div>
@@ -36,7 +36,7 @@ export function Admissions() {
         {/* ── Montessori Admission Section ── */}
         <section>
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-1 h-8 bg-[#67843A] rounded-full" />
+            <div className="w-1 h-8 bg-[#6FA83C] rounded-full" />
             <h2 className="text-3xl font-bold text-[#4E6327]">Montessori Admission</h2>
           </div>
 
@@ -84,7 +84,7 @@ export function Admissions() {
 
               <a
                 href="/admissions/apply"
-                className="block text-center bg-[#67843A] text-white font-semibold py-3 px-8 rounded-full hover:bg-[#4E6327] transition-colors text-base"
+                className="block text-center bg-[#6FA83C] text-white font-semibold py-3 px-8 rounded-full hover:bg-[#4E6327] transition-colors text-base"
               >
                 Apply for Montessori
               </a>
@@ -95,7 +95,7 @@ export function Admissions() {
         {/* ── Admissions Overview ── */}
         <section>
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-1 h-8 bg-[#67843A] rounded-full" />
+            <div className="w-1 h-8 bg-[#6FA83C] rounded-full" />
             <h2 className="text-3xl font-bold text-[#4E6327]">Admissions Overview</h2>
           </div>
 
@@ -111,7 +111,7 @@ export function Admissions() {
                 <h3 className="text-lg font-bold text-[#4E6327] mb-1">{item.title}</h3>
                 <span className="inline-block bg-[#E4DCC6] text-[#4E6327] text-xs font-semibold px-3 py-0.5 rounded-full mb-3">{item.age}</span>
                 <p className="text-gray-600 text-sm leading-relaxed mb-4">{item.desc}</p>
-                <a href={item.link} className="text-[#67843A] text-sm font-semibold hover:underline">Apply Now →</a>
+                <a href={item.link} className="text-[#6FA83C] text-sm font-semibold hover:underline">Apply Now →</a>
               </div>
             ))}
           </div>
@@ -127,7 +127,7 @@ export function Admissions() {
             <a
               key={item.label}
               href={item.link}
-              className="bg-[#67843A] text-white text-center font-semibold py-4 rounded-2xl hover:bg-[#4E6327] transition-colors text-sm"
+              className="bg-[#6FA83C] text-white text-center font-semibold py-4 rounded-2xl hover:bg-[#4E6327] transition-colors text-sm"
             >
               {item.label}
             </a>

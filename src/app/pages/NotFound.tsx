@@ -11,7 +11,7 @@ export function NotFound() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h1 className="text-9xl font-bold text-[#67843A] mb-4">404</h1>
+          <h1 className="text-9xl font-bold text-[#6FA83C] mb-4">404</h1>
           <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-6">
             Page Not Found
           </h2>
@@ -21,14 +21,14 @@ export function NotFound() {
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               to="/"
-              className="bg-[#67843A] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#4E6327] transition-all shadow-lg hover:shadow-xl flex items-center gap-2"
+              className="bg-[#6FA83C] text-white px-8 py-4 rounded-full font-semibold hover:bg-[#4E6327] transition-all shadow-lg hover:shadow-xl flex items-center gap-2"
             >
               <Home className="w-5 h-5" />
               Go to Home
             </Link>
             <button
               onClick={() => window.history.back()}
-              className="bg-white text-[#67843A] border-2 border-[#67843A] px-8 py-4 rounded-full font-semibold hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl flex items-center gap-2"
+              className="bg-white text-[#6FA83C] border-2 border-[#6FA83C] px-8 py-4 rounded-full font-semibold hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl flex items-center gap-2"
             >
               <ArrowLeft className="w-5 h-5" />
               Go Back

@@ -19,7 +19,7 @@ export function ApplyNow() {
 
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Apply Now</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">
           Take the first step toward your child's brighter future
@@ -46,7 +46,7 @@ export function ApplyNow() {
               </div>
               <button
                 onClick={() => setSubmitted(false)}
-                className="bg-[#67843A] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#4E6327] transition-colors"
+                className="bg-[#6FA83C] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#4E6327] transition-colors"
               >
                 Submit Another Application
               </button>
@@ -67,15 +67,15 @@ export function ApplyNow() {
                   <h3 className="font-bold text-[#4E6327] text-sm uppercase tracking-wide">Child Information</h3>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Child's Full Name *</label>
-                    <input name="child_name" type="text" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]" placeholder="Enter child's full name" />
+                    <input name="child_name" type="text" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]" placeholder="Enter child's full name" />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Date of Birth *</label>
-                    <input name="date_of_birth" type="date" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]" />
+                    <input name="date_of_birth" type="date" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]" />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Gender</label>
-                    <select name="gender" className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]">
+                    <select name="gender" className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]">
                       <option value="">Select gender</option>
                       <option>Male</option>
                       <option>Female</option>
@@ -88,19 +88,19 @@ export function ApplyNow() {
                   <h3 className="font-bold text-[#4E6327] text-sm uppercase tracking-wide">Parent / Guardian Information</h3>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Parent / Guardian Name *</label>
-                    <input name="parent_name" type="text" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]" placeholder="Enter full name" />
+                    <input name="parent_name" type="text" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]" placeholder="Enter full name" />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Contact Number *</label>
-                    <input name="phone" type="tel" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]" placeholder="e.g. 0312 1234567" />
+                    <input name="phone" type="tel" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]" placeholder="e.g. 0312 1234567" />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Email Address *</label>
-                    <input name="email" type="email" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]" placeholder="example@email.com" />
+                    <input name="email" type="email" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]" placeholder="example@email.com" />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Home Address</label>
-                    <input name="address" type="text" className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]" placeholder="Street, Area, Karachi" />
+                    <input name="address" type="text" className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]" placeholder="Street, Area, Karachi" />
                   </div>
                 </div>
 
@@ -109,7 +109,7 @@ export function ApplyNow() {
                   <h3 className="font-bold text-[#4E6327] text-sm uppercase tracking-wide">Program Details</h3>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Program of Interest *</label>
-                    <select name="program" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A]">
+                    <select name="program" required className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C]">
                       <option value="">Select a program</option>
                       <option>Montessori Program (Ages 2.5–6)</option>
                       <option>Special Support Program (Ages 3–12)</option>
@@ -123,14 +123,14 @@ export function ApplyNow() {
                     <label className="block text-sm font-medium text-gray-700 mb-1">
                       Any Special Needs or Concerns? <span className="text-gray-400">(Optional)</span>
                     </label>
-                    <textarea name="special_needs" rows={3} className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#67843A] resize-none" placeholder="Briefly describe your child's needs or any concerns..." />
+                    <textarea name="special_needs" rows={3} className="w-full border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#6FA83C] resize-none" placeholder="Briefly describe your child's needs or any concerns..." />
                   </div>
                 </div>
 
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full bg-[#67843A] text-white font-semibold py-3.5 rounded-full hover:bg-[#4E6327] transition-colors text-base disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="w-full bg-[#6FA83C] text-white font-semibold py-3.5 rounded-full hover:bg-[#4E6327] transition-colors text-base disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   {loading ? "Submitting..." : "Submit Application"}
                 </button>
@@ -154,7 +154,7 @@ export function ApplyNow() {
 export function Requirements() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Admission Requirements</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">Everything you need to know before enrolling your child</p>
       </div>
@@ -205,13 +205,13 @@ export function Requirements() {
             <ul className="space-y-2">
               {section.items.map((item) => (
                 <li key={item} className="flex items-start gap-2 text-gray-700 text-sm">
-                  <span className="text-[#67843A] font-bold mt-0.5 shrink-0">✓</span> {item}
+                  <span className="text-[#6FA83C] font-bold mt-0.5 shrink-0">✓</span> {item}
                 </li>
               ))}
             </ul>
           </div>
         ))}
-        <div className="bg-[#67843A] rounded-2xl p-8 text-white text-center">
+        <div className="bg-[#6FA83C] rounded-2xl p-8 text-white text-center">
           <h2 className="text-xl font-bold mb-2">Ready to Enroll?</h2>
           <p className="text-white/90 mb-5 text-sm">Our admissions team is here to guide you through every step of the process.</p>
           <a href="/admissions/apply" className="inline-block bg-white text-[#4E6327] font-semibold px-8 py-3 rounded-full hover:bg-[#E4DCC6] transition-colors">Apply Now</a>
@@ -224,7 +224,7 @@ export function Requirements() {
 export function FeesAndScholarships() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Fees & Scholarships</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">Transparent pricing and financial support for every family</p>
       </div>
@@ -242,7 +242,7 @@ export function FeesAndScholarships() {
               <div key={item.program} className="bg-white rounded-2xl p-6 shadow-md border border-[#E4DCC6]">
                 <h3 className="font-bold text-[#4E6327] text-base mb-1">{item.program}</h3>
                 <div className="flex items-baseline gap-1 mb-1">
-                  <span className="text-2xl font-bold text-[#67843A]">{item.fee}</span>
+                  <span className="text-2xl font-bold text-[#6FA83C]">{item.fee}</span>
                   <span className="text-gray-400 text-sm">{item.period}</span>
                 </div>
                 <p className="text-gray-500 text-xs">{item.note}</p>
@@ -261,12 +261,12 @@ export function FeesAndScholarships() {
               "Free initial consultation with our education team",
             ].map((item) => (
               <li key={item} className="flex items-start gap-2 text-gray-700 text-sm">
-                <span className="text-[#67843A] font-bold shrink-0">✓</span> {item}
+                <span className="text-[#6FA83C] font-bold shrink-0">✓</span> {item}
               </li>
             ))}
           </ul>
         </div>
-        <div className="bg-[#67843A] rounded-2xl p-8 text-white">
+        <div className="bg-[#6FA83C] rounded-2xl p-8 text-white">
           <h2 className="text-2xl font-bold mb-3">🎓 Scholarship Program</h2>
           <p className="text-white/90 mb-3 leading-relaxed">We firmly believe that financial constraints should never prevent a child from receiving the education and care they deserve. The Willow Village offers need-based scholarships and sibling discounts for qualifying families.</p>
           <ul className="space-y-1 mb-5 text-white/90 text-sm">
@@ -284,7 +284,7 @@ export function FeesAndScholarships() {
 export function ExpansionPlans() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Expansion Plans</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">Our roadmap to reaching more children across Pakistan</p>
       </div>
@@ -302,7 +302,7 @@ export function ExpansionPlans() {
           ].map((item) => (
             <div key={item.title} className="bg-white rounded-2xl p-6 shadow-md border border-[#E4DCC6] flex gap-5 items-start">
               <div className="shrink-0 text-center">
-                <div className="w-14 h-14 bg-[#67843A] rounded-full flex items-center justify-center text-2xl mb-1">{item.icon}</div>
+                <div className="w-14 h-14 bg-[#6FA83C] rounded-full flex items-center justify-center text-2xl mb-1">{item.icon}</div>
                 <span className="text-xs font-bold text-[#4E6327]">{item.year}</span>
               </div>
               <div>
@@ -313,7 +313,7 @@ export function ExpansionPlans() {
           ))}
         </div>
         <div className="bg-[#E4DCC6] rounded-2xl p-6 text-center">
-          <p className="text-gray-700 font-medium">Interested in partnering with us on our expansion? <a href="/contact" className="text-[#67843A] font-bold underline">Get in touch →</a></p>
+          <p className="text-gray-700 font-medium">Interested in partnering with us on our expansion? <a href="/contact" className="text-[#6FA83C] font-bold underline">Get in touch →</a></p>
         </div>
       </div>
     </div>
@@ -323,7 +323,7 @@ export function ExpansionPlans() {
 export function UpcomingPrograms() {
   return (
     <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
+      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Upcoming Programs</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">Exciting new offerings coming soon to The Willow Village</p>
       </div>
@@ -344,7 +344,7 @@ export function UpcomingPrograms() {
             </div>
           ))}
         </div>
-        <div className="bg-[#67843A] rounded-2xl p-8 text-white text-center">
+        <div className="bg-[#6FA83C] rounded-2xl p-8 text-white text-center">
           <h2 className="text-xl font-bold mb-2">Stay Updated</h2>
           <p className="text-white/90 mb-5 text-sm">Be the first to know when new programs launch. Contact us to join our notification list.</p>
           <a href="/contact" className="inline-block bg-white text-[#4E6327] font-semibold px-8 py-3 rounded-full hover:bg-[#E4DCC6] transition-colors">Notify Me</a>

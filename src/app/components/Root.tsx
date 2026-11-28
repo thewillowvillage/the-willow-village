@@ -3,11 +3,13 @@ import { Navigation } from "./Navigation";
 import { Footer } from "./Footer";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { ScrollToTop } from "./ScrollToTop";
+import { useAutoReveal } from "../hooks/useAutoReveal";
 import { useEffect } from "react";
 import { useLocation } from "react-router";
 
 export function Root() {
   const { pathname } = useLocation();
+  useAutoReveal(pathname);
 
   useEffect(() => {
     window.scrollTo({
