@@ -5,6 +5,21 @@ import { BadgeCheck, BriefcaseBusiness, GraduationCap, HandHeart, Heart, Ribbon,
 export function Programs() {
   const programs = [
     {
+      id: "montessori",
+      icon: GraduationCap,
+      title: "Montessori Program",
+      subtitle: "Child-led learning for ages 2.5–6 years",
+      description:
+        "A child-led learning environment fostering independence, creativity, and a love for learning through hands-on activities.",
+      color: "#6B7A3A",
+      points: [
+        "Hands-on Montessori learning activities",
+        "Builds independence, creativity, and confidence",
+        "Fosters a lifelong love of learning",
+        "A nurturing, stimulating environment designed to spark curiosity"
+      ]
+    },
+    {
       id: "care-bridge",
       icon: School,
       title: "Care Bridge Initiative",
