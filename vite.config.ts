@@ -19,4 +19,24 @@ export default defineConfig({
 
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
   assetsInclude: ['**/*.svg', '**/*.csv'],
+
+  build: {
+    rollupOptions: {
+      output: {
+        // Keep React + router in a long-lived vendor chunk so returning
+        // visitors only re-download page code when it changes.
+        manualChunks(id) {
+          if (
+            id.includes('node_modules') &&
+            (id.includes('/react/') ||
+              id.includes('/react-dom/') ||
+              id.includes('/react-router/') ||
+              id.includes('/scheduler/'))
+          ) {
+            return 'vendor'
+          }
+        },
+      },
+    },
+  },
 })

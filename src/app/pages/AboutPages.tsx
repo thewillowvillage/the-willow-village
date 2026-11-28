@@ -68,12 +68,12 @@ export function OurTeam() {
   const team: { name: string; role: string; bio: string; image: string; initials?: string }[] = [
     { name: "Ms. Urooj Shahzad", role: "CEO & Founder", bio: "Ms. Urooj Shahzad is the CEO and Founder of The Willow Village. Through her vision and leadership, she has built a compassionate, inclusive, and child-centered environment focused on development, independence, and well-being.", image: "/urooj-shahzad.jpg" },
     { name: "Ms. Maliha Sajid", role: "Head of Occupational Therapy", bio: "Ms. Maliha Sajid holds a Doctor of Occupational Therapy degree from Ziauddin University and is currently pursuing an MBA in Healthcare Management. She brings valuable expertise in evidence-based care and research.", image: "/maliha-sajid.jpg" },
-    { name: "Ms. Urooj Anees", role: "HR + Remedial Therapist (Academic Coordinator)", bio: "Ms. Urooj Anees supports employee coordination, recruitment, staff support, and smooth workplace operations, and also serves as a remedial therapist and Academic Coordinator. Her people-focused approach helps maintain a positive and professional work environment.", image: "/hr-msurooj.png" },
-    { name: "Sir Mustafa Ghazanfar", role: "Occupational Therapist", bio: "Sir Mustafa Ghazanfar supports functional development, independence, and overall well-being through a patient-centered approach. His commitment and compassion make him a valuable member of the occupational therapy team.", image: "/sirmustufa.png" },
-    { name: "Ms. Amna Qamar", role: "Associate Psychologist", bio: "Ms. Amna Qamar supports children’s emotional, behavioural, and social development through a compassionate and individualized approach that builds confidence and essential life skills.", image: "/msamnaqamar.png" },
-    { name: "Ms. Hania Afzal", role: "Behavior Therapist", bio: "Ms. Hania Afzal is the Behavior Therapist at The Willow Village, supporting children with compassionate, individualized care.", image: "/hania-afzal.png" },
-    { name: "Sir Manzar Abbas", role: "Associate Psychologist (Behaviour Therapist)", bio: "Sir Manzar Abbas supports children through behaviour therapy with a commitment to professional, compassionate, and individualized care that helps individuals work toward their developmental goals.", image: "/sirmazhernaqvi.png" },
-    { name: "Syed Naushad Shaukat", role: "Speech Therapist (ST)", bio: "Syed Naushad Shaukat supports individuals in developing effective communication and speech skills through compassionate, individualized care and a patient-centered approach.", image: "/sirnaushad.png" },
+    { name: "Ms. Urooj Anees", role: "HR + Remedial Therapist (Academic Coordinator)", bio: "Ms. Urooj Anees supports employee coordination, recruitment, staff support, and smooth workplace operations, and also serves as a remedial therapist and Academic Coordinator. Her people-focused approach helps maintain a positive and professional work environment.", image: "/hr-msurooj.webp" },
+    { name: "Sir Mustafa Ghazanfar", role: "Occupational Therapist", bio: "Sir Mustafa Ghazanfar supports functional development, independence, and overall well-being through a patient-centered approach. His commitment and compassion make him a valuable member of the occupational therapy team.", image: "/sirmustufa.webp" },
+    { name: "Ms. Amna Qamar", role: "Associate Psychologist", bio: "Ms. Amna Qamar supports children’s emotional, behavioural, and social development through a compassionate and individualized approach that builds confidence and essential life skills.", image: "/msamnaqamar.webp" },
+    { name: "Ms. Hania Afzal", role: "Behavior Therapist", bio: "Ms. Hania Afzal is the Behavior Therapist at The Willow Village, supporting children with compassionate, individualized care.", image: "/hania-afzal.webp" },
+    { name: "Sir Manzar Abbas", role: "Associate Psychologist (Behaviour Therapist)", bio: "Sir Manzar Abbas supports children through behaviour therapy with a commitment to professional, compassionate, and individualized care that helps individuals work toward their developmental goals.", image: "/sirmazhernaqvi.webp" },
+    { name: "Syed Naushad Shaukat", role: "Speech Therapist (ST)", bio: "Syed Naushad Shaukat supports individuals in developing effective communication and speech skills through compassionate, individualized care and a patient-centered approach.", image: "/sirnaushad.webp" },
     { name: "Ms. Muskan Zuberi", role: "Speech Therapist", bio: "Ms. Muskan Zuberi is the Speech Therapist at The Willow Village, supporting children with compassionate, individualized care.", image: "", initials: "MZ" },
   ];
 
@@ -105,7 +105,7 @@ export function OurTeam() {
             <div key={member.name} className="card-lift bg-white rounded-[2rem] p-6 shadow-lg border border-[#E4DCC6] hover:shadow-xl transition-shadow">
               {member.image ? (
                 <div className="img-zoom rounded-3xl mb-5">
-                  <img src={member.image} alt={member.name} className="w-full aspect-[4/5] object-cover" />
+                  <img src={member.image} alt={member.name} loading="lazy" decoding="async" className="w-full aspect-[4/5] object-cover" />
                 </div>
               ) : (
                 <div className="w-full aspect-[4/5] rounded-3xl mb-5 bg-gradient-to-br from-[#EDF2E1] to-[#E4DCC6] flex items-center justify-center">
@@ -197,21 +197,21 @@ export function OurMission() {
 
 export function CommunityService() {
   const autismPamphlets = [
-    "/community-service/autismworkshop1.jpeg",
-    "/community-service/autismworkshop2.jpeg",
-    "/community-service/autismworkshop3.jpeg",
-    "/community-service/autismworkshop4.jpeg",
-    "/community-service/autismworkshop5.jpeg",
-    "/community-service/autismworkshop6.jpeg",
+    "/community-service/autismworkshop1.webp",
+    "/community-service/autismworkshop2.webp",
+    "/community-service/autismworkshop3.webp",
+    "/community-service/autismworkshop4.webp",
+    "/community-service/autismworkshop5.webp",
+    "/community-service/autismworkshop6.webp",
 
   ];
 
   const autismWorkshopPhotos = [
-    "/community-service/aaaa.jpeg",
-    "/community-service/aacc.jpeg",
-    "/community-service/aadd.jpeg",
-    "/community-service/aaee.jpeg",
-    "/community-service/abab.jpeg"
+    "/community-service/aaaa.webp",
+    "/community-service/aacc.webp",
+    "/community-service/aadd.webp",
+    "/community-service/aaee.webp",
+    "/community-service/abab.webp"
   ];
 
   const workshops = [
@@ -334,6 +334,7 @@ export function CommunityService() {
                   src={src}
                   alt={`Autism awareness workshop pamphlet ${index + 1}`}
                   loading="lazy"
+                  decoding="async"
                   className="w-full aspect-square object-cover"
                 />
               </div>
@@ -358,6 +359,7 @@ export function CommunityService() {
                   src={src}
                   alt={`Autism awareness workshop moment ${index + 1}`}
                   loading="lazy"
+                  decoding="async"
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>

@@ -257,6 +257,7 @@ export function NeurodiversityCourse() {
                   src={slide.src}
                   alt={slide.alt}
                   loading="lazy"
+                  decoding="async"
                   className="w-full h-auto block"
                 />
               </div>

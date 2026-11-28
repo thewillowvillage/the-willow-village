@@ -18,10 +18,10 @@ export function Admissions() {
           <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] tracking-tight mb-8">Admissions Open</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="img-zoom rounded-[2rem] overflow-hidden shadow-xl border border-[#E4DCC6] hover:shadow-2xl transition-shadow">
-              <img src="/montessori-admission.jpeg" alt="Montessori Admission" className="w-full h-full object-cover" />
+              <img src="/montessori-admission.webp" alt="Montessori Admission" loading="lazy" decoding="async" className="w-full h-full object-cover" />
             </div>
             <div className="img-zoom rounded-[2rem] overflow-hidden shadow-xl border border-[#E4DCC6] hover:shadow-2xl transition-shadow">
-              <img src="/admissionbanner.png" alt="Admission Open — The Willow Village" className="w-full h-full object-cover" />
+              <img src="/admissionbanner.webp" alt="Admission Open — The Willow Village" loading="lazy" decoding="async" className="w-full h-full object-cover" />
             </div>
           </div>
           <div className="mt-8 text-center">
@@ -40,7 +40,9 @@ export function Admissions() {
             {/* Image */}
             <div className="img-zoom relative rounded-[2rem] overflow-hidden shadow-xl border border-[#E4DCC6] min-h-[320px]">
               <img
-                src="/montessori-admission.jpeg"
+                loading="lazy"
+                decoding="async"
+                src="/montessori-admission.webp"
                 alt="Montessori Admission — The Willow Village"
                 className="absolute inset-0 w-full h-full object-cover"
               />

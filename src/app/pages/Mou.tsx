@@ -3,10 +3,10 @@ import { Link } from "react-router";
 import { ArrowRight, Building2, CheckCircle2, Clock, Handshake, MessageCircle, Users } from "lucide-react";
 
 const mouPhotos = [
-  { src: "/mou-signing1.jpg", alt: "The Willow Village and Sohail University partnership signing" },
-  { src: "/mou-signing2.jpg", alt: "Representatives celebrating the MOU partnership" },
-  { src: "/mou-signing3.jpg", alt: "The Willow Village team during the MOU ceremony" },
-  { src: "/mou-signing4.jpg", alt: "Education leaders joining the partnership celebration" },
+  { src: "/mou-signing1.webp", alt: "The Willow Village and Sohail University partnership signing" },
+  { src: "/mou-signing2.webp", alt: "Representatives celebrating the MOU partnership" },
+  { src: "/mou-signing3.webp", alt: "The Willow Village team during the MOU ceremony" },
+  { src: "/mou-signing4.webp", alt: "Education leaders joining the partnership celebration" },
 ];
 
 const collaborationPoints = [
@@ -21,7 +21,7 @@ export function Mou() {
     <div className="pt-16 bg-[#F7F4EC] text-gray-800">
       <section className="relative min-h-[620px] overflow-hidden bg-[#2C3D1C] sm:min-h-[clamp(560px,56.25vw,720px)]">
         <img
-          src="/mou-signing.jpg"
+          src="/mou-signing.webp"
           alt="The Willow Village and Sohail University signing ceremony"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -113,6 +113,8 @@ export function Mou() {
                 className="group overflow-hidden bg-white shadow-md rounded-3xl border border-[#E4DCC6]"
               >
                 <img
+                  loading="lazy"
+                  decoding="async"
                   src={photo.src}
                   alt={photo.alt}
                   className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"

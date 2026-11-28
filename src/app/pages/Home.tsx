@@ -19,7 +19,7 @@ type HeroSlide = {
 
 const heroSlides: HeroSlide[] = [
   {
-    image: "/mou-signing.jpg",
+    image: "/mou-signing.webp",
     title: "MOU Signed with Sohail University",
     subtitle: "Building Partnerships for Better Education",
     description: "The Willow Village and Sohail University are working together to support inclusive education.",
@@ -29,7 +29,7 @@ const heroSlides: HeroSlide[] = [
     secondaryLink: "mailto:thewillovillage@gmail.com?subject=Partnership%20with%20The%20Willow%20Village&body=Hello%2C%20I%20would%20like%20to%20discuss%20becoming%20a%20partner%20with%20The%20Willow%20Village.",
   },
   {
-    image: "/banner2.jpeg",
+    image: "/banner2.webp",
     title: "The Willow Village",
     subtitle: "Shaping Independent Thinkers",
     description: "Where learning meets individual care.",
@@ -39,7 +39,7 @@ const heroSlides: HeroSlide[] = [
     secondaryLink: "/about",
   },
   {
-    image: "/banner3.jpeg",
+    image: "/banner3.webp",
     title: "Montessori Education",
     subtitle: "Learning Through Care and Support",
     description: "Discover our programs and services.",
@@ -51,11 +51,11 @@ const heroSlides: HeroSlide[] = [
 ];
 // Add these to your image array or a new one
 const drawerImages = [
-  '/neuro-physio.jpg',
-  '/exciting-news.jpg',
-  '/inclusive-school.jpg',
-  '/autism-invitation.jpg',
-  '/world-autism-day.jpg'
+  '/neuro-physio.webp',
+  '/exciting-news.webp',
+  '/inclusive-school.webp',
+  '/autism-invitation.webp',
+  '/world-autism-day.webp'
 ];
 const drawerSettings = {
   dots: false,
@@ -256,6 +256,9 @@ export function Home() {
         <img
           src={slide.image}
           alt={slide.title}
+          loading={index === 0 ? "eager" : "lazy"}
+          fetchPriority={index === 0 ? "high" : "low"}
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
         />
 
@@ -370,7 +373,7 @@ export function Home() {
     <SectionHead eyebrow="A Message from Our Founder" title="CEO & Founder's Message" />
     <div className="bg-[#F7F4EC] rounded-[2.5rem] shadow-2xl overflow-hidden border border-[#E4DCC6] grid grid-cols-1 md:grid-cols-2">
       <div className="relative min-h-[320px]">
-        <img src="/urooj-shahzad.jpg" alt="Urooj Shahzad" className="absolute inset-0 w-full h-full object-cover object-top" />
+        <img src="/urooj-shahzad.jpg" alt="Urooj Shahzad" loading="lazy" decoding="async" className="absolute inset-0 w-full h-full object-cover object-top" />
       </div>
       <div className="p-8 md:p-12 flex flex-col justify-center">
         <p aria-hidden className="text-7xl leading-none text-[#6FA83C]/30 font-bold mb-2">"</p>
@@ -550,6 +553,7 @@ export function Home() {
                   src="/course-carousel/neurodiversity-slide-2.webp"
                   alt="Introducing Understanding Neurodiversity — a learning journey for parents, teachers and caregivers, slide 2 of 9"
                   loading="lazy"
+                  decoding="async"
                   className="absolute inset-0 w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-[#42581F]/50 to-transparent lg:bg-gradient-to-r" />

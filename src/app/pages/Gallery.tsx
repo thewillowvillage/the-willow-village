@@ -10,7 +10,7 @@ const generateGalleryData = () => {
 
   // 1. Staff Image
   data.push({
-    url: "./staff.jpeg",
+    url: "./staff.webp",
     title: "Our Dedicated Team",
     description: "Celebrating World Autism Awareness Month with the hearts behind The Willow Village.",
     category: "Staff & Awareness"
@@ -164,7 +164,7 @@ export function Gallery() {
             >
               <div className="relative h-72 w-full overflow-hidden rounded-3xl group mb-6">
                 <img 
-                  src="banner1.jpeg" 
+                  src="banner1.webp" loading="lazy" decoding="async" 
                   alt="The Willow Village School" 
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
@@ -188,7 +188,7 @@ export function Gallery() {
             >
               <div className="relative h-72 w-full overflow-hidden rounded-3xl group mb-6">
                 <img 
-                  src="im15.jpeg" 
+                  src="im15.jpeg" loading="lazy" decoding="async" 
                   alt="Therapy Programs" 
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
@@ -248,6 +248,8 @@ export function Gallery() {
                 >
                   <div className="relative aspect-square overflow-hidden">
                     <img
+                      loading="lazy"
+                      decoding="async"
                       src={image.url}
                       alt={image.title}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
