@@ -27,7 +27,7 @@ export function Contact() {
   return (
     <div className="pt-24 pb-16">
       {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white py-20">
+      <section className="bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -54,7 +54,7 @@ export function Contact() {
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
             >
-              <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-6">
                 Get in Touch
               </h2>
               <p className="text-lg text-gray-700 mb-8 leading-relaxed">
@@ -68,14 +68,14 @@ export function Contact() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.1 }}
                   viewport={{ once: true }}
-                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F9F7F3] p-6 rounded-2xl shadow-lg border-2 border-[#E8DCC4]"
+                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg border-2 border-[#E4DCC6]"
                 >
-                  <div className="w-14 h-14 bg-[#7A9B3A]/20 rounded-full flex items-center justify-center flex-shrink-0">
-                    <Phone className="w-7 h-7 text-[#7A9B3A]" />
+                  <div className="w-14 h-14 bg-[#67843A]/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Phone className="w-7 h-7 text-[#67843A]" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-[#6B7A3A] mb-2">Phone</h3>
-                    <a href="tel:+923220277871" className="text-lg text-gray-700 hover:text-[#7A9B3A] transition-colors">
+                    <h3 className="font-bold text-[#4E6327] mb-2">Phone</h3>
+                    <a href="tel:+923220277871" className="text-lg text-gray-700 hover:text-[#67843A] transition-colors">
                       +92 322 0277871
                     </a>
                     <p className="text-sm text-gray-600 mt-1">Call us for immediate assistance</p>
@@ -88,14 +88,14 @@ export function Contact() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.2 }}
                   viewport={{ once: true }}
-                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F9F7F3] p-6 rounded-2xl shadow-lg border-2 border-[#E8DCC4]"
+                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg border-2 border-[#E4DCC6]"
                 >
-                  <div className="w-14 h-14 bg-[#8BB8E8]/20 rounded-full flex items-center justify-center flex-shrink-0">
-                    <Mail className="w-7 h-7 text-[#8BB8E8]" />
+                  <div className="w-14 h-14 bg-[#7C9A52]/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Mail className="w-7 h-7 text-[#7C9A52]" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-[#6B7A3A] mb-2">Email</h3>
-                    <a href="mailto:thewillovillage@gmail.com" className="text-lg text-gray-700 hover:text-[#7A9B3A] transition-colors">
+                    <h3 className="font-bold text-[#4E6327] mb-2">Email</h3>
+                    <a href="mailto:thewillovillage@gmail.com" className="text-lg text-gray-700 hover:text-[#67843A] transition-colors">
                       thewillovillage@gmail.com
                     </a>
                     <p className="text-sm text-gray-600 mt-1">Send us a detailed message</p>
@@ -108,13 +108,13 @@ export function Contact() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.3 }}
                   viewport={{ once: true }}
-                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F9F7F3] p-6 rounded-2xl shadow-lg border-2 border-[#E8DCC4]"
+                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg border-2 border-[#E4DCC6]"
                 >
-                  <div className="w-14 h-14 bg-[#F4C430]/20 rounded-full flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-7 h-7 text-[#F4C430]" />
+                  <div className="w-14 h-14 bg-[#D9A441]/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-7 h-7 text-[#D9A441]" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-[#6B7A3A] mb-2">Location</h3>
+                    <h3 className="font-bold text-[#4E6327] mb-2">Location</h3>
                     <p className="text-gray-700 leading-relaxed">
                       House# B, 8, Federal B Area Block 12 Gulberg Town, Karachi, 75950<br />
                       <br />
@@ -129,13 +129,13 @@ export function Contact() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.4 }}
                   viewport={{ once: true }}
-                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F9F7F3] p-6 rounded-2xl shadow-lg border-2 border-[#E8DCC4]"
+                  className="flex items-start gap-4 bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg border-2 border-[#E4DCC6]"
                 >
-                  <div className="w-14 h-14 bg-[#E8A87C]/20 rounded-full flex items-center justify-center flex-shrink-0">
-                    <Clock className="w-7 h-7 text-[#E8A87C]" />
+                  <div className="w-14 h-14 bg-[#C08A5B]/20 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Clock className="w-7 h-7 text-[#C08A5B]" />
                   </div>
                   <div>
-                    <h3 className="font-bold text-[#6B7A3A] mb-2">School Hours</h3>
+                    <h3 className="font-bold text-[#4E6327] mb-2">School Hours</h3>
                     <p className="text-gray-700">Monday - Friday: 9:00 AM - 9:00 PM</p>
                     <p className="text-sm text-gray-600 mt-1">Visit by appointment recommended</p>
                   </div>
@@ -149,9 +149,9 @@ export function Contact() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="bg-gradient-to-br from-[#F9F7F3] to-white rounded-3xl shadow-2xl p-8 border-4 border-[#E8DCC4]"
+              className="bg-gradient-to-br from-[#F7F4EC] to-white rounded-3xl shadow-2xl p-8 border border-[#E4DCC6]"
             >
-              <h2 className="text-2xl md:text-3xl font-bold text-[#6B7A3A] mb-6">
+              <h2 className="text-2xl md:text-3xl font-bold text-[#4E6327] mb-6">
                 Send Us a Message
               </h2>
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -166,7 +166,7 @@ export function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E8DCC4] focus:border-[#7A9B3A] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E4DCC6] focus:border-[#67843A] focus:outline-none transition-colors"
                     placeholder="Enter your full name"
                   />
                 </div>
@@ -182,7 +182,7 @@ export function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E8DCC4] focus:border-[#7A9B3A] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E4DCC6] focus:border-[#67843A] focus:outline-none transition-colors"
                     placeholder="your.email@example.com"
                   />
                 </div>
@@ -198,7 +198,7 @@ export function Contact() {
                     value={formData.phone}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E8DCC4] focus:border-[#7A9B3A] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E4DCC6] focus:border-[#67843A] focus:outline-none transition-colors"
                     placeholder="+92 XXX XXXXXXX"
                   />
                 </div>
@@ -214,14 +214,14 @@ export function Contact() {
                     onChange={handleChange}
                     required
                     rows={5}
-                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E8DCC4] focus:border-[#7A9B3A] focus:outline-none transition-colors resize-none"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-[#E4DCC6] focus:border-[#67843A] focus:outline-none transition-colors resize-none"
                     placeholder="Tell us about your child and any questions you have..."
                   ></textarea>
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full bg-[#7A9B3A] text-white py-4 rounded-full font-bold text-lg hover:bg-[#6B7A3A] transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-3 transform hover:scale-105"
+                  className="w-full bg-[#67843A] text-white py-4 rounded-full font-bold text-lg hover:bg-[#4E6327] transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-3 transform hover:scale-105"
                 >
                   <Send className="w-5 h-5" />
                   Send Message
@@ -233,7 +233,7 @@ export function Contact() {
       </section>
 
       {/* WhatsApp Contact */}
-      <section className="py-16 bg-gradient-to-b from-[#F9F7F3] to-white">
+      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -270,12 +270,12 @@ export function Contact() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-8 text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-8 text-center">
               Find Us Here
             </h2>
-            <div className="bg-gradient-to-br from-[#F9F7F3] to-[#E8DCC4] rounded-3xl shadow-xl p-12 text-center border-4 border-[#7A9B3A]">
-              <MapPin className="w-20 h-20 text-[#7A9B3A] mx-auto mb-6" />
-              <h3 className="text-2xl font-bold text-[#6B7A3A] mb-4">Visit Our Campus</h3>
+            <div className="bg-gradient-to-br from-[#F7F4EC] to-[#E4DCC6] rounded-3xl shadow-xl p-12 text-center border-4 border-[#67843A]">
+              <MapPin className="w-20 h-20 text-[#67843A] mx-auto mb-6" />
+              <h3 className="text-2xl font-bold text-[#4E6327] mb-4">Visit Our Campus</h3>
               <p className="text-lg text-gray-700 mb-2">House# B, 8, Federal B Area Block 12 Gulberg Town,</p>
               <p className="text-lg text-gray-700 mb-6">Karachi, 75950</p>
               <p className="text-gray-600">

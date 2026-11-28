@@ -11,7 +11,7 @@ export function Programs() {
       subtitle: "Child-led learning for ages 2.5–6 years",
       description:
         "A child-led learning environment fostering independence, creativity, and a love for learning through hands-on activities.",
-      color: "#6B7A3A",
+      color: "#4E6327",
       points: [
         "Hands-on Montessori learning activities",
         "Builds independence, creativity, and confidence",
@@ -26,7 +26,7 @@ export function Programs() {
       subtitle: "Inclusive support for mainstream schools",
       description:
         "Care Bridge Initiative helps mainstream schools welcome and support children with special needs through teacher guidance, parent collaboration, and practical classroom strategies.",
-      color: "#7A9B3A",
+      color: "#67843A",
       points: [
         "Teacher training on inclusion, behavior support, and classroom adjustments",
         "Parent guidance sessions so families and schools work as one team",
@@ -58,7 +58,7 @@ export function Programs() {
       subtitle: "Community service for families",
       description:
         "Together We Care provides free workshops and camps for parents, helping families understand, support, and empower their children with confidence.",
-      color: "#8BB8E8",
+      color: "#7C9A52",
       points: [
         "Free workshops for parents and caregivers",
         "Community camps focused on awareness and early support",
@@ -75,7 +75,7 @@ export function Programs() {
       icon: School,
       title: "Care Bridge Initiative",
       eyebrow: "For mainstream schools, teachers, and parents",
-      color: "#7A9B3A",
+      color: "#67843A",
       intro:
         "Care Bridge Initiative creates a gentle bridge between mainstream schools and children who need additional support. The goal is to help schools understand the child, guide teachers with practical tools, and reassure parents that their child can be included with dignity.",
       experience:
@@ -113,7 +113,7 @@ export function Programs() {
       icon: HandHeart,
       title: "Together We Care",
       eyebrow: "Community service, workshops, and parent empowerment",
-      color: "#8BB8E8",
+      color: "#7C9A52",
       intro:
         "Together We Care is The Willow Village's community service program. Through free workshops, camps, awareness sessions, and parent guidance, we help families understand how to support and empower their children.",
       experience:
@@ -163,7 +163,7 @@ export function Programs() {
 
   return (
     <div className="pt-24 pb-16">
-      <section className="bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white py-20">
+      <section className="bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -189,7 +189,7 @@ export function Programs() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.12 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-white to-[#F9F7F3] rounded-3xl shadow-xl border-2 border-[#E8DCC4] overflow-hidden hover:shadow-2xl transition-all"
+                className="bg-gradient-to-br from-white to-[#F7F4EC] rounded-3xl shadow-xl border-2 border-[#E4DCC6] overflow-hidden hover:shadow-2xl transition-all"
               >
                 <div className="p-7 text-white" style={{ backgroundColor: program.color }}>
                   <program.icon className="w-12 h-12 mb-4" />
@@ -213,11 +213,11 @@ export function Programs() {
         </div>
       </section>
 
-      <section className="py-16 bg-[#F9F7F3]">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center max-w-3xl mx-auto">
             <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Learn More</p>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#6B7A3A] mb-4">Program Experience for Parents and Clients</h2>
+            <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">Program Experience for Parents and Clients</h2>
             <p className="text-lg text-gray-700 leading-relaxed">
               Each program is designed to feel warm, professional, and purposeful, so families understand exactly how The Willow Village supports children beyond the classroom.
             </p>
@@ -231,7 +231,7 @@ export function Programs() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.08 }}
               viewport={{ once: true }}
-              className="scroll-mt-28 bg-white rounded-3xl shadow-xl border-2 border-[#E8DCC4] overflow-hidden"
+              className="scroll-mt-28 bg-white rounded-3xl shadow-xl border-2 border-[#E4DCC6] overflow-hidden"
             >
               <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr]">
                 <div className="p-8 md:p-10 text-white" style={{ backgroundColor: program.color }}>
@@ -242,20 +242,20 @@ export function Programs() {
                 </div>
 
                 <div className="p-8 md:p-10">
-                  <h4 className="text-2xl font-bold text-[#6B7A3A] mb-4">What parents experience</h4>
+                  <h4 className="text-2xl font-bold text-[#4E6327] mb-4">What parents experience</h4>
                   <p className="text-gray-700 leading-relaxed mb-6">{program.experience}</p>
 
-                  <h4 className="text-xl font-bold text-[#6B7A3A] mb-4">Key benefits</h4>
+                  <h4 className="text-xl font-bold text-[#4E6327] mb-4">Key benefits</h4>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                     {program.outcomes.map((item) => (
-                      <div key={item} className="flex items-start gap-3 bg-[#F9F7F3] rounded-xl p-4">
+                      <div key={item} className="flex items-start gap-3 bg-[#F7F4EC] rounded-xl p-4">
                         <BadgeCheck className="w-5 h-5 mt-1 flex-shrink-0" style={{ color: program.color }} />
                         <span className="text-gray-700">{item}</span>
                       </div>
                     ))}
                   </div>
 
-                  <div className="rounded-2xl p-5 border-l-4 bg-[#F9F5EE]" style={{ borderColor: program.color }}>
+                  <div className="rounded-2xl p-5 border-l-4 bg-[#F7F4EC]" style={{ borderColor: program.color }}>
                     <p className="text-gray-700 font-semibold leading-relaxed">{program.clientNote}</p>
                   </div>
                 </div>
@@ -269,7 +269,7 @@ export function Programs() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Investing in our team</p>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#6B7A3A] mb-4">Staff Training & Skill Development</h2>
+            <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">Staff Training & Skill Development</h2>
             <p className="text-lg text-gray-700 leading-relaxed">
               Our training programs help teachers, therapists, and support staff grow their expertise and provide more confident, consistent, and compassionate care.
             </p>
@@ -283,17 +283,17 @@ export function Programs() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="rounded-2xl border-2 border-[#E8DCC4] bg-[#F9F7F3] p-7 shadow-md"
+                className="rounded-2xl border-2 border-[#E4DCC6] bg-[#F7F4EC] p-7 shadow-md"
               >
-                <div className="w-14 h-14 rounded-full bg-[#7A9B3A]/15 flex items-center justify-center mb-5">
-                  <training.icon className="w-7 h-7 text-[#7A9B3A]" />
+                <div className="w-14 h-14 rounded-full bg-[#67843A]/15 flex items-center justify-center mb-5">
+                  <training.icon className="w-7 h-7 text-[#67843A]" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#6B7A3A] mb-3">{training.title}</h3>
+                <h3 className="text-2xl font-bold text-[#4E6327] mb-3">{training.title}</h3>
                 <p className="text-gray-700 leading-relaxed mb-5">{training.description}</p>
                 <ul className="space-y-3">
                   {training.topics.map((topic) => (
                     <li key={topic} className="flex items-start gap-3 text-gray-700">
-                      <BadgeCheck className="w-5 h-5 mt-0.5 text-[#7A9B3A] flex-shrink-0" />
+                      <BadgeCheck className="w-5 h-5 mt-0.5 text-[#67843A] flex-shrink-0" />
                       <span>{topic}</span>
                     </li>
                   ))}
@@ -304,42 +304,42 @@ export function Programs() {
 
           <div className="mt-10 text-center">
             <p className="text-gray-700 mb-4">Interested in arranging staff training or a professional workshop?</p>
-            <Link to="/contact" className="inline-block bg-[#7A9B3A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#6B7A3A] transition-colors">
+            <Link to="/contact" className="inline-block bg-[#67843A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-colors">
               Enquire About Training
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="py-16 bg-[#F9F7F3]">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl border-2 border-[#E8DCC4] p-8 md:p-12"
+            className="bg-white rounded-3xl shadow-xl border-2 border-[#E4DCC6] p-8 md:p-12"
           >
             <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-10 items-center">
               <div>
-                <div className="w-16 h-16 bg-[#7A9B3A]/15 rounded-full flex items-center justify-center mb-5">
-                  <GraduationCap className="w-9 h-9 text-[#7A9B3A]" />
+                <div className="w-16 h-16 bg-[#67843A]/15 rounded-full flex items-center justify-center mb-5">
+                  <GraduationCap className="w-9 h-9 text-[#67843A]" />
                 </div>
                 <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Career Growth</p>
-                <h2 className="text-3xl md:text-5xl font-bold text-[#6B7A3A] mb-4">Unpaid Internship Program</h2>
+                <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">Unpaid Internship Program</h2>
                 <p className="text-lg text-gray-700 leading-relaxed">
                   We provide a 3-month unpaid internship program with certification for candidates who want to learn inside a caring, inclusive, and professional school setting.
                 </p>
               </div>
               <div>
-                <h3 className="text-2xl font-bold text-[#6B7A3A] mb-5 flex items-center gap-3">
+                <h3 className="text-2xl font-bold text-[#4E6327] mb-5 flex items-center gap-3">
                   <BriefcaseBusiness className="w-7 h-7" />
                   Internship domains
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                   {internshipHighlights.map((item) => (
-                    <div key={item} className="flex items-start gap-3 bg-[#F9F7F3] rounded-xl p-4">
-                      <BadgeCheck className="w-5 h-5 text-[#7A9B3A] mt-1 flex-shrink-0" />
+                    <div key={item} className="flex items-start gap-3 bg-[#F7F4EC] rounded-xl p-4">
+                      <BadgeCheck className="w-5 h-5 text-[#67843A] mt-1 flex-shrink-0" />
                       <span className="text-gray-700">{item}</span>
                     </div>
                   ))}
@@ -348,7 +348,7 @@ export function Programs() {
                   href={whatsappInternshipLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block bg-[#7A9B3A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#6B7A3A] transition-all"
+                  className="inline-block bg-[#67843A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all"
                 >
                   Apply for Internship
                 </a>
@@ -361,15 +361,15 @@ export function Programs() {
       <section className="py-16 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <Heart className="w-14 h-14 text-[#A67C52] mx-auto mb-5" />
-          <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-4">Learning Meets Individual Care</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">Learning Meets Individual Care</h2>
           <p className="text-lg text-gray-700 leading-relaxed mb-8">
             Alongside these programs, The Willow Village continues to provide Montessori learning, therapy support, individual plans, and family guidance for children who need extra care.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <Link to="/therapy" className="bg-[#8BB8E8] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#7A9B3A] transition-all">
+            <Link to="/therapy" className="bg-[#7C9A52] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#67843A] transition-all">
               Explore Therapy Support
             </Link>
-            <Link to="/contact" className="bg-[#7A9B3A] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#6B7A3A] transition-all">
+            <Link to="/contact" className="bg-[#67843A] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all">
               Contact Us
             </Link>
           </div>

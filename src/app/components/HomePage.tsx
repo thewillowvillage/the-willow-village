@@ -108,7 +108,7 @@ export default function HomePage() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.7 }}
-                className="text-xl md:text-2xl mb-2 text-[#f5dc82] italic"
+                className="text-xl md:text-2xl mb-2 text-[#E4DCC6] italic"
               >
                 Shaping Independent Thinkers
               </motion.p>
@@ -136,13 +136,13 @@ export default function HomePage() {
               >
                 <Link
                   to="/admissions"
-                  className="bg-[#6b7c3f] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#5a6835] transition-all hover:scale-105 shadow-lg"
+                  className="bg-[#4E6327] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all hover:scale-105 shadow-lg"
                 >
                   Apply Now
                 </Link>
                 <Link
                   to="/contact"
-                  className="bg-white text-[#6b7c3f] px-8 py-3 rounded-full font-semibold hover:bg-[#f5f5dc] transition-all hover:scale-105 shadow-lg"
+                  className="bg-white text-[#4E6327] px-8 py-3 rounded-full font-semibold hover:bg-[#F7F4EC] transition-all hover:scale-105 shadow-lg"
                 >
                   Book Assessment
                 </Link>
@@ -162,7 +162,7 @@ export default function HomePage() {
             transition={{ duration: 0.8 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#6b7c3f] mb-6">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-6">
               Welcome to The Willow Village
             </h2>
             <p className="text-lg text-gray-700 leading-relaxed">
@@ -173,7 +173,7 @@ export default function HomePage() {
       </section>
 
       {/* Features Section */}
-      <section className="py-16 bg-gradient-to-b from-[#f5f5dc] to-white">
+      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
         <div className="container mx-auto px-4">
           <motion.div
             variants={containerVariants}
@@ -189,10 +189,10 @@ export default function HomePage() {
                 whileHover={{ scale: 1.05, y: -10 }}
                 className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all"
               >
-                <div className="w-16 h-16 bg-[#6b7c3f] rounded-full flex items-center justify-center text-white mb-4">
+                <div className="w-16 h-16 bg-[#4E6327] rounded-full flex items-center justify-center text-white mb-4">
                   {feature.icon}
                 </div>
-                <h3 className="text-xl font-bold text-[#6b7c3f] mb-3">
+                <h3 className="text-xl font-bold text-[#4E6327] mb-3">
                   {feature.title}
                 </h3>
                 <p className="text-gray-600">
@@ -211,7 +211,7 @@ export default function HomePage() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-[#6b7c3f] text-center mb-12"
+            className="text-3xl md:text-4xl font-bold text-[#4E6327] text-center mb-12"
           >
             Our Programs
           </motion.h2>
@@ -223,32 +223,32 @@ export default function HomePage() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="bg-gradient-to-br from-[#e8f5e9] to-white rounded-2xl p-8 shadow-lg"
+              className="bg-gradient-to-br from-[#EDF2E1] to-white rounded-2xl p-8 shadow-lg"
             >
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-12 h-12 bg-[#6b7c3f] rounded-full flex items-center justify-center">
+                <div className="w-12 h-12 bg-[#4E6327] rounded-full flex items-center justify-center">
                   <Leaf className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#6b7c3f]">
+                <h3 className="text-2xl font-bold text-[#4E6327]">
                   Montessori Program
                 </h3>
               </div>
               <p className="text-gray-600 mb-4">Age group: 2.5 – 6 years</p>
               <ul className="space-y-2 text-gray-700">
                 <li className="flex items-start gap-2">
-                  <span className="text-[#6b7c3f] mt-1">✓</span>
+                  <span className="text-[#4E6327] mt-1">✓</span>
                   <span>Practical life activities</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-[#6b7c3f] mt-1">✓</span>
+                  <span className="text-[#4E6327] mt-1">✓</span>
                   <span>Sensory learning</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-[#6b7c3f] mt-1">✓</span>
+                  <span className="text-[#4E6327] mt-1">✓</span>
                   <span>Language & numeracy development</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-[#6b7c3f] mt-1">✓</span>
+                  <span className="text-[#4E6327] mt-1">✓</span>
                   <span>Social skills building</span>
                 </li>
               </ul>
@@ -260,41 +260,41 @@ export default function HomePage() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="bg-gradient-to-br from-[#fff3e0] to-white rounded-2xl p-8 shadow-lg"
+              className="bg-gradient-to-br from-[#FAF1DE] to-white rounded-2xl p-8 shadow-lg"
             >
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-12 h-12 bg-[#b8860b] rounded-full flex items-center justify-center">
+                <div className="w-12 h-12 bg-[#A67C52] rounded-full flex items-center justify-center">
                   <Heart className="w-6 h-6 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#b8860b]">
+                <h3 className="text-2xl font-bold text-[#A67C52]">
                   Therapy Center
                 </h3>
               </div>
               <p className="text-gray-600 mb-4">For children with:</p>
               <ul className="space-y-2 text-gray-700 mb-6">
                 <li className="flex items-start gap-2">
-                  <span className="text-[#b8860b] mt-1">•</span>
+                  <span className="text-[#A67C52] mt-1">•</span>
                   <span>Learning difficulties</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-[#b8860b] mt-1">•</span>
+                  <span className="text-[#A67C52] mt-1">•</span>
                   <span>Slow learners</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-[#b8860b] mt-1">•</span>
+                  <span className="text-[#A67C52] mt-1">•</span>
                   <span>ADHD</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-[#b8860b] mt-1">•</span>
+                  <span className="text-[#A67C52] mt-1">•</span>
                   <span>Mild autism</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-[#b8860b] mt-1">•</span>
+                  <span className="text-[#A67C52] mt-1">•</span>
                   <span>Speech delay</span>
                 </li>
               </ul>
               <div className="bg-white rounded-lg p-4">
-                <p className="font-semibold text-[#b8860b] mb-2">We provide:</p>
+                <p className="font-semibold text-[#A67C52] mb-2">We provide:</p>
                 <ul className="space-y-1 text-sm text-gray-700">
                   <li>• Individual Learning Plans (ILP)</li>
                   <li>• One-on-one sessions</li>
@@ -313,7 +313,7 @@ export default function HomePage() {
           >
             <Link
               to="/programs"
-              className="inline-block bg-[#6b7c3f] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#5a6835] transition-all hover:scale-105"
+              className="inline-block bg-[#4E6327] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all hover:scale-105"
             >
               Learn More About Our Programs
             </Link>
@@ -322,7 +322,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-[#6b7c3f] to-[#5a6835] text-white">
+      <section className="py-16 bg-gradient-to-r from-[#4E6327] to-[#4E6327] text-white">
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -341,13 +341,13 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-4 justify-center">
               <Link
                 to="/admissions"
-                className="bg-white text-[#6b7c3f] px-8 py-3 rounded-full font-semibold hover:bg-[#f5f5dc] transition-all hover:scale-105 shadow-lg"
+                className="bg-white text-[#4E6327] px-8 py-3 rounded-full font-semibold hover:bg-[#F7F4EC] transition-all hover:scale-105 shadow-lg"
               >
                 Apply for Admission
               </Link>
               <a
                 href="tel:+923220277871"
-                className="bg-[#b8860b] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#996515] transition-all hover:scale-105 shadow-lg flex items-center gap-2"
+                className="bg-[#A67C52] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#A67C52] transition-all hover:scale-105 shadow-lg flex items-center gap-2"
               >
                 <Phone className="w-5 h-5" />
                 Call Us Now

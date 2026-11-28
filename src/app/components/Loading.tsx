@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 
 export function Loading() {
   return (
-    <div className="fixed inset-0 bg-gradient-to-br from-[#7A9B3A] to-[#6B7A3A] flex items-center justify-center z-50">
+    <div className="fixed inset-0 bg-gradient-to-br from-[#67843A] to-[#4E6327] flex items-center justify-center z-50">
       <motion.div
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}

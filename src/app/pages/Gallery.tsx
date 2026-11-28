@@ -142,9 +142,9 @@ export function Gallery() {
     : galleryImages.filter(img => img.category === selectedCategory);
 
   return (
-    <div className="pt-24 pb-16 bg-[#F9F7F3] min-h-screen">
+    <div className="pt-24 pb-16 bg-[#F7F4EC] min-h-screen">
       {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white py-20">
+      <section className="bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -170,7 +170,7 @@ export function Gallery() {
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="flex flex-col h-full bg-[#F9F7F3] rounded-3xl p-6 shadow-sm border border-gray-100"
+              className="flex flex-col h-full bg-[#F7F4EC] rounded-3xl p-6 shadow-sm border border-gray-100"
             >
               <div className="relative h-72 w-full overflow-hidden rounded-2xl group mb-6">
                 <img 
@@ -181,7 +181,7 @@ export function Gallery() {
               </div>
               <div className="flex-grow">
                 <h2 className="text-3xl font-bold text-gray-900 mb-2">The Willow Village School</h2>
-                <p className="text-[#7A9B3A] font-semibold mb-4">Inclusive Education</p>
+                <p className="text-[#67843A] font-semibold mb-4">Inclusive Education</p>
                 <p className="text-gray-700 leading-relaxed">
                   Our main campus offers a holistic, inspired education where children develop independence, 
                   critical thinking, and a lifelong love for learning in a beautifully prepared environment.
@@ -194,7 +194,7 @@ export function Gallery() {
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="flex flex-col h-full bg-[#F9F7F3] rounded-3xl p-6 shadow-sm border border-gray-100"
+              className="flex flex-col h-full bg-[#F7F4EC] rounded-3xl p-6 shadow-sm border border-gray-100"
             >
               <div className="relative h-72 w-full overflow-hidden rounded-2xl group mb-6">
                 <img 
@@ -205,7 +205,7 @@ export function Gallery() {
               </div>
               <div className="flex-grow">
                 <h2 className="text-3xl font-bold text-gray-900 mb-2">Therapy Programs</h2>
-                <p className="text-[#7A9B3A] font-semibold mb-4">Developmental Support</p>
+                <p className="text-[#67843A] font-semibold mb-4">Developmental Support</p>
                 <p className="text-gray-700 leading-relaxed">
                   Providing individualized therapeutic support, our programs focus on occupational, speech, 
                   and developmental growth, ensuring every child receives the specific attention they need to thrive.
@@ -228,8 +228,8 @@ export function Gallery() {
                 onClick={() => setSelectedCategory(category)}
                 className={`px-6 py-2.5 rounded-full text-sm md:text-base font-semibold transition-all ${
                   selectedCategory === category
-                    ? "bg-[#7A9B3A] text-white shadow-md scale-105"
-                    : "bg-white text-gray-700 hover:bg-[#E8DCC4] shadow-sm border border-gray-200"
+                    ? "bg-[#67843A] text-white shadow-md scale-105"
+                    : "bg-white text-gray-700 hover:bg-[#E4DCC6] shadow-sm border border-gray-200"
                 }`}
               >
                 {category}
@@ -271,7 +271,7 @@ export function Gallery() {
                   
                   {/* Card Content */}
                   <div className="p-6 flex flex-col flex-grow">
-                    <p className="text-[#7A9B3A] text-xs font-bold uppercase tracking-wide mb-2">{image.category}</p>
+                    <p className="text-[#67843A] text-xs font-bold uppercase tracking-wide mb-2">{image.category}</p>
                     <h3 className="text-gray-900 font-bold text-xl mb-3">{image.title}</h3>
                     <p className="text-gray-600 text-sm leading-relaxed flex-grow">{image.description}</p>
                   </div>

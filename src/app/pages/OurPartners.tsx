@@ -56,8 +56,8 @@ export function OurPartners() {
   const categories = [...new Set(partners.map((p) => p.category))];
 
   return (
-    <div className="pt-24 min-h-screen bg-[#F9F5EE]">
-      <div className="bg-[#7A9B3A] text-white py-16 px-4 text-center">
+    <div className="pt-24 min-h-screen bg-[#F7F4EC]">
+      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Our Partners</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">
           Trusted organizations and institutions we collaborate with to give every child the best possible care and education
@@ -65,8 +65,8 @@ export function OurPartners() {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 py-14">
-        <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4] mb-10 text-center">
-          <h2 className="text-2xl font-bold text-[#6B7A3A] mb-3">Stronger Together</h2>
+        <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E4DCC6] mb-10 text-center">
+          <h2 className="text-2xl font-bold text-[#4E6327] mb-3">Stronger Together</h2>
           <p className="text-gray-700 leading-relaxed max-w-3xl mx-auto">
             At The Willow Village, we believe no school can do it alone. We have built meaningful relationships
             with leading healthcare providers, educational institutions, government bodies, advocacy groups, and creative collaborators
@@ -81,17 +81,17 @@ export function OurPartners() {
               {partners
                 .filter((p) => p.category === category)
                 .map((partner) => (
-                  <div key={partner.name} className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4] hover:shadow-lg transition-shadow">
-                    <div className="w-12 h-12 rounded-full bg-[#7A9B3A]/15 text-[#6B7A3A] font-bold flex items-center justify-center mb-4">
+                  <div key={partner.name} className="bg-white rounded-2xl p-6 shadow-md border border-[#E4DCC6] hover:shadow-lg transition-shadow">
+                    <div className="w-12 h-12 rounded-full bg-[#67843A]/15 text-[#4E6327] font-bold flex items-center justify-center mb-4">
                       {partner.icon}
                     </div>
-                    <h3 className="text-base font-bold text-[#6B7A3A] mb-1">{partner.name}</h3>
-                    <span className="inline-block bg-[#E8DCC4] text-[#6B7A3A] text-xs font-semibold px-3 py-0.5 rounded-full mb-3">{partner.category}</span>
+                    <h3 className="text-base font-bold text-[#4E6327] mb-1">{partner.name}</h3>
+                    <span className="inline-block bg-[#E4DCC6] text-[#4E6327] text-xs font-semibold px-3 py-0.5 rounded-full mb-3">{partner.category}</span>
                     <p className="text-gray-600 text-sm leading-relaxed mb-3">{partner.desc}</p>
                     {((partner as any).instagram || (partner as any).facebook || (partner as any).whatsapp || (partner as any).email || (partner as any).location || (partner as any).link) && (
                       <div className="space-y-1.5 mt-2 border-t border-gray-100 pt-3">
                         {(partner as any).link && (
-                          <a href={(partner as any).link} className="flex items-center gap-2 text-xs text-[#6B7A3A] hover:text-[#7A9B3A] font-bold">
+                          <a href={(partner as any).link} className="flex items-center gap-2 text-xs text-[#4E6327] hover:text-[#67843A] font-bold">
                             View MOU details →
                           </a>
                         )}
@@ -111,7 +111,7 @@ export function OurPartners() {
                           </a>
                         )}
                         {(partner as any).email && (
-                          <a href={`mailto:${(partner as any).email}`} className="flex items-center gap-2 text-xs text-[#6B7A3A] hover:text-[#7A9B3A] font-medium">
+                          <a href={`mailto:${(partner as any).email}`} className="flex items-center gap-2 text-xs text-[#4E6327] hover:text-[#67843A] font-medium">
                             <span>Email:</span> {(partner as any).email}
                           </a>
                         )}
@@ -128,7 +128,7 @@ export function OurPartners() {
           </div>
         ))}
 
-        <div className="bg-[#7A9B3A] rounded-2xl p-10 text-white text-center mt-6">
+        <div className="bg-[#67843A] rounded-2xl p-10 text-white text-center mt-6">
           <h2 className="text-3xl font-bold mb-3">Become a Partner</h2>
           <p className="text-white/90 mb-2 max-w-xl mx-auto leading-relaxed">
             Are you an organization, clinic, studio, or institution that shares our commitment to inclusive, compassionate education?
@@ -137,7 +137,7 @@ export function OurPartners() {
           <p className="text-white/70 text-sm mb-6">We welcome partnerships from healthcare providers, educational institutions, NGOs, studios, and community organizations.</p>
           <a
             href="/contact"
-            className="inline-block bg-white text-[#6B7A3A] font-semibold px-10 py-3 rounded-full hover:bg-[#E8DCC4] transition-colors text-base"
+            className="inline-block bg-white text-[#4E6327] font-semibold px-10 py-3 rounded-full hover:bg-[#E4DCC6] transition-colors text-base"
           >
             Get in Touch
           </a>

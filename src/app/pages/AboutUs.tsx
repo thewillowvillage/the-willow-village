@@ -38,7 +38,7 @@ export function AboutUs() {
   return (
     <div className="pt-24 pb-16">
       {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white py-20">
+      <section className="bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -65,10 +65,10 @@ export function AboutUs() {
               viewport={{ once: true }}
             >
               <div className="flex items-center gap-4 mb-6">
-                <div className="w-16 h-16 bg-[#7A9B3A]/20 rounded-full flex items-center justify-center">
-                  <Eye className="w-8 h-8 text-[#7A9B3A]" />
+                <div className="w-16 h-16 bg-[#67843A]/20 rounded-full flex items-center justify-center">
+                  <Eye className="w-8 h-8 text-[#67843A]" />
                 </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A]">Our Vision</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327]">Our Vision</h2>
               </div>
               <p className="text-lg text-gray-700 leading-relaxed">
                 To provide a peaceful, inclusive environment where every child feels valued, respected, and empowered to learn at their own pace. We envision a future where all children, regardless of their learning style or challenges, have access to quality education that celebrates their individuality.
@@ -92,7 +92,7 @@ export function AboutUs() {
       </section>
 
       {/* Our Mission */}
-      <section className="py-16 bg-gradient-to-b from-[#F9F7F3] to-white">
+      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -116,25 +116,25 @@ export function AboutUs() {
               className="order-1 lg:order-2"
             >
               <div className="flex items-center gap-4 mb-6">
-                <div className="w-16 h-16 bg-[#8BB8E8]/20 rounded-full flex items-center justify-center">
-                  <Target className="w-8 h-8 text-[#8BB8E8]" />
+                <div className="w-16 h-16 bg-[#7C9A52]/20 rounded-full flex items-center justify-center">
+                  <Target className="w-8 h-8 text-[#7C9A52]" />
                 </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A]">Our Mission</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327]">Our Mission</h2>
               </div>
               <p className="text-lg text-gray-700 leading-relaxed mb-6">
                 To support academic, emotional, and social growth through personalized learning experiences rooted in Montessori principles and specialized support services.
               </p>
               <div className="space-y-3">
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-6 h-6 text-[#7A9B3A] mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-[#67843A] mt-1 flex-shrink-0" />
                   <p className="text-gray-700">Foster independence and confidence in every child</p>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-6 h-6 text-[#7A9B3A] mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-[#67843A] mt-1 flex-shrink-0" />
                   <p className="text-gray-700">Provide individualized learning plans for diverse needs</p>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-6 h-6 text-[#7A9B3A] mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-[#67843A] mt-1 flex-shrink-0" />
                   <p className="text-gray-700">Create a supportive community for families and children</p>
                 </div>
               </div>
@@ -153,7 +153,7 @@ export function AboutUs() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">
               Why Choose The Willow Village?
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
@@ -169,12 +169,12 @@ export function AboutUs() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-white to-[#F9F7F3] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E8DCC4] hover:scale-105"
+                className="bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] hover:scale-105"
               >
-                <div className="w-14 h-14 bg-[#7A9B3A]/20 rounded-full flex items-center justify-center mb-4">
-                  <item.icon className="w-7 h-7 text-[#7A9B3A]" />
+                <div className="w-14 h-14 bg-[#67843A]/20 rounded-full flex items-center justify-center mb-4">
+                  <item.icon className="w-7 h-7 text-[#67843A]" />
                 </div>
-                <h3 className="text-xl font-bold text-[#6B7A3A] mb-3">{item.title}</h3>
+                <h3 className="text-xl font-bold text-[#4E6327] mb-3">{item.title}</h3>
                 <p className="text-gray-600 leading-relaxed">{item.description}</p>
               </motion.div>
             ))}
@@ -183,7 +183,7 @@ export function AboutUs() {
       </section>
 
       {/* Trust & Confidentiality */}
-      <section className="py-16 bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white">
+      <section className="py-16 bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -192,7 +192,7 @@ export function AboutUs() {
             viewport={{ once: true }}
             className="text-center max-w-4xl mx-auto"
           >
-            <Shield className="w-16 h-16 mx-auto mb-6 text-[#F4E5C7]" />
+            <Shield className="w-16 h-16 mx-auto mb-6 text-[#F1E7CE]" />
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Built on Trust & Confidentiality
             </h2>
@@ -222,17 +222,17 @@ export function AboutUs() {
       </section>
 
       {/* Maria Montessori Tribute */}
-      <section className="py-16 bg-[#F9F7F3]">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border-4 border-[#E8DCC4]"
+            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border border-[#E4DCC6]"
           >
             <div className="max-w-3xl mx-auto text-center">
-              <h2 className="text-2xl md:text-3xl font-bold text-[#6B7A3A] mb-6">
+              <h2 className="text-2xl md:text-3xl font-bold text-[#4E6327] mb-6">
                 Inspired by Maria Montessori
               </h2>
               <p className="text-lg text-gray-700 leading-relaxed italic">

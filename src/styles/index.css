@@ -48,7 +48,7 @@ html {
 /* Customizing the navigation arrows to match your brand green */
 .announcement-drawer .slick-prev:before, 
 .announcement-drawer .slick-next:before {
-  color: #6b7c3f;
+  color: #4E6327;
   font-size: 24px;
 }
 /* Ensure post text is never smaller than 16px on mobile for readability */
@@ -65,4 +65,35 @@ html {
     font-size: 1.5rem !important; /* Larger headlines */
     margin-bottom: 0.75rem;
   }
+}
+/* ---- Professional polish (redesign) ---- */
+::selection {
+  background: #67843a;
+  color: #ffffff;
+}
+
+/* Slick slider dots in brand green */
+.slick-dots li button:before {
+  color: #4e6327;
+  opacity: 0.3;
+  font-size: 9px;
+}
+.slick-dots li.slick-active button:before {
+  color: #4e6327;
+  opacity: 1;
+}
+
+/* Consistent, visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #67843a;
+  outline-offset: 2px;
+}
+
+/* Softer image rendering for photos */
+img {
+  -webkit-user-drag: none;
 }

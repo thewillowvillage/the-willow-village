@@ -46,8 +46,8 @@ const modules = [
 
 export function NeurodiversityCourse() {
   return (
-    <div className="pt-24 min-h-screen bg-[#F9F5EE]">
-      <div className="bg-[#7A9B3A] text-white py-16 px-4 text-center">
+    <div className="pt-24 min-h-screen bg-[#F7F4EC]">
+      <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] text-white py-16 px-4 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold mb-3">Understanding Neurodiversity</h1>
         <p className="text-white/90 text-lg max-w-2xl mx-auto">
           A Learning Journey for Parents, Teachers &amp; Caregivers
@@ -56,27 +56,27 @@ export function NeurodiversityCourse() {
 
       <div className="max-w-4xl mx-auto px-4 py-14 space-y-8">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
-          <div className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4] text-center">
-            <h3 className="font-bold text-[#6B7A3A] text-base mb-2">Course Dates</h3>
+          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6] text-center">
+            <h3 className="font-bold text-[#4E6327] text-base mb-2">Course Dates</h3>
             <p className="text-lg font-bold text-[#A67C52]">5 December 2026 – 3 January 2027</p>
           </div>
-          <div className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4] text-center">
-            <h3 className="font-bold text-[#6B7A3A] text-base mb-2">Course Fee</h3>
+          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6] text-center">
+            <h3 className="font-bold text-[#4E6327] text-base mb-2">Course Fee</h3>
             <p className="text-lg font-bold text-[#A67C52]">PKR 20,000</p>
           </div>
-          <div className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4] text-center">
-            <h3 className="font-bold text-[#6B7A3A] text-base mb-2">Registration Closes</h3>
+          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6] text-center">
+            <h3 className="font-bold text-[#4E6327] text-base mb-2">Registration Closes</h3>
             <p className="text-lg font-bold text-[#A67C52]">Saturday, 28 November 2026</p>
           </div>
         </div>
 
-        <article className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4]">
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#6B7A3A] mb-4">
+        <article className="bg-white rounded-3xl p-8 shadow-lg border border-[#E4DCC6]">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#4E6327] mb-4">
             Every Child Has a Different Story
           </h2>
           <p className="text-gray-600 leading-relaxed mb-4">
             Kya aap jaante hain? Every child has a different story.{" "}
-            <strong className="text-[#6B7A3A]">Understanding Neurodiversity</strong> is a learning
+            <strong className="text-[#4E6327]">Understanding Neurodiversity</strong> is a learning
             journey created for the adults around the child — parents, teachers and caregivers —
             who want to understand that story better.
           </p>
@@ -94,39 +94,39 @@ export function NeurodiversityCourse() {
           </p>
         </article>
 
-        <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4]">
-          <h2 className="text-2xl font-bold text-[#6B7A3A] mb-4">Who Is This Course For?</h2>
+        <div className="bg-white rounded-3xl p-8 shadow-lg border border-[#E4DCC6]">
+          <h2 className="text-2xl font-bold text-[#4E6327] mb-4">Who Is This Course For?</h2>
           <div className="flex flex-wrap gap-3 mb-6">
             {["Parents", "Teachers", "Caregivers"].map((who) => (
               <span
                 key={who}
-                className="bg-[#7A9B3A] text-white font-semibold px-6 py-2.5 rounded-full text-sm"
+                className="bg-[#67843A] text-white font-semibold px-6 py-2.5 rounded-full text-sm"
               >
                 {who}
               </span>
             ))}
           </div>
-          <h3 className="font-bold text-[#6B7A3A] text-lg mb-2">Who Teaches?</h3>
+          <h3 className="font-bold text-[#4E6327] text-lg mb-2">Who Teaches?</h3>
           <p className="text-gray-600 leading-relaxed">
             Led by experts from the field — sessions are led by faculty of The Willow Village,
             together with external practitioners from the field.
           </p>
         </div>
 
-        <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4]">
-          <h2 className="text-2xl font-bold text-[#6B7A3A] mb-5">4 Modules, 4 Experts</h2>
+        <div className="bg-white rounded-3xl p-8 shadow-lg border border-[#E4DCC6]">
+          <h2 className="text-2xl font-bold text-[#4E6327] mb-5">4 Modules, 4 Experts</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {modules.map((module) => (
               <div
                 key={module.title}
-                className="bg-[#F9F5EE] rounded-2xl p-6 border border-[#E8DCC4] text-center"
+                className="bg-[#F7F4EC] rounded-2xl p-6 border border-[#E4DCC6] text-center"
               >
-                <h3 className="font-bold text-[#6B7A3A] text-base mb-2">{module.title}</h3>
+                <h3 className="font-bold text-[#4E6327] text-base mb-2">{module.title}</h3>
                 <p className="text-lg font-bold text-[#A67C52]">{module.teacher}</p>
               </div>
             ))}
           </div>
-          <h3 className="font-bold text-[#6B7A3A] text-lg mt-8 mb-3">And There&apos;s More</h3>
+          <h3 className="font-bold text-[#4E6327] text-lg mt-8 mb-3">And There&apos;s More</h3>
           <ul className="text-gray-600 leading-relaxed space-y-2 list-disc list-inside">
             <li>
               Orientation, Personal Growth &amp; Mental Health:{" "}
@@ -140,8 +140,8 @@ export function NeurodiversityCourse() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4]">
-            <h3 className="font-bold text-[#6B7A3A] text-lg mb-3">When &amp; Where?</h3>
+          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6]">
+            <h3 className="font-bold text-[#4E6327] text-lg mb-3">When &amp; Where?</h3>
             <p className="text-gray-600 leading-relaxed">
               <strong className="text-[#A67C52]">5 December 2026 – 3 January 2027</strong>
               <br />
@@ -152,8 +152,8 @@ export function NeurodiversityCourse() {
               House# B, 8, Federal B Area Block 12, Gulberg Town, Karachi, 75950
             </p>
           </div>
-          <div className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4]">
-            <h3 className="font-bold text-[#6B7A3A] text-lg mb-3">Course Fee</h3>
+          <div className="bg-white rounded-3xl p-6 shadow-lg border border-[#E4DCC6]">
+            <h3 className="font-bold text-[#4E6327] text-lg mb-3">Course Fee</h3>
             <p className="text-gray-600 leading-relaxed">
               <strong className="text-[#A67C52]">PKR 20,000</strong>
               <br />
@@ -164,8 +164,8 @@ export function NeurodiversityCourse() {
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4]">
-          <h2 className="text-2xl font-bold text-[#6B7A3A] mb-2 text-center">
+        <div className="bg-white rounded-3xl p-8 shadow-lg border border-[#E4DCC6]">
+          <h2 className="text-2xl font-bold text-[#4E6327] mb-2 text-center">
             Course Slides
           </h2>
           <p className="text-gray-500 text-sm text-center mb-6">
@@ -178,18 +178,18 @@ export function NeurodiversityCourse() {
                 src={slide.src}
                 alt={slide.alt}
                 loading="lazy"
-                className="w-full h-auto rounded-xl border border-[#E8DCC4]"
+                className="w-full h-auto rounded-xl border border-[#E4DCC6] shadow-md hover:shadow-xl transition-shadow"
               />
             ))}
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4] text-center">
-          <h2 className="text-2xl font-bold text-[#6B7A3A] mb-4">Register Now</h2>
-          <p className="text-gray-600 text-sm leading-relaxed mb-6">
+        <div className="bg-gradient-to-br from-[#67843A] via-[#4E6327] to-[#42581F] rounded-3xl p-8 shadow-lg text-center">
+          <h2 className="text-2xl font-bold text-white mb-4">Register Now</h2>
+          <p className="text-white/85 text-sm leading-relaxed mb-6 max-w-xl mx-auto">
             Registration closes Saturday, 28 November 2026. Fill in the registration form to book
             your place, or scan the QR code. For questions, call / WhatsApp:{" "}
-            <a href="tel:+923220277871" className="font-semibold text-[#6B7A3A]">
+            <a href="tel:+923220277871" className="font-semibold text-white underline underline-offset-2">
               0322-0277871
             </a>
           </p>
@@ -197,25 +197,27 @@ export function NeurodiversityCourse() {
             href="https://docs.google.com/forms/d/e/1FAIpQLSf-1KE_KtVZTSEV-jnqyURHjOg1N2hVWZ_OHwzuqRnaLyGljQ/viewform"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-[#7A9B3A] text-white font-semibold px-10 py-3.5 rounded-full hover:bg-[#6B7A3A] transition-colors text-base mb-8"
+            className="inline-block bg-white text-[#4E6327] font-semibold px-10 py-3.5 rounded-full shadow-md hover:bg-[#F1E7CE] transition-colors text-base mb-8"
           >
             Register Now
           </a>
           <div>
-            <img
-              src="/neurodiversity-course-qr.png"
-              alt="Scan to Register — Understanding Neurodiversity course registration QR code"
-              className="w-56 h-auto mx-auto rounded-xl border border-[#E8DCC4]"
-            />
-            <p className="text-gray-500 text-sm mt-3">Scan to Register</p>
+            <div className="bg-white rounded-2xl p-3 w-fit mx-auto shadow-md">
+              <img
+                src="/neurodiversity-course-qr.png"
+                alt="Scan to Register — Understanding Neurodiversity course registration QR code"
+                className="w-52 h-auto rounded-lg"
+              />
+            </div>
+            <p className="text-white/85 text-sm mt-3">Scan to Register</p>
           </div>
         </div>
 
-        <div className="bg-[#E8DCC4] rounded-2xl p-6 text-center">
+        <div className="bg-[#EDF2E1] rounded-3xl p-6 text-center border border-[#E4DCC6]">
           <p className="text-gray-700 text-sm leading-relaxed">
-            <strong className="text-[#6B7A3A]">The Willow Village</strong> — Montessori and therapy centre in Karachi.
+            <strong className="text-[#4E6327]">The Willow Village</strong> — Montessori and therapy centre in Karachi.
             Founder: Urooj Shahzad. Timings: 9:00 AM – 9:00 PM. Email:{" "}
-            <strong className="text-[#6B7A3A]">thewillovillage@gmail.com</strong>
+            <strong className="text-[#4E6327]">thewillovillage@gmail.com</strong>
           </p>
         </div>
       </div>

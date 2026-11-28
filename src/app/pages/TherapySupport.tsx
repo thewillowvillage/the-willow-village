@@ -13,7 +13,7 @@ export function TherapySupport() {
         "Communication skills",
         "Confidence building"
       ],
-      color: "#8BB8E8"
+      color: "#7C9A52"
     },
     {
       icon: Hand,
@@ -25,7 +25,7 @@ export function TherapySupport() {
         "Self-care skills",
         "Coordination improvement"
       ],
-      color: "#7A9B3A"
+      color: "#67843A"
     },
     {
       icon: Heart,
@@ -37,7 +37,7 @@ export function TherapySupport() {
         "Positive behavior",
         "Self-control"
       ],
-      color: "#E8A87C"
+      color: "#C08A5B"
     },
     {
       icon: BookOpen,
@@ -49,7 +49,7 @@ export function TherapySupport() {
         "Learning strategies",
         "Progress tracking"
       ],
-      color: "#F4C430"
+      color: "#D9A441"
     }
   ];
 
@@ -83,7 +83,7 @@ export function TherapySupport() {
   return (
     <div className="pt-24 pb-16">
       {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#8BB8E8] to-[#7A9B3A] text-white py-20">
+      <section className="bg-gradient-to-r from-[#7C9A52] to-[#67843A] text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -119,9 +119,9 @@ export function TherapySupport() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-gradient-to-br from-[#7A9B3A] to-[#6B7A3A] text-white rounded-3xl p-8 md:p-12 shadow-2xl text-center"
+            className="bg-gradient-to-br from-[#67843A] to-[#4E6327] text-white rounded-3xl p-8 md:p-12 shadow-2xl text-center"
           >
-            <Shield className="w-16 h-16 mx-auto mb-4 text-[#F4E5C7]" />
+            <Shield className="w-16 h-16 mx-auto mb-4 text-[#F1E7CE]" />
             <h2 className="text-2xl md:text-3xl font-bold mb-4">
               Professional & Confidential Support
             </h2>
@@ -133,7 +133,7 @@ export function TherapySupport() {
       </section>
 
       {/* Therapy Services */}
-      <section className="py-16 bg-gradient-to-b from-[#F9F7F3] to-white">
+      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -142,7 +142,7 @@ export function TherapySupport() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">
               Our Therapy Services
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
@@ -158,7 +158,7 @@ export function TherapySupport() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all border-2 border-[#E8DCC4] overflow-hidden hover:scale-105"
+                className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all border-2 border-[#E4DCC6] overflow-hidden hover:scale-105"
               >
                 <div
                   className="p-6"
@@ -170,11 +170,11 @@ export function TherapySupport() {
                   >
                     <service.icon className="w-8 h-8" style={{ color: service.color }} />
                   </div>
-                  <h3 className="text-2xl font-bold text-[#6B7A3A] mb-3">{service.title}</h3>
+                  <h3 className="text-2xl font-bold text-[#4E6327] mb-3">{service.title}</h3>
                   <p className="text-gray-700 leading-relaxed mb-6">{service.description}</p>
                   
                   <div className="bg-white rounded-xl p-4">
-                    <p className="font-semibold text-[#6B7A3A] mb-3">Benefits:</p>
+                    <p className="font-semibold text-[#4E6327] mb-3">Benefits:</p>
                     <ul className="space-y-2">
                       {service.benefits.map((benefit, i) => (
                         <li key={i} className="flex items-center gap-2 text-gray-600">
@@ -192,7 +192,7 @@ export function TherapySupport() {
       </section>
 
       {/* Session Fees & Therapists */}
-      <section className="py-16 bg-[#F9F5EE]">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -201,7 +201,7 @@ export function TherapySupport() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">
               Session Fees &amp; Our Therapists
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
@@ -222,13 +222,13 @@ export function TherapySupport() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-white rounded-2xl shadow-lg border-2 border-[#E8DCC4] p-6 text-center"
+                className="bg-white rounded-2xl shadow-lg border-2 border-[#E4DCC6] p-6 text-center"
               >
-                <h3 className="text-xl font-bold text-[#6B7A3A] mb-3">{item.title}</h3>
-                <p className="text-2xl font-bold text-[#7A9B3A] mb-1">PKR 1,500</p>
+                <h3 className="text-xl font-bold text-[#4E6327] mb-3">{item.title}</h3>
+                <p className="text-2xl font-bold text-[#67843A] mb-1">PKR 1,500</p>
                 <p className="text-gray-500 text-sm mb-4">per session • 30 minutes</p>
                 <p className="text-gray-700 text-sm">
-                  <span className="font-semibold text-[#6B7A3A]">Therapist: </span>
+                  <span className="font-semibold text-[#4E6327]">Therapist: </span>
                   {item.therapist}
                 </p>
               </motion.div>
@@ -240,11 +240,11 @@ export function TherapySupport() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-2xl shadow-lg border-2 border-[#E8DCC4] p-6 text-center"
+            className="bg-white rounded-2xl shadow-lg border-2 border-[#E4DCC6] p-6 text-center"
           >
-            <h3 className="text-xl font-bold text-[#6B7A3A] mb-2">Initial Assessment</h3>
+            <h3 className="text-xl font-bold text-[#4E6327] mb-2">Initial Assessment</h3>
             <p className="text-gray-700">
-              <span className="text-2xl font-bold text-[#7A9B3A]">PKR 1,500</span>
+              <span className="text-2xl font-bold text-[#67843A]">PKR 1,500</span>
               <span className="text-gray-500 text-sm"> • 30 minutes</span>
             </p>
           </motion.div>
@@ -252,7 +252,7 @@ export function TherapySupport() {
       </section>
 
       {/* Evening OPD */}
-      <section className="py-16 bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white">
+      <section className="py-16 bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -285,7 +285,7 @@ export function TherapySupport() {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">
               Our Support Process
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
@@ -303,16 +303,16 @@ export function TherapySupport() {
                 viewport={{ once: true }}
                 className="relative"
               >
-                <div className="bg-gradient-to-br from-white to-[#F9F7F3] rounded-2xl shadow-lg hover:shadow-xl transition-all border-2 border-[#E8DCC4] p-6 h-full hover:scale-105">
-                  <div className="w-12 h-12 bg-[#7A9B3A] text-white rounded-full flex items-center justify-center font-bold text-xl mb-4">
+                <div className="bg-gradient-to-br from-white to-[#F7F4EC] rounded-2xl shadow-lg hover:shadow-xl transition-all border-2 border-[#E4DCC6] p-6 h-full hover:scale-105">
+                  <div className="w-12 h-12 bg-[#67843A] text-white rounded-full flex items-center justify-center font-bold text-xl mb-4">
                     {step.step}
                   </div>
-                  <step.icon className="w-10 h-10 text-[#7A9B3A] mb-4" />
-                  <h3 className="text-xl font-bold text-[#6B7A3A] mb-3">{step.title}</h3>
+                  <step.icon className="w-10 h-10 text-[#67843A] mb-4" />
+                  <h3 className="text-xl font-bold text-[#4E6327] mb-3">{step.title}</h3>
                   <p className="text-gray-600 leading-relaxed">{step.description}</p>
                 </div>
                 {index < processSteps.length - 1 && (
-                  <div className="hidden lg:block absolute top-1/2 -right-3 w-6 h-0.5 bg-[#E8DCC4]"></div>
+                  <div className="hidden lg:block absolute top-1/2 -right-3 w-6 h-0.5 bg-[#E4DCC6]"></div>
                 )}
               </motion.div>
             ))}
@@ -321,16 +321,16 @@ export function TherapySupport() {
       </section>
 
       {/* What We Offer */}
-      <section className="py-16 bg-gradient-to-b from-[#F9F7F3] to-white">
+      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border-4 border-[#8BB8E8]"
+            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border-4 border-[#7C9A52]"
           >
-            <h2 className="text-2xl md:text-3xl font-bold text-[#6B7A3A] mb-8 text-center">
+            <h2 className="text-2xl md:text-3xl font-bold text-[#4E6327] mb-8 text-center">
               What Makes Our Support Special
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -348,10 +348,10 @@ export function TherapySupport() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.3, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="bg-gradient-to-br from-[#F9F7F3] to-white rounded-xl p-6 shadow-md hover:shadow-lg transition-all"
+                  className="bg-gradient-to-br from-[#F7F4EC] to-white rounded-xl p-6 shadow-md hover:shadow-lg transition-all"
                 >
                   <div className="text-4xl mb-3">{item.emoji}</div>
-                  <h3 className="font-bold text-[#6B7A3A] mb-2">{item.title}</h3>
+                  <h3 className="font-bold text-[#4E6327] mb-2">{item.title}</h3>
                   <p className="text-sm text-gray-600">{item.desc}</p>
                 </motion.div>
               ))}
@@ -361,7 +361,7 @@ export function TherapySupport() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-16 bg-gradient-to-r from-[#7A9B3A] to-[#8BB8E8] text-white">
+      <section className="py-16 bg-gradient-to-r from-[#67843A] to-[#7C9A52] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -378,13 +378,13 @@ export function TherapySupport() {
             <div className="flex flex-wrap justify-center gap-4">
               <a
                 href="tel:+923220277871"
-                className="bg-white text-[#7A9B3A] px-8 py-4 rounded-full font-bold text-lg hover:bg-[#E8DCC4] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-white text-[#67843A] px-8 py-4 rounded-full font-bold text-lg hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Call: +92 322 0277871
               </a>
               <a
                 href="#contact"
-                className="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#7A9B3A] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#67843A] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Book Assessment
               </a>

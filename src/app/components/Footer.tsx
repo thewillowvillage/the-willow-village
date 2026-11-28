@@ -1,70 +1,80 @@
 import { Link } from "react-router";
-import { Phone, Mail, MapPin, Heart } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Heart, Leaf } from "lucide-react";
 
-<img src="logo.png" alt="logo" />
 export function Footer() {
   return (
-    <footer className="bg-[#6B7A3A] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+    <footer className="bg-[#2C3D1C] text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* About */}
           <div>
-            <img src="/logo.png" alt="The Willow Village" className="h-20 w-auto mb-4" />
-            <div className="font-bold text-[#F4E5C7] text-lg">The Willow Village</div>
-              <div className="text-sm text-[#A67C52] italic">Shaping Independent Thinkers</div>
-            <p className="text-sm text-white/90 leading-relaxed">
+            <div className="bg-white rounded-2xl p-2.5 w-fit mb-4 shadow-md">
+              <img src="/logo.png" alt="The Willow Village" className="h-16 w-auto" />
+            </div>
+            <div className="font-bold text-[#F1E7CE] text-lg">The Willow Village</div>
+            <div className="text-sm text-white/60 italic mb-3">Shaping Independent Thinkers</div>
+            <p className="text-sm text-white/85 leading-relaxed">
               A nurturing Montessori environment for early learners and children requiring special support.
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h3 className="font-bold text-lg mb-4">Quick Links</h3>
-            <ul className="space-y-2">
-              <li><Link to="/about" className="text-sm hover:text-[#F4E5C7] transition-colors">About Us</Link></li>
-              <li><Link to="/programs" className="text-sm hover:text-[#F4E5C7] transition-colors">Programs</Link></li>
-              <li><Link to="/therapy" className="text-sm hover:text-[#F4E5C7] transition-colors">Therapy & Support</Link></li>
-              <li><Link to="/admissions" className="text-sm hover:text-[#F4E5C7] transition-colors">Admissions</Link></li>
+            <h3 className="font-bold text-lg mb-4 text-[#F1E7CE]">Quick Links</h3>
+            <ul className="space-y-2.5">
+              <li><Link to="/about" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">About Us</Link></li>
+              <li><Link to="/programs" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">Programs</Link></li>
+              <li><Link to="/therapy" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">Therapy & Support</Link></li>
+              <li><Link to="/admissions" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">Admissions</Link></li>
+              <li><Link to="/courses/neurodiversity" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">Neurodiversity Course</Link></li>
+              <li><Link to="/gallery" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">Gallery</Link></li>
+              <li><Link to="/contact" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">Contact</Link></li>
             </ul>
           </div>
 
           {/* Programs */}
           <div>
-            <h3 className="font-bold text-lg mb-4">Our Programs</h3>
-            <ul className="space-y-2 text-sm text-white/90">
-              <li>🌸 Montessori (2.5-6 years)</li>
-              <li>🌿 Therapy Center</li>
-              <li>🎯 Individual Learning Plans</li>
-              <li>💬 Speech Therapy</li>
-              <li>🧩 Behavior Support</li>
+            <h3 className="font-bold text-lg mb-4 text-[#F1E7CE]">Our Programs</h3>
+            <ul className="space-y-2.5 text-sm text-white/85">
+              <li className="flex items-center gap-2"><Leaf className="w-4 h-4 text-[#9DBE6B] shrink-0" /> Montessori (2.5-6 years)</li>
+              <li className="flex items-center gap-2"><Leaf className="w-4 h-4 text-[#9DBE6B] shrink-0" /> Therapy Center</li>
+              <li className="flex items-center gap-2"><Leaf className="w-4 h-4 text-[#9DBE6B] shrink-0" /> Individual Learning Plans</li>
+              <li className="flex items-center gap-2"><Leaf className="w-4 h-4 text-[#9DBE6B] shrink-0" /> Speech Therapy</li>
+              <li className="flex items-center gap-2"><Leaf className="w-4 h-4 text-[#9DBE6B] shrink-0" /> Behavior Support</li>
             </ul>
           </div>
 
           {/* Contact Info */}
           <div>
-            <h3 className="font-bold text-lg mb-4">Contact Us</h3>
-            <ul className="space-y-3">
-              <li className="flex items-center gap-2 text-sm">
-                <Phone className="w-4 h-4" />
-                <span>+92 322 0277871</span>
+            <h3 className="font-bold text-lg mb-4 text-[#F1E7CE]">Contact Us</h3>
+            <ul className="space-y-3.5">
+              <li className="flex items-center gap-2.5 text-sm">
+                <Phone className="w-4 h-4 text-[#9DBE6B] shrink-0" />
+                <a href="tel:+923220277871" className="hover:text-[#F1E7CE] transition-colors">+92 322 0277871</a>
               </li>
-              <li className="flex items-center gap-2 text-sm">
-                <Mail className="w-4 h-4" />
-                <span>thewillovillage@gmail.com</span>
+              <li className="flex items-center gap-2.5 text-sm">
+                <Mail className="w-4 h-4 text-[#9DBE6B] shrink-0" />
+                <a href="mailto:thewillovillage@gmail.com" className="hover:text-[#F1E7CE] transition-colors break-all">thewillovillage@gmail.com</a>
               </li>
-              <li className="flex items-start gap-2 text-sm">
-                <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
+              <li className="flex items-start gap-2.5 text-sm">
+                <Clock className="w-4 h-4 mt-0.5 text-[#9DBE6B] shrink-0" />
+                <span>Monday - Friday: 9:00 AM - 9:00 PM</span>
+              </li>
+              <li className="flex items-start gap-2.5 text-sm">
+                <MapPin className="w-4 h-4 mt-0.5 text-[#9DBE6B] shrink-0" />
                 <span>House# B, 8, Federal B Area Block 12 Gulberg Town, Karachi, 75950</span>
               </li>
             </ul>
           </div>
         </div>
+      </div>
 
-        <div className="border-t border-white/20 mt-8 pt-6 text-center text-sm">
-          <p className="flex items-center justify-center gap-1">
+      <div className="bg-black/20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-center text-sm">
+          <p className="flex items-center justify-center gap-1.5 text-white/90">
             Made with <Heart className="w-4 h-4 text-red-400 fill-red-400" /> for every child's unique journey
           </p>
-          <p className="mt-2 text-white/70">
+          <p className="mt-1.5 text-white/60">
             © 2026 The Willow Village. All rights reserved.
           </p>
         </div>

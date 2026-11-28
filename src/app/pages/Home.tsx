@@ -88,7 +88,7 @@ const features = [
     icon: Heart,
     title: "Safe & Nurturing Environment",
     description: "A peaceful, inclusive space where every child feels valued and protected",
-    color: "#7A9B3A"
+    color: "#67843A"
   },
   {
     icon: Users,
@@ -100,19 +100,19 @@ const features = [
     icon: Award,
     title: "Professional Support",
     description: "Trained Montessori teachers and special education professionals",
-    color: "#F4C430"
+    color: "#D9A441"
   },
   {
     icon: Sparkles,
     title: "Small Class Size",
     description: "Limited seats for quality education and meaningful interactions",
-    color: "#8BB8E8"
+    color: "#7C9A52"
   },
   {
     icon: Brain,
     title: "Therapy / Support Sessions",
     description: "Specialized programs including speech, occupational, and behavioral therapy",
-    color: "#E8A87C"
+    color: "#C08A5B"
   },
 ];
 
@@ -121,7 +121,7 @@ const signaturePrograms = [
     icon: School,
     title: "Care Bridge Initiative",
     description: "We collaborate with mainstream schools to make classrooms more inclusive for children with special needs.",
-    color: "#7A9B3A",
+    color: "#67843A",
     points: [
       "Teacher guidance for inclusive classroom strategies",
       "Parent meetings to build practical home-school support",
@@ -147,7 +147,7 @@ const signaturePrograms = [
     icon: HandHeart,
     title: "Together We Care",
     description: "Our community service program provides free workshops and camps for parents who want to support and empower their children.",
-    color: "#8BB8E8",
+    color: "#7C9A52",
     points: [
       "Free parent workshops and awareness camps",
       "Guidance on child development and behavior support",
@@ -228,7 +228,7 @@ export function Home() {
           className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#22331B]/85 via-[#22331B]/45 to-transparent" />
       </div>
     ))}
   </Slider>
@@ -240,7 +240,7 @@ export function Home() {
           {currentSlide.title}
         </h1>
 
-        <p className="text-base sm:text-xl lg:text-2xl text-[#F4E5C7] mb-3 font-bold italic">
+        <p className="text-base sm:text-xl lg:text-2xl text-[#F1E7CE] mb-3 font-bold italic">
           {currentSlide.subtitle}
         </p>
 
@@ -251,7 +251,7 @@ export function Home() {
         <div className="flex flex-nowrap gap-2 sm:gap-3">
           <Link
             to={currentSlide.primaryLink}
-            className="inline-block whitespace-nowrap rounded-full bg-[#7A9B3A] px-3 py-3 text-xs font-semibold text-white sm:px-8 sm:py-4 sm:text-base"
+            className="inline-block whitespace-nowrap rounded-full bg-[#67843A] px-3 py-3 text-xs font-semibold text-white sm:px-8 sm:py-4 sm:text-base"
           >
             {currentSlide.primaryButton}
           </Link>
@@ -260,7 +260,7 @@ export function Home() {
               href={currentSlide.secondaryLink}
               target="_blank"
               rel="noreferrer"
-              className="inline-block whitespace-nowrap rounded-full border-2 border-white bg-white/10 px-3 py-3 text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#6B7A3A] sm:px-8 sm:py-4 sm:text-base"
+              className="inline-block whitespace-nowrap rounded-full border-2 border-white bg-white/10 px-3 py-3 text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#4E6327] sm:px-8 sm:py-4 sm:text-base"
             >
               {currentSlide.secondaryButton}
             </a>
@@ -272,7 +272,7 @@ export function Home() {
 </section>
 
       {/* About Short Intro */}
-      <section className="py-16 bg-gradient-to-b from-white to-[#F9F7F3]">
+      <section className="py-16 bg-gradient-to-b from-white to-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -281,7 +281,7 @@ export function Home() {
             viewport={{ once: true }}
             className="text-center max-w-4xl mx-auto"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-6">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-6">
               Welcome to The Willow Village
             </h2>
             <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
@@ -291,26 +291,26 @@ export function Home() {
         </div>
       </section>
       {/* CEO Message */}
-<section style={{padding: '60px 20px', background: '#F9F5EE'}}>
+<section style={{padding: '60px 20px', background: '#F7F4EC'}}>
   <div style={{maxWidth: '900px', margin: '0 auto'}}>
-    <p style={{textAlign: 'center', color: '#6B7A3A', fontWeight: 'bold', fontSize: '14px', marginBottom: '8px'}}>A Message from Our Founder</p>
-    <h2 style={{textAlign: 'center', color: '#6B7A3A', fontSize: '32px', fontWeight: 'bold', marginBottom: '40px'}}>CEO & Founder's Message</h2>
+    <p style={{textAlign: 'center', color: '#4E6327', fontWeight: 'bold', fontSize: '14px', marginBottom: '8px'}}>A Message from Our Founder</p>
+    <h2 style={{textAlign: 'center', color: '#4E6327', fontSize: '32px', fontWeight: 'bold', marginBottom: '40px'}}>CEO & Founder's Message</h2>
     <div style={{background: 'white', borderRadius: '24px', boxShadow: '0 10px 40px rgba(0,0,0,0.1)', overflow: 'hidden', display: 'flex', flexWrap: 'wrap'}}>
       <div style={{flex: '1', minWidth: '300px', position: 'relative'}}>
         <img src="/ceo-urooj.jpeg" alt="Urooj Shahzad" style={{width: '100%', height: '100%', minHeight: '400px', objectFit: 'cover', objectPosition: 'top'}} />
       </div>
       <div style={{flex: '1', minWidth: '300px', padding: '40px'}}>
-        <p style={{fontSize: '80px', color: '#7A9B3A', opacity: 0.3, lineHeight: 1, marginBottom: '10px'}}>"</p>
+        <p style={{fontSize: '80px', color: '#67843A', opacity: 0.3, lineHeight: 1, marginBottom: '10px'}}>"</p>
         <p style={{color: '#555', lineHeight: '1.8', marginBottom: '20px'}}>I am committed to creating a community where differences are celebrated, kindness is lived every day, and every child truly belongs. Inclusion is not just my mission — it is my heart.</p>
-        <div style={{borderLeft: '4px solid #7A9B3A', paddingLeft: '16px', marginBottom: '20px', background: '#F9F5EE', padding: '16px', borderRadius: '0 12px 12px 0'}}>
-          <p style={{color: '#6B7A3A', fontWeight: 'bold', textAlign: 'right', direction: 'rtl', fontSize: '18px'}}>"ہر بچہ ایک روشنی ہے، بس اُسے چمکنے کا موقع چاہیے۔"</p>
+        <div style={{borderLeft: '4px solid #67843A', paddingLeft: '16px', marginBottom: '20px', background: '#F7F4EC', padding: '16px', borderRadius: '0 12px 12px 0'}}>
+          <p style={{color: '#4E6327', fontWeight: 'bold', textAlign: 'right', direction: 'rtl', fontSize: '18px'}}>"ہر بچہ ایک روشنی ہے، بس اُسے چمکنے کا موقع چاہیے۔"</p>
           <p style={{color: '#888', fontSize: '13px', fontStyle: 'italic', marginTop: '8px'}}>"Every child is a light — they just need the chance to shine."</p>
         </div>
         <p style={{color: '#555', lineHeight: '1.8', marginBottom: '24px'}}>Together, we are building a place where every child can shine. 🌿</p>
-        <div style={{borderTop: '1px solid #E8DCC4', paddingTop: '16px', display: 'flex', alignItems: 'center', gap: '12px'}}>
-          <div style={{width: '48px', height: '48px', background: '#7A9B3A', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 'bold', fontSize: '18px'}}>U</div>
+        <div style={{borderTop: '1px solid #E4DCC6', paddingTop: '16px', display: 'flex', alignItems: 'center', gap: '12px'}}>
+          <div style={{width: '48px', height: '48px', background: '#67843A', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 'bold', fontSize: '18px'}}>U</div>
           <div>
-            <p style={{fontWeight: 'bold', color: '#6B7A3A'}}>Urooj Shahzad</p>
+            <p style={{fontWeight: 'bold', color: '#4E6327'}}>Urooj Shahzad</p>
             <p style={{fontSize: '13px', color: '#A67C52'}}>CEO & Founder, The Willow Village</p>
           </div>
         </div>
@@ -321,15 +321,15 @@ export function Home() {
 
 
 {/* Auto-Sliding Announcement Drawer */}
-<section className="py-12 bg-[#fdfdf7] border-y border-[#e8e8d5]">
+<section className="py-12 bg-[#FBF9F3] border-y border-[#E3E7D2]">
   <div className="container mx-auto px-4">
     <div className="mb-8 flex items-center justify-between">
-      <h3 className="text-2xl font-bold text-[#6b7c3f]">Latest Announcements</h3>
-      <div className="h-1 flex-grow mx-4 bg-[#6b7c3f]/10 rounded-full" />
+      <h3 className="text-2xl font-bold text-[#4E6327]">Latest Announcements</h3>
+      <div className="h-1 flex-grow mx-4 bg-[#4E6327]/10 rounded-full" />
     </div>
 
     <div className="mb-8 text-center">
-      <Link to="/courses/neurodiversity" className="inline-block bg-[#7A9B3A] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#6B7A3A] transition-colors">
+      <Link to="/courses/neurodiversity" className="inline-block bg-[#67843A] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#4E6327] transition-colors">
         🧠 Understanding Neurodiversity Course — Registration Open, Register Now →
       </Link>
     </div>
@@ -365,7 +365,7 @@ export function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center text-[#6B7A3A] mb-12"
+            className="text-3xl md:text-4xl font-bold text-center text-[#4E6327] mb-12"
           >
             Why Choose The Willow Village?
           </motion.h2>
@@ -377,7 +377,7 @@ export function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-white to-[#F9F7F3] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E8DCC4] hover:scale-105"
+                className="bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] hover:scale-105"
               >
                 <div
                   className="w-16 h-16 rounded-full flex items-center justify-center mb-4"
@@ -385,7 +385,7 @@ export function Home() {
                 >
                   <feature.icon className="w-8 h-8" style={{ color: feature.color }} />
                 </div>
-                <h3 className="text-xl font-bold text-[#6B7A3A] mb-3">{feature.title}</h3>
+                <h3 className="text-xl font-bold text-[#4E6327] mb-3">{feature.title}</h3>
                 <p className="text-gray-600 leading-relaxed">{feature.description}</p>
               </motion.div>
             ))}
@@ -394,14 +394,14 @@ export function Home() {
       </section>
 
       {/* Our Programs Section */}
-      <section className="py-16 bg-gradient-to-b from-[#F9F7F3] to-white">
+      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center text-[#6B7A3A] mb-4"
+            className="text-3xl md:text-4xl font-bold text-center text-[#4E6327] mb-4"
           >
             Our Programs
           </motion.h2>
@@ -417,7 +417,7 @@ export function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.12 }}
                 viewport={{ once: true }}
-                className="bg-white rounded-3xl shadow-xl overflow-hidden border-4 border-[#E8DCC4] hover:shadow-2xl transition-all"
+                className="bg-white rounded-3xl shadow-xl overflow-hidden border border-[#E4DCC6] hover:shadow-2xl transition-all"
               >
                 <div className="p-6 text-white" style={{ backgroundColor: program.color }}>
                   <program.icon className="w-10 h-10 mb-4" />
@@ -458,7 +458,7 @@ export function Home() {
             className="text-center max-w-4xl mx-auto mb-12"
           >
             <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Ages 4 to 15 Years</p>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#6B7A3A] mb-4">After School Program</h2>
+            <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">After School Program</h2>
             <p className="text-lg text-gray-700 leading-relaxed">
               A supportive after-school program for children who need extra therapeutic care, learning support, and confidence-building after regular school hours.
             </p>
@@ -470,7 +470,7 @@ export function Home() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="bg-gradient-to-br from-[#6B7A3A] to-[#A67C52] rounded-3xl p-8 md:p-10 text-white shadow-xl"
+              className="bg-gradient-to-br from-[#4E6327] to-[#A67C52] rounded-3xl p-8 md:p-10 text-white shadow-xl"
             >
               <Sparkles className="w-14 h-14 mb-6" />
               <h3 className="text-3xl font-bold mb-5">Care Beyond School Hours</h3>
@@ -491,12 +491,12 @@ export function Home() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="bg-[#F9F7F3] rounded-2xl p-6 border border-[#E8DCC4] shadow-md hover:shadow-lg transition-shadow"
+                  className="bg-[#F7F4EC] rounded-2xl p-6 border border-[#E4DCC6] shadow-md hover:shadow-lg transition-shadow"
                 >
-                  <div className="w-14 h-14 bg-[#7A9B3A]/15 rounded-full flex items-center justify-center mb-4">
-                    <therapy.icon className="w-7 h-7 text-[#7A9B3A]" />
+                  <div className="w-14 h-14 bg-[#67843A]/15 rounded-full flex items-center justify-center mb-4">
+                    <therapy.icon className="w-7 h-7 text-[#67843A]" />
                   </div>
-                  <h3 className="text-xl font-bold text-[#6B7A3A] mb-3">{therapy.title}</h3>
+                  <h3 className="text-xl font-bold text-[#4E6327] mb-3">{therapy.title}</h3>
                   <p className="text-gray-700 leading-relaxed">{therapy.description}</p>
                 </motion.div>
               ))}
@@ -513,7 +513,7 @@ export function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-gradient-to-r from-[#6B7A3A] via-[#7A9B3A] to-[#A67C52] rounded-3xl p-8 md:p-12 text-white shadow-2xl"
+            className="bg-gradient-to-r from-[#4E6327] via-[#67843A] to-[#A67C52] rounded-3xl p-8 md:p-12 text-white shadow-2xl"
           >
             <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-8 items-center">
               <div>
@@ -527,14 +527,14 @@ export function Home() {
                 </p>
               </div>
               <div className="bg-white rounded-2xl p-6 text-gray-700 shadow-xl">
-                <h3 className="text-2xl font-bold text-[#6B7A3A] mb-5 flex items-center gap-3">
+                <h3 className="text-2xl font-bold text-[#4E6327] mb-5 flex items-center gap-3">
                   <BriefcaseBusiness className="w-7 h-7" />
                   Open across multiple domains
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {internshipHighlights.map((item) => (
-                    <div key={item} className="flex items-start gap-3 bg-[#F9F7F3] rounded-xl p-4">
-                      <BadgeCheck className="w-5 h-5 text-[#7A9B3A] mt-1 flex-shrink-0" />
+                    <div key={item} className="flex items-start gap-3 bg-[#F7F4EC] rounded-xl p-4">
+                      <BadgeCheck className="w-5 h-5 text-[#67843A] mt-1 flex-shrink-0" />
                       <span>{item}</span>
                     </div>
                   ))}
@@ -543,7 +543,7 @@ export function Home() {
                   href={whatsappInternshipLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-block bg-[#7A9B3A] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#6B7A3A] transition-all"
+                  className="mt-6 inline-block bg-[#67843A] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all"
                 >
                   Apply for Internship
                 </a>
@@ -553,7 +553,7 @@ export function Home() {
         </div>
       </section>
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white">
+      <section className="py-20 bg-gradient-to-r from-[#67843A] to-[#4E6327] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -570,13 +570,13 @@ export function Home() {
             <div className="flex flex-wrap justify-center gap-4">
               <Link
                 to="/admissions"
-                className="bg-white text-[#7A9B3A] px-10 py-4 rounded-full font-bold text-lg hover:bg-[#E8DCC4] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-white text-[#67843A] px-10 py-4 rounded-full font-bold text-lg hover:bg-[#E4DCC6] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Enroll Today
               </Link>
               <Link
                 to="/contact"
-                className="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#7A9B3A] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="bg-transparent border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-[#67843A] transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 Schedule Visit
               </Link>
