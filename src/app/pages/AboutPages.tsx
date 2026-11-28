@@ -46,14 +46,16 @@ export function OurStory() {
 }
 
 export function OurTeam() {
-  const team = [
-    { name: "Ms. Urooj Shehzad", role: "CEO & Founder", bio: "Ms. Urooj Shehzad is the CEO and Founder of The Willow Village. Through her vision and leadership, she has built a compassionate, inclusive, and child-centered environment focused on development, independence, and well-being.", image: "/ceo-urooj.jpeg" },
+  const team: { name: string; role: string; bio: string; image: string; initials?: string }[] = [
+    { name: "Ms. Urooj Shahzad", role: "CEO & Founder", bio: "Ms. Urooj Shahzad is the CEO and Founder of The Willow Village. Through her vision and leadership, she has built a compassionate, inclusive, and child-centered environment focused on development, independence, and well-being.", image: "/ceo-urooj.jpeg" },
     { name: "Ms. Maliha Sajid", role: "Head of Occupational Therapy", bio: "Ms. Maliha Sajid holds a Doctor of Occupational Therapy degree from Ziauddin University and is currently pursuing an MBA in Healthcare Management. She brings valuable expertise in evidence-based care and research.", image: "/msmaliha.png" },
-    { name: "Ms. Urooj Anees", role: "HR", bio: "Ms. Urooj Anees supports employee coordination, recruitment, staff support, and smooth workplace operations. Her people-focused approach helps maintain a positive and professional work environment.", image: "/hr-msurooj.png" },
-    { name: "Sir Mustafa", role: "Occupational Therapist", bio: "Sir Mustafa supports functional development, independence, and overall well-being through a patient-centered approach. His commitment and compassion make him a valuable member of the occupational therapy team.", image: "/sirmustufa.png" },
-    { name: "Ms. Amna Qamar", role: "Head of the Behaviour Department", bio: "Ms. Amna Qamar supports children’s emotional, behavioural, and social development through a compassionate and individualized approach that builds confidence and essential life skills.", image: "/msamnaqamar.png" },
-    { name: "Syed Manzar Naqvi", role: "Head of the Therapeutic Department - Afternoon", bio: "Syed Manzar Naqvi leads the afternoon therapeutic department with a commitment to professional, compassionate, and individualized care that helps individuals work toward their developmental goals.", image: "/sirmazhernaqvi.png" },
-    { name: "Syed Naushad Shaukat", role: "Head of the Speech Department", bio: "Syed Naushad Shaukat supports individuals in developing effective communication and speech skills through compassionate, individualized care and a patient-centered approach.", image: "/sirnaushad.png" },
+    { name: "Ms. Urooj Anees", role: "HR + Remedial Therapist (Academic Coordinator)", bio: "Ms. Urooj Anees supports employee coordination, recruitment, staff support, and smooth workplace operations, and also serves as a remedial therapist and Academic Coordinator. Her people-focused approach helps maintain a positive and professional work environment.", image: "/hr-msurooj.png" },
+    { name: "Sir Mustafa Ghazanfar", role: "Occupational Therapist", bio: "Sir Mustafa Ghazanfar supports functional development, independence, and overall well-being through a patient-centered approach. His commitment and compassion make him a valuable member of the occupational therapy team.", image: "/sirmustufa.png" },
+    { name: "Ms. Amna Qamar", role: "Associate Psychologist", bio: "Ms. Amna Qamar supports children’s emotional, behavioural, and social development through a compassionate and individualized approach that builds confidence and essential life skills.", image: "/msamnaqamar.png" },
+    { name: "Ms. Hania Afzal", role: "Behavior Therapist", bio: "Ms. Hania Afzal is the Behavior Therapist at The Willow Village, supporting children with compassionate, individualized care.", image: "/hania-afzal.png" },
+    { name: "Sir Manzar Abbas", role: "Associate Psychologist (Behaviour Therapist)", bio: "Sir Manzar Abbas supports children through behaviour therapy with a commitment to professional, compassionate, and individualized care that helps individuals work toward their developmental goals.", image: "/sirmazhernaqvi.png" },
+    { name: "Syed Naushad Shaukat", role: "Speech Therapist (ST)", bio: "Syed Naushad Shaukat supports individuals in developing effective communication and speech skills through compassionate, individualized care and a patient-centered approach.", image: "/sirnaushad.png" },
+    { name: "Ms. Muskan Zuberi", role: "Speech Therapist", bio: "Ms. Muskan Zuberi is the Speech Therapist at The Willow Village, supporting children with compassionate, individualized care.", image: "", initials: "MZ" },
   ];
   return (
     <div className="pt-24 min-h-screen bg-[#F9F5EE]">
@@ -65,7 +67,13 @@ export function OurTeam() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {team.map((member) => (
             <div key={member.name} className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4] hover:shadow-lg transition-shadow">
-              <img src={member.image} alt={member.name} className="w-full aspect-[4/5] object-cover rounded-xl mb-5" />
+              {member.image ? (
+                <img src={member.image} alt={member.name} className="w-full aspect-[4/5] object-cover rounded-xl mb-5" />
+              ) : (
+                <div className="w-full aspect-[4/5] rounded-xl mb-5 bg-[#E8DCC4] flex items-center justify-center">
+                  <span className="text-6xl font-bold text-[#6B7A3A]">{member.initials ?? ""}</span>
+                </div>
+              )}
               <h3 className="text-lg font-bold text-[#6B7A3A]">{member.name}</h3>
               <p className="text-[#A67C52] text-sm font-semibold mb-3">{member.role}</p>
               <p className="text-gray-600 text-sm leading-relaxed">{member.bio}</p>
