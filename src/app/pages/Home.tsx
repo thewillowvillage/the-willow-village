@@ -370,7 +370,7 @@ export function Home() {
     <SectionHead eyebrow="A Message from Our Founder" title="CEO & Founder's Message" />
     <div className="bg-[#F7F4EC] rounded-[2.5rem] shadow-2xl overflow-hidden border border-[#E4DCC6] grid grid-cols-1 md:grid-cols-2">
       <div className="relative min-h-[320px]">
-        <img src="/ceo-urooj.jpeg" alt="Urooj Shahzad" className="absolute inset-0 w-full h-full object-cover object-top" />
+        <img src="/urooj-shahzad.jpg" alt="Urooj Shahzad" className="absolute inset-0 w-full h-full object-cover object-top" />
       </div>
       <div className="p-8 md:p-12 flex flex-col justify-center">
         <p aria-hidden className="text-7xl leading-none text-[#6FA83C]/30 font-bold mb-2">"</p>
