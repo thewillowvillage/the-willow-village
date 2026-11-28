@@ -54,7 +54,7 @@ export function Admissions() {
             <div className="space-y-5">
               <div className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4]">
                 <h3 className="text-xl font-bold text-[#6B7A3A] mb-1">Age Group</h3>
-                <p className="text-3xl font-bold text-[#A67C52]">2.5 – 5 Years</p>
+                <p className="text-3xl font-bold text-[#A67C52]">2.5 – 6 Years</p>
               </div>
 
               <div className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4]">
@@ -139,7 +139,7 @@ export function Admissions() {
           <h2 className="text-2xl font-bold text-[#6B7A3A] mb-2">Have Questions?</h2>
           <p className="text-gray-600 mb-1 text-sm">📞 +92-322-0277871</p>
           <p className="text-gray-600 mb-1 text-sm">✉️ thewillovillage@gmail.com</p>
-          <p className="text-gray-600 text-sm">📍 House# B-8 Block 12, Federal B Area, Gulberg Town, Karachi</p>
+          <p className="text-gray-600 text-sm">📍 House# B, 8, Federal B Area Block 12 Gulberg Town, Karachi, 75950</p>
         </section>
 
       </div>

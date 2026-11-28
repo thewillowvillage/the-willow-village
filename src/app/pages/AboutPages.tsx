@@ -16,7 +16,7 @@ export function OurStory() {
         <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4]">
           <h2 className="text-2xl font-bold text-[#6B7A3A] mb-4">Growing Together</h2>
           <p className="text-gray-700 leading-relaxed mb-4">Word spread quickly among Karachi families searching for an inclusive, nurturing environment. What began as a Montessori classroom soon expanded to include a Special Support Program, therapy services, and a dedicated team of educators and therapists.</p>
-          <p className="text-gray-700 leading-relaxed">Today, The Willow Village serves children aged 2.5 to 12 years, offering Montessori education, individualized learning plans, speech therapy, occupational therapy, behavioral therapy, and much more — all under one roof.</p>
+          <p className="text-gray-700 leading-relaxed">Today, The Willow Village serves children aged 2.5 to 15 years, offering Montessori education, individualized learning plans, speech therapy, occupational therapy, behavioral therapy, and much more — all under one roof.</p>
         </div>
         <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E8DCC4]">
           <h2 className="text-2xl font-bold text-[#6B7A3A] mb-6">Our Journey</h2>
@@ -303,7 +303,7 @@ export function CommunityService() {
         <div className="bg-[#7A9B3A] rounded-2xl p-8 text-white text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-3">Empowering Families Through Support and Guidance</h2>
           <p className="text-white/90 max-w-3xl mx-auto">
-            This page can be used to showcase every workshop conducted by The Willow Village, including photos, dates, topics, and parent feedback.
+            Free workshops, camps, and guidance sessions help families understand, support, and empower their children.
           </p>
         </div>
       </div>

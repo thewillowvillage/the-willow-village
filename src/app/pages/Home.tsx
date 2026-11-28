@@ -297,7 +297,7 @@ export function Home() {
     <h2 style={{textAlign: 'center', color: '#6B7A3A', fontSize: '32px', fontWeight: 'bold', marginBottom: '40px'}}>CEO & Founder's Message</h2>
     <div style={{background: 'white', borderRadius: '24px', boxShadow: '0 10px 40px rgba(0,0,0,0.1)', overflow: 'hidden', display: 'flex', flexWrap: 'wrap'}}>
       <div style={{flex: '1', minWidth: '300px', position: 'relative'}}>
-        <img src="/ceo-urooj.jpeg" alt="Urooj Shehzad" style={{width: '100%', height: '100%', minHeight: '400px', objectFit: 'cover', objectPosition: 'top'}} />
+        <img src="/ceo-urooj.jpeg" alt="Urooj Shahzad" style={{width: '100%', height: '100%', minHeight: '400px', objectFit: 'cover', objectPosition: 'top'}} />
       </div>
       <div style={{flex: '1', minWidth: '300px', padding: '40px'}}>
         <p style={{fontSize: '80px', color: '#7A9B3A', opacity: 0.3, lineHeight: 1, marginBottom: '10px'}}>"</p>
@@ -310,7 +310,7 @@ export function Home() {
         <div style={{borderTop: '1px solid #E8DCC4', paddingTop: '16px', display: 'flex', alignItems: 'center', gap: '12px'}}>
           <div style={{width: '48px', height: '48px', background: '#7A9B3A', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 'bold', fontSize: '18px'}}>U</div>
           <div>
-            <p style={{fontWeight: 'bold', color: '#6B7A3A'}}>Urooj Shehzad</p>
+            <p style={{fontWeight: 'bold', color: '#6B7A3A'}}>Urooj Shahzad</p>
             <p style={{fontSize: '13px', color: '#A67C52'}}>CEO & Founder, The Willow Village</p>
           </div>
         </div>

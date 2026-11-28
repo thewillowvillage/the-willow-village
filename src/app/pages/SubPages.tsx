@@ -236,7 +236,7 @@ export function FeesAndScholarships() {
               { program: "Admission Fees", fee: "PKR 10,000", period: "one-time", note: "To enroll a child at The Willow Village" },
               { program: "Inclusive Montessori Program (Without Therapy Sessions)", fee: "PKR 10,000", period: "per month", note: "Includes all learning materials & activities" },
               { program: "Inclusive Montessori Program (With Therapy Sessions)", fee: "PKR 20,000", period: "per month", note: "Includes ILP, one-on-one sessions & group therapy" },
-              { program: "Stationary", fee: "PKR 6,500", period: "per-child", note: "Initial Stationary fee:(one-time) per year" },
+              { program: "Stationery", fee: "PKR 6,500", period: "per-child", note: "Initial Stationery fee:(one-time) per year" },
 
             ].map((item) => (
               <div key={item.program} className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4]">
@@ -330,16 +330,15 @@ export function UpcomingPrograms() {
       <div className="max-w-4xl mx-auto px-4 py-14 space-y-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           {[
-            { icon: "🎨", title: "After-School Enrichment", status: "Coming 2026", desc: "Art, music, STEM, and life skills activities for ages 5–10. Designed to complement formal education with creative and practical experiences." },
-            { icon: "👨‍👩‍👧", title: "Parent Training Workshops", status: "Coming 2026", desc: "Monthly workshops to equip parents with tools, strategies, and emotional support for raising children with learning differences." },
-            { icon: "☀️", title: "Summer Learning Camp", status: "Summer 2026", desc: "A fun-filled summer program combining Montessori-inspired activities, therapy sessions, and recreational outings for all children." },
-            { icon: "🧠", title: "Cognitive Development Program", status: "Coming 2026", desc: "A specialized program for children with memory, attention, and executive function challenges, incorporating the latest cognitive training techniques." },
-            { icon: "📱", title: "Online Therapy Sessions", status: "Coming 2026", desc: "Professional speech, behavioral, and occupational therapy delivered securely online — accessible to families anywhere in Pakistan." },
-            { icon: "🏅", title: "Inclusive Sports Program", status: "Coming 2026", desc: "An adaptive sports and physical activity program designed to build confidence, teamwork, and motor skills in children of all abilities." },
+            { icon: "🎨", title: "After-School Enrichment", desc: "Art, music, STEM, and life skills activities for ages 5–10. Designed to complement formal education with creative and practical experiences." },
+            { icon: "👨‍👩‍👧", title: "Parent Training Workshops", desc: "Monthly workshops to equip parents with tools, strategies, and emotional support for raising children with learning differences." },
+            { icon: "☀️", title: "Summer Learning Camp", desc: "A fun-filled summer program combining Montessori-inspired activities, therapy sessions, and recreational outings for all children." },
+            { icon: "🧠", title: "Cognitive Development Program", desc: "A specialized program for children with memory, attention, and executive function challenges, incorporating the latest cognitive training techniques." },
+            { icon: "📱", title: "Online Therapy Sessions", desc: "Professional speech, behavioral, and occupational therapy delivered securely online — accessible to families anywhere in Pakistan." },
+            { icon: "🏅", title: "Inclusive Sports Program", desc: "An adaptive sports and physical activity program designed to build confidence, teamwork, and motor skills in children of all abilities." },
           ].map((item) => (
             <div key={item.title} className="bg-white rounded-2xl p-6 shadow-md border border-[#E8DCC4]">
               <div className="text-3xl mb-3">{item.icon}</div>
-              <span className="inline-block bg-[#E8DCC4] text-[#6B7A3A] text-xs font-semibold px-3 py-1 rounded-full mb-3">{item.status}</span>
               <h3 className="font-bold text-[#6B7A3A] text-base mb-2">{item.title}</h3>
               <p className="text-gray-600 text-sm leading-relaxed">{item.desc}</p>
             </div>

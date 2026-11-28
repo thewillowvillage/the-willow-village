@@ -95,7 +95,7 @@ export function Contact() {
                   </div>
                   <div>
                     <h3 className="font-bold text-[#6B7A3A] mb-2">Email</h3>
-                    <a href="mailto:info@willowvillage.edu.pk" className="text-lg text-gray-700 hover:text-[#7A9B3A] transition-colors">
+                    <a href="mailto:thewillovillage@gmail.com" className="text-lg text-gray-700 hover:text-[#7A9B3A] transition-colors">
                       thewillovillage@gmail.com
                     </a>
                     <p className="text-sm text-gray-600 mt-1">Send us a detailed message</p>
