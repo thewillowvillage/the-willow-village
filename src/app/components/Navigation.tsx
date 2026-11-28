@@ -133,19 +133,22 @@ export function Navigation() {
           scrolled ? "shadow-lg shadow-black/5" : "shadow-sm"
         } border-b border-[#E4DCC6]/70`}
       >
+        <div aria-hidden className="absolute bottom-0 inset-x-0 h-[2.5px] bg-gradient-to-r from-[#6FA83C] via-[#F5A623] to-[#EF7D5C] opacity-80" />
         <div className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Link
               to="/"
-              className="flex shrink-0 items-center gap-2.5 transition-transform active:scale-95 lg:mr-4"
+              className="flex shrink-0 items-center gap-3 transition-transform active:scale-95 lg:mr-4"
             >
-              <img src="/logo.png" alt="The Willow Village" className="h-11 w-auto sm:h-12" />
+              <span className="flex items-center justify-center bg-[#EDF2E1] rounded-2xl p-1.5 shadow-sm ring-1 ring-[#E4DCC6]">
+                <img src="/logo.png" alt="The Willow Village" className="h-9 w-auto sm:h-10" />
+              </span>
               <div className="flex flex-col">
-                <span className="whitespace-nowrap font-bold text-[#4E6327] text-base leading-tight sm:text-lg tracking-tight">
+                <span className="whitespace-nowrap font-bold text-[#4E6327] text-lg leading-tight sm:text-xl tracking-tight">
                   The Willow Village
                 </span>
-                <span className="whitespace-nowrap text-[9px] text-[#A67C52] italic leading-tight sm:text-[10px] tracking-wide">
+                <span className="whitespace-nowrap text-[10px] text-[#A67C52] italic leading-tight sm:text-[11px] tracking-[0.12em]">
                   Shaping Independent Thinkers
                 </span>
               </div>

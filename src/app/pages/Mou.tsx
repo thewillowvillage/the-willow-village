@@ -69,7 +69,7 @@ export function Mou() {
             <p className="text-lg leading-relaxed text-gray-600">
               This collaboration brings together Sohail University&apos;s academic community and The Willow Village&apos;s hands-on experience in Montessori and therapeutic support. Together, we can turn shared knowledge into practical action.
             </p>
-            <div className="mt-8 flex items-center gap-4 border-l-4 border-[#F5A623] bg-[#F7F4EC] px-5 py-4">
+            <div className="mt-8 flex items-center gap-4 border-l-4 border-[#F5A623] bg-[#F7F4EC] px-5 py-4 rounded-r-3xl">
               <Clock className="h-6 w-6 shrink-0 text-[#A67C52]" />
               <p className="font-semibold text-[#42581F]">School timing: Monday to Friday, 9:00 AM to 9:00 PM</p>
             </div>
@@ -83,7 +83,7 @@ export function Mou() {
             className="grid gap-4 sm:grid-cols-2"
           >
             {collaborationPoints.map((point) => (
-              <div key={point} className="border border-[#E4DCC6] bg-[#F7F4EC] p-5">
+              <div key={point} className="card-lift rounded-3xl border border-[#E4DCC6] bg-[#F7F4EC] p-6 shadow-sm">
                 <CheckCircle2 className="mb-3 h-7 w-7 text-[#6FA83C]" />
                 <p className="font-semibold leading-relaxed text-[#42581F]">{point}</p>
               </div>
@@ -110,14 +110,14 @@ export function Mou() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}
-                className="group overflow-hidden bg-white shadow-md"
+                className="group overflow-hidden bg-white shadow-md rounded-3xl border border-[#E4DCC6]"
               >
                 <img
                   src={photo.src}
                   alt={photo.alt}
                   className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <figcaption className="border border-t-0 border-[#E4DCC6] px-4 py-3 text-sm font-semibold text-[#42581F]">
+                <figcaption className="px-5 py-3.5 text-sm font-semibold text-[#42581F]">
                   Partnership moment {index + 1}
                 </figcaption>
               </motion.figure>
@@ -126,8 +126,8 @@ export function Mou() {
         </div>
       </section>
 
-      <section className="bg-[#42581F] py-16 text-white sm:py-20">
-        <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-12">
+      <section className="relative overflow-hidden bg-[#42581F] py-16 text-white sm:py-20"><div aria-hidden className="pattern-dots absolute inset-0 opacity-30" />
+        <div className="relative mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-12">
           <div className="max-w-2xl">
             <p className="mb-3 text-sm font-bold uppercase tracking-[0.18em] text-[#F5A623]">Open doors, shared impact</p>
             <h2 className="text-3xl font-bold sm:text-4xl">Want to collaborate with The Willow Village?</h2>

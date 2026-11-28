@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
-import { Target, TrendingUp, Users, Award, BookOpen, Brain, Lightbulb, Heart, Sparkles, GraduationCap } from "lucide-react";
+import { Target, TrendingUp, Users, Award, BookOpen, Brain, Lightbulb, Heart, Sparkles, GraduationCap, TreePine } from "lucide-react";
+import { PageHero, SectionHead, Eyebrow } from "../components/design";
 
 export function FutureGoals() {
   const studentGoals = [
@@ -46,37 +47,43 @@ export function FutureGoals() {
       icon: Award,
       title: "Become a Leading Inclusive Montessori Center",
       description: "To be recognized as a trusted early childhood and Therapy Session support learning center in the region",
-      timeline: "3-5 Years"
+      timeline: "3-5 Years",
+      color: "#6FA83C"
     },
     {
       icon: Brain,
       title: "Professional Development",
       description: "Continuously train teachers in Montessori methods, special education strategies, and child psychology",
-      timeline: "Ongoing"
+      timeline: "Ongoing",
+      color: "#45A5C9"
     },
     {
       icon: Heart,
       title: "Expand Therapy Services",
       description: "Add certified speech therapists, occupational therapy room, and child counseling services",
-      timeline: "2-3 Years"
+      timeline: "2-3 Years",
+      color: "#EF7D5C"
     },
     {
       icon: BookOpen,
       title: "Establish Primary Section",
       description: "Gradually expand to Grade 1-5 inclusive education model",
-      timeline: "5-7 Years"
+      timeline: "5-7 Years",
+      color: "#F5A623"
     },
     {
       icon: Users,
       title: "Parent Education Programs",
       description: "Conduct parenting workshops, awareness sessions about ADHD & learning difficulties, and home support training",
-      timeline: "1-2 Years"
+      timeline: "1-2 Years",
+      color: "#2FB3A3"
     },
     {
       icon: Target,
       title: "Digital & Smart Learning",
       description: "Introduce smart boards, digital progress tracking, and parent communication portal",
-      timeline: "2-4 Years"
+      timeline: "2-4 Years",
+      color: "#7FB069"
     }
   ];
 
@@ -104,26 +111,15 @@ export function FutureGoals() {
   ];
 
   return (
-    <div className="pt-24 pb-16">
-      {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-center"
-          >
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">Future Goals</h1>
-            <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
-              Our vision for growth, excellence, and expanded impact
-            </p>
-          </motion.div>
-        </div>
-      </section>
+    <div className="pt-[72px] bg-[#F7F4EC]">
+      <PageHero
+        eyebrow="Looking Ahead"
+        title="Future Goals"
+        subtitle="Our vision for growth, excellence, and expanded impact"
+      />
 
       {/* Introduction */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -140,24 +136,15 @@ export function FutureGoals() {
       </section>
 
       {/* Student Goals */}
-      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-center mb-12"
-          >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">
-              🎓 Future Goals for Our Students
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Every child's success is our priority
-            </p>
-          </motion.div>
+          <SectionHead
+            eyebrow="For Our Students"
+            title="Future Goals for Our Students"
+            lead="Every child's success is our priority"
+          />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {studentGoals.map((goal, index) => (
               <motion.div
                 key={index}
@@ -165,10 +152,11 @@ export function FutureGoals() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all border-2 border-[#E4DCC6] p-6 hover:scale-105"
+                className="card-lift bg-[#F7F4EC] rounded-3xl shadow-md hover:shadow-xl transition-all border border-[#E4DCC6] p-7 overflow-hidden"
               >
+                <div aria-hidden className="h-1.5 -mx-7 -mt-7 mb-6" style={{ backgroundColor: goal.color }} />
                 <div
-                  className="w-14 h-14 rounded-full flex items-center justify-center mb-4"
+                  className="w-14 h-14 rounded-2xl flex items-center justify-center mb-4"
                   style={{ backgroundColor: `${goal.color}20` }}
                 >
                   <goal.icon className="w-7 h-7" style={{ color: goal.color }} />
@@ -182,24 +170,15 @@ export function FutureGoals() {
       </section>
 
       {/* School Vision Goals */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-center mb-12"
-          >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">
-              🌱 Future Goals for The Willow Village
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Building a brighter future through strategic growth
-            </p>
-          </motion.div>
+          <SectionHead
+            eyebrow="For Our School"
+            title="Future Goals for The Willow Village"
+            lead="Building a brighter future through strategic growth"
+          />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {schoolGoals.map((goal, index) => (
               <motion.div
                 key={index}
@@ -207,20 +186,21 @@ export function FutureGoals() {
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-white to-[#F7F4EC] rounded-2xl shadow-lg hover:shadow-xl transition-all border-2 border-[#E4DCC6] overflow-hidden hover:scale-105"
+                className="card-lift bg-white rounded-[2rem] shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] overflow-hidden"
               >
-                <div className="bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient p-4 flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+                <div className="relative p-5 md:p-6 flex items-center justify-between gap-4 overflow-hidden" style={{ backgroundColor: goal.color }}>
+                  <div aria-hidden className="pattern-dots absolute inset-0 opacity-40" />
+                  <div className="relative flex items-center gap-3.5 min-w-0">
+                    <div className="w-11 h-11 shrink-0 bg-white/20 rounded-2xl flex items-center justify-center">
                       <goal.icon className="w-6 h-6 text-white" />
                     </div>
-                    <h3 className="text-xl font-bold text-white">{goal.title}</h3>
+                    <h3 className="text-lg md:text-xl font-bold text-white leading-snug">{goal.title}</h3>
                   </div>
-                  <span className="bg-white/20 backdrop-blur-sm text-white px-3 py-1 rounded-full text-sm font-semibold">
+                  <span className="relative shrink-0 bg-white/25 backdrop-blur-sm text-white px-3.5 py-1.5 rounded-full text-sm font-bold">
                     {goal.timeline}
                   </span>
                 </div>
-                <div className="p-6">
+                <div className="p-6 md:p-7">
                   <p className="text-gray-700 leading-relaxed">{goal.description}</p>
                 </div>
               </motion.div>
@@ -230,18 +210,21 @@ export function FutureGoals() {
       </section>
 
       {/* Safe & Calm Campus */}
-      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border-4 border-[#6FA83C]"
+            className="relative overflow-hidden bg-[#F7F4EC] rounded-[2.5rem] shadow-xl p-8 md:p-14 border border-[#E4DCC6]"
           >
             <div className="text-center max-w-3xl mx-auto">
-              <div className="text-6xl mb-6">🌳</div>
-              <h2 className="text-2xl md:text-3xl font-bold text-[#4E6327] mb-6">
+              <div className="w-20 h-20 mx-auto mb-7 bg-[#6FA83C]/15 rounded-[1.75rem] flex items-center justify-center">
+                <TreePine className="w-10 h-10 text-[#6FA83C]" />
+              </div>
+              <Eyebrow center>Our Dream Campus</Eyebrow>
+              <h2 className="text-2xl md:text-4xl font-bold text-[#4E6327] tracking-tight mb-6">
                 Safe & Calm Learning Campus
               </h2>
               <p className="text-lg text-gray-700 leading-relaxed">
@@ -253,24 +236,15 @@ export function FutureGoals() {
       </section>
 
       {/* 10-Year Vision */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-center mb-12"
-          >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">
-              🌟 Long-Term Dream (10-Year Vision)
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Our aspirational goals for the next decade
-            </p>
-          </motion.div>
+          <SectionHead
+            eyebrow="The Big Picture"
+            title="Long-Term Dream (10-Year Vision)"
+            lead="Our aspirational goals for the next decade"
+          />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {longTermVision.map((item, index) => (
               <motion.div
                 key={index}
@@ -278,11 +252,14 @@ export function FutureGoals() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gradient-to-br from-[#6FA83C] to-[#4E6327] text-white rounded-2xl shadow-lg hover:shadow-xl transition-all p-8 text-center hover:scale-105"
+                className="card-lift relative overflow-hidden bg-gradient-to-br from-[#6FA83C] to-[#4E6327] text-white rounded-[2rem] shadow-lg hover:shadow-2xl transition-all p-8 text-center"
               >
-                <div className="text-6xl mb-4">{item.icon}</div>
-                <h3 className="text-xl font-bold mb-3">{item.title}</h3>
-                <p className="text-white/90">{item.description}</p>
+                <div aria-hidden className="pattern-dots absolute inset-0 opacity-30" />
+                <div className="relative">
+                  <div className="text-6xl mb-4">{item.icon}</div>
+                  <h3 className="text-xl font-bold mb-3">{item.title}</h3>
+                  <p className="text-white/90">{item.description}</p>
+                </div>
               </motion.div>
             ))}
           </div>
@@ -290,23 +267,25 @@ export function FutureGoals() {
       </section>
 
       {/* Based on Maria Montessori */}
-      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 border border-[#E4DCC6]"
+            className="relative overflow-hidden bg-[#F7F4EC] rounded-[2.5rem] shadow-xl p-8 md:p-14 border border-[#E4DCC6]"
           >
-            <div className="text-center max-w-4xl mx-auto">
-              <h2 className="text-2xl md:text-3xl font-bold text-[#4E6327] mb-6">
+            <p aria-hidden className="absolute -top-6 left-8 text-[160px] leading-none text-[#6FA83C]/10 font-bold select-none">"</p>
+            <div className="relative text-center max-w-4xl mx-auto">
+              <Eyebrow center>Our Foundation</Eyebrow>
+              <h2 className="text-2xl md:text-4xl font-bold text-[#4E6327] tracking-tight mb-7">
                 Rooted in Montessori Principles
               </h2>
-              <p className="text-lg text-gray-700 leading-relaxed mb-6 italic">
+              <p className="text-lg md:text-xl text-gray-700 leading-relaxed mb-6 italic">
                 "The child is both a hope and a promise for mankind."
               </p>
-              <p className="text-gray-600 mb-6">— Dr. Maria Montessori</p>
+              <p className="text-gray-600 mb-7">— Dr. Maria Montessori</p>
               <p className="text-lg text-gray-700 leading-relaxed">
                 All our future goals are grounded in the timeless principles introduced by Maria Montessori—respect for the child, hands-on learning, and the belief that every child has incredible potential waiting to be unlocked.
               </p>
@@ -316,18 +295,19 @@ export function FutureGoals() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-16 bg-gradient-to-r from-[#6FA83C] to-[#7FB069] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="relative overflow-hidden py-20 bg-gradient-to-r from-[#6FA83C] to-[#7FB069] text-white">
+        <div aria-hidden className="pattern-dots absolute inset-0 opacity-50" />
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+            <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
               Be Part of Our Journey
             </h2>
-            <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
+            <p className="text-xl text-white/90 mb-9 max-w-3xl mx-auto">
               Join us as we work towards creating a brighter future for all children. Together, we can make a lasting difference.
             </p>
             <div className="flex flex-wrap justify-center gap-4">

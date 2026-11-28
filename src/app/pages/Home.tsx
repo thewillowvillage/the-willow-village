@@ -2,7 +2,8 @@ import { motion } from "motion/react";
 import { Link } from "react-router";
 import Slider from "react-slick";
 import { useState } from "react";
-import { Heart, Users, Award, Sparkles, BookOpen, Brain, HandHeart, School, Ribbon, GraduationCap, BriefcaseBusiness, BadgeCheck } from "lucide-react";
+import { Heart, Users, Award, Sparkles, BookOpen, Brain, HandHeart, School, Ribbon, GraduationCap, BriefcaseBusiness, BadgeCheck, Clock, ArrowRight, CalendarDays, Wallet } from "lucide-react";
+import { Eyebrow, SectionHead } from "../components/design";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 type HeroSlide = {
@@ -33,7 +34,7 @@ const heroSlides: HeroSlide[] = [
     subtitle: "Shaping Independent Thinkers",
     description: "Where learning meets individual care.",
     primaryButton: "Apply Now",
-    primaryLink: "/admissions",
+    primaryLink: "/admissions/apply",
     secondaryButton: "Explore",
     secondaryLink: "/about",
   },
@@ -43,7 +44,7 @@ const heroSlides: HeroSlide[] = [
     subtitle: "Learning Through Care and Support",
     description: "Discover our programs and services.",
     primaryButton: "Apply Now",
-    primaryLink: "/admissions",
+    primaryLink: "/admissions/apply",
     secondaryButton: "Explore",
     secondaryLink: "/programs",
   },
@@ -195,6 +196,33 @@ const afterSchoolTherapies = [
   }
 ];
 
+const quickFacts = [
+  {
+    icon: GraduationCap,
+    color: "#6FA83C",
+    title: "Montessori Program",
+    text: "Child-led learning for ages 2.5–6 years",
+  },
+  {
+    icon: Users,
+    color: "#45A5C9",
+    title: "Admissions Open",
+    text: "Children aged 2.5 to 15 years",
+  },
+  {
+    icon: Brain,
+    color: "#EF7D5C",
+    title: "Therapy & Support Services",
+    text: "Speech, Occupational, Behaviour & Remedial Therapy",
+  },
+  {
+    icon: Clock,
+    color: "#F5A623",
+    title: "School Hours",
+    text: "Monday - Friday: 9:00 AM - 9:00 PM",
+  },
+];
+
 export function Home() {
   const [activeSlide, setActiveSlide] = useState(0);
 
@@ -216,15 +244,14 @@ export function Home() {
   const currentSlide = heroSlides[activeSlide];
 
   return (
-    <div className="pt-16">
-    <div className="pt-4">
+    <div className="pt-[72px]">
       {/* Hero Section with Slider */}
      <section className="relative w-full overflow-hidden">
   <Slider {...sliderSettings}>
     {heroSlides.map((slide, index) => (
       <div
         key={index}
-        className="relative h-[clamp(320px,35vw,460px)] w-full overflow-hidden"
+        className="relative h-[clamp(440px,52vw,640px)] w-full overflow-hidden"
       >
         <img
           src={slide.image}
@@ -232,7 +259,8 @@ export function Home() {
           className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#22331B]/85 via-[#22331B]/45 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#22331B]/90 via-[#22331B]/55 to-[#22331B]/10" />
+        <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#22331B]/60 to-transparent" />
       </div>
     ))}
   </Slider>
@@ -246,32 +274,33 @@ export function Home() {
 
   <div className="absolute inset-0 z-10 flex items-center">
     <div className="w-full px-5 sm:px-8 lg:px-16">
-      <div className="max-w-xl" key={activeSlide}>
-        <h1 className="hero-text-in text-2xl sm:text-4xl lg:text-6xl font-bold text-white mb-3">
-          {currentSlide.title}
-        </h1>
-
-        <p className="hero-text-in hero-text-in-d1 text-base sm:text-xl lg:text-2xl text-[#F1E7CE] mb-3 font-bold italic">
+      <div className="max-w-3xl" key={activeSlide}>
+        <p className="hero-text-in inline-flex items-center gap-2 rounded-full bg-white/15 backdrop-blur-sm border border-white/30 px-4 py-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#F1E7CE] mb-5">
           {currentSlide.subtitle}
         </p>
 
-        <p className="hero-text-in hero-text-in-d2 text-sm sm:text-lg text-white mb-5">
+        <h1 className="hero-text-in hero-text-in-d1 text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight text-white mb-5">
+          {currentSlide.title}
+        </h1>
+
+        <p className="hero-text-in hero-text-in-d2 text-base sm:text-xl lg:text-2xl text-white/90 mb-8 max-w-xl leading-relaxed">
           {currentSlide.description}
         </p>
 
-        <div className="hero-text-in hero-text-in-d3 flex flex-nowrap gap-2 sm:gap-3">
+        <div className="hero-text-in hero-text-in-d3 flex flex-wrap gap-3">
           <Link
             to={currentSlide.primaryLink}
-            className="inline-block whitespace-nowrap rounded-full bg-gradient-to-r from-[#6FA83C] to-[#2FB3A3] px-3 py-3 text-xs font-semibold text-white shadow-lg transition-all hover:scale-105 hover:shadow-xl sm:px-8 sm:py-4 sm:text-base"
+            className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-gradient-to-r from-[#6FA83C] to-[#2FB3A3] px-6 py-3.5 text-sm font-bold text-white shadow-xl transition-all hover:scale-105 hover:shadow-2xl sm:px-9 sm:py-4 sm:text-base"
           >
             {currentSlide.primaryButton}
+            <ArrowRight className="w-4 h-4" />
           </Link>
           {currentSlide.secondaryButton && currentSlide.secondaryLink && (
             <a
               href={currentSlide.secondaryLink}
-              target="_blank"
+              target={currentSlide.secondaryLink.startsWith("mailto") ? "_blank" : undefined}
               rel="noreferrer"
-              className="inline-block whitespace-nowrap rounded-full border-2 border-white bg-white/10 px-3 py-3 text-xs font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#4E6327] sm:px-8 sm:py-4 sm:text-base"
+              className="inline-block whitespace-nowrap rounded-full border-2 border-white bg-white/10 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#4E6327] sm:px-9 sm:py-4 sm:text-base"
             >
               {currentSlide.secondaryButton}
             </a>
@@ -282,47 +311,80 @@ export function Home() {
   </div>
 </section>
 
-      {/* About Short Intro */}
-      <section className="py-16 bg-gradient-to-b from-white to-[#F7F4EC]">
+      {/* Quick Facts Strip */}
+      <section className="relative z-20 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-center max-w-4xl mx-auto"
-          >
-            <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-6">
-              Welcome to The Willow Village
-            </h2>
-            <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 -mt-12">
+            {quickFacts.map((fact) => (
+              <div
+                key={fact.title}
+                className="card-lift bg-white rounded-3xl shadow-xl border border-[#E4DCC6] p-6 flex items-start gap-4"
+              >
+                <div
+                  className="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center"
+                  style={{ backgroundColor: `${fact.color}1f` }}
+                >
+                  <fact.icon className="w-6 h-6" style={{ color: fact.color }} />
+                </div>
+                <div>
+                  <h3 className="font-bold text-[#4E6327] leading-snug">{fact.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed mt-1">{fact.text}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* About Short Intro */}
+      <section className="py-20 bg-[#F7F4EC]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-10 lg:gap-16 items-start">
+            <div className="lg:sticky lg:top-28">
+              <Eyebrow>Welcome</Eyebrow>
+              <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] leading-[1.12] tracking-tight mb-6">
+                Welcome to The Willow Village
+              </h2>
+              <Link
+                to="/about"
+                className="inline-flex items-center gap-2 rounded-full bg-[#4E6327] text-white px-7 py-3 font-semibold shadow-lg transition-all hover:bg-[#6FA83C] hover:scale-105"
+              >
+                Learn More <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+            <motion.p
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+              className="text-lg md:text-xl text-gray-700 leading-relaxed lg:pt-10"
+            >
               The Willow Village is a nurturing Montessori environment designed for early learners and children who require additional academic support. We believe every child grows at their own pace, and we are committed to providing a safe, inclusive space where individual potential is celebrated and nurtured with care.
-            </p>
-          </motion.div>
+            </motion.p>
+          </div>
         </div>
       </section>
       {/* CEO Message */}
-<section style={{padding: '60px 20px', background: '#F7F4EC'}}>
-  <div style={{maxWidth: '900px', margin: '0 auto'}}>
-    <p style={{textAlign: 'center', color: '#4E6327', fontWeight: 'bold', fontSize: '14px', marginBottom: '8px'}}>A Message from Our Founder</p>
-    <h2 style={{textAlign: 'center', color: '#4E6327', fontSize: '32px', fontWeight: 'bold', marginBottom: '40px'}}>CEO & Founder's Message</h2>
-    <div style={{background: 'white', borderRadius: '24px', boxShadow: '0 10px 40px rgba(0,0,0,0.1)', overflow: 'hidden', display: 'flex', flexWrap: 'wrap'}}>
-      <div style={{flex: '1', minWidth: '300px', position: 'relative'}}>
-        <img src="/ceo-urooj.jpeg" alt="Urooj Shahzad" style={{width: '100%', height: '100%', minHeight: '400px', objectFit: 'cover', objectPosition: 'top'}} />
+<section className="py-20 bg-white">
+  <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <SectionHead eyebrow="A Message from Our Founder" title="CEO & Founder's Message" />
+    <div className="bg-[#F7F4EC] rounded-[2.5rem] shadow-2xl overflow-hidden border border-[#E4DCC6] grid grid-cols-1 md:grid-cols-2">
+      <div className="relative min-h-[320px]">
+        <img src="/ceo-urooj.jpeg" alt="Urooj Shahzad" className="absolute inset-0 w-full h-full object-cover object-top" />
       </div>
-      <div style={{flex: '1', minWidth: '300px', padding: '40px'}}>
-        <p style={{fontSize: '80px', color: '#6FA83C', opacity: 0.3, lineHeight: 1, marginBottom: '10px'}}>"</p>
-        <p style={{color: '#555', lineHeight: '1.8', marginBottom: '20px'}}>I am committed to creating a community where differences are celebrated, kindness is lived every day, and every child truly belongs. Inclusion is not just my mission — it is my heart.</p>
-        <div style={{borderLeft: '4px solid #6FA83C', paddingLeft: '16px', marginBottom: '20px', background: '#F7F4EC', padding: '16px', borderRadius: '0 12px 12px 0'}}>
-          <p style={{color: '#4E6327', fontWeight: 'bold', textAlign: 'right', direction: 'rtl', fontSize: '18px'}}>"ہر بچہ ایک روشنی ہے، بس اُسے چمکنے کا موقع چاہیے۔"</p>
-          <p style={{color: '#888', fontSize: '13px', fontStyle: 'italic', marginTop: '8px'}}>"Every child is a light — they just need the chance to shine."</p>
+      <div className="p-8 md:p-12 flex flex-col justify-center">
+        <p aria-hidden className="text-7xl leading-none text-[#6FA83C]/30 font-bold mb-2">"</p>
+        <p className="text-gray-600 leading-[1.8] mb-5">I am committed to creating a community where differences are celebrated, kindness is lived every day, and every child truly belongs. Inclusion is not just my mission — it is my heart.</p>
+        <div className="border-l-4 border-[#6FA83C] bg-white rounded-r-2xl p-4 mb-5">
+          <p className="text-[#4E6327] font-bold text-right text-lg" dir="rtl">"ہر بچہ ایک روشنی ہے، بس اُسے چمکنے کا موقع چاہیے۔"</p>
+          <p className="text-gray-500 text-[13px] italic mt-2">"Every child is a light — they just need the chance to shine."</p>
         </div>
-        <p style={{color: '#555', lineHeight: '1.8', marginBottom: '24px'}}>Together, we are building a place where every child can shine. 🌿</p>
-        <div style={{borderTop: '1px solid #E4DCC6', paddingTop: '16px', display: 'flex', alignItems: 'center', gap: '12px'}}>
-          <div style={{width: '48px', height: '48px', background: '#6FA83C', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 'bold', fontSize: '18px'}}>U</div>
+        <p className="text-gray-600 leading-[1.8] mb-6">Together, we are building a place where every child can shine. 🌿</p>
+        <div className="border-t border-[#E4DCC6] pt-5 flex items-center gap-3">
+          <div className="w-12 h-12 bg-[#6FA83C] rounded-full flex items-center justify-center text-white font-bold text-lg shrink-0">U</div>
           <div>
-            <p style={{fontWeight: 'bold', color: '#4E6327'}}>Urooj Shahzad</p>
-            <p style={{fontSize: '13px', color: '#A67C52'}}>CEO & Founder, The Willow Village</p>
+            <p className="font-bold text-[#4E6327]">Urooj Shahzad</p>
+            <p className="text-[13px] text-[#A67C52]">CEO & Founder, The Willow Village</p>
           </div>
         </div>
       </div>
@@ -332,16 +394,14 @@ export function Home() {
 
 
 {/* Auto-Sliding Announcement Drawer */}
-<section className="py-12 bg-[#FBF9F3] border-y border-[#E3E7D2]">
-  <div className="container mx-auto px-4">
-    <div className="mb-8 flex items-center justify-between">
-      <h3 className="text-2xl font-bold text-[#4E6327]">Latest Announcements</h3>
-      <div className="h-1 flex-grow mx-4 bg-[#4E6327]/10 rounded-full" />
-    </div>
+<section className="py-16 bg-[#FBF9F3] border-y border-[#E3E7D2]">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <SectionHead eyebrow="Stay Updated" title="Latest Announcements" />
 
-    <div className="mb-8 text-center">
-      <Link to="/courses/neurodiversity" className="inline-block bg-[#6FA83C] text-white font-semibold px-8 py-3 rounded-full shadow-md hover:bg-[#4E6327] transition-all hover:scale-105">
-        🧠 Understanding Neurodiversity Course — Registration Open, Register Now →
+    <div className="mb-10 text-center">
+      <Link to="/courses/neurodiversity" className="inline-flex items-center gap-2.5 bg-gradient-to-r from-[#6FA83C] to-[#2FB3A3] text-white font-bold px-8 py-3.5 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-105">
+        <Brain className="w-5 h-5" />
+        Understanding Neurodiversity Course — Registration Open, Register Now →
       </Link>
     </div>
 
@@ -351,7 +411,7 @@ export function Home() {
           <div key={index} className="px-3">
             <motion.div 
               whileHover={{ y: -10 }}
-              className="img-zoom card-lift bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100 transition-shadow hover:shadow-xl"
+              className="img-zoom card-lift bg-white rounded-3xl shadow-md overflow-hidden border border-gray-100 transition-shadow hover:shadow-xl"
             >
               <img 
   src={src} 
@@ -368,19 +428,14 @@ export function Home() {
   </div>
 </section>
 
-      {/* Key Features */}
-      <section className="py-16 bg-white">
+      {/* Key Features — Bento Grid */}
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center text-[#4E6327] mb-12"
-          >
-            Why Choose The Willow Village?
-          </motion.h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <SectionHead
+            eyebrow="Why Choose Us"
+            title="Why Choose The Willow Village?"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {features.map((feature, index) => (
               <motion.div
                 key={index}
@@ -388,10 +443,12 @@ export function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="card-lift bg-gradient-to-br from-white to-[#F7F4EC] p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] hover:scale-105"
+                className={`card-lift bg-gradient-to-br from-white to-[#F7F4EC] p-7 rounded-3xl shadow-lg hover:shadow-xl transition-all border border-[#E4DCC6] ${
+                  index === 0 || index === 4 ? "lg:col-span-2" : ""
+                }`}
               >
                 <div
-                  className="w-16 h-16 rounded-full flex items-center justify-center mb-4"
+                  className="w-16 h-16 rounded-2xl flex items-center justify-center mb-5"
                   style={{ backgroundColor: `${feature.color}20` }}
                 >
                   <feature.icon className="w-8 h-8" style={{ color: feature.color }} />
@@ -405,20 +462,13 @@ export function Home() {
       </section>
 
       {/* Our Programs Section */}
-      <section className="py-16 bg-gradient-to-b from-[#F7F4EC] to-white">
+      <section className="py-20 bg-gradient-to-b from-[#F7F4EC] to-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center text-[#4E6327] mb-4"
-          >
-            Our Programs
-          </motion.h2>
-          <p className="text-center text-lg text-gray-600 max-w-3xl mx-auto mb-12">
-            Purpose-led programs for children, mothers, schools, and the wider community.
-          </p>
+          <SectionHead
+            eyebrow="What We Do"
+            title="Our Programs"
+            lead="Purpose-led programs for children, mothers, schools, and the wider community."
+          />
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {signaturePrograms.map((program, index) => (
@@ -428,15 +478,15 @@ export function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.12 }}
                 viewport={{ once: true }}
-                className="bg-white rounded-3xl shadow-xl overflow-hidden border border-[#E4DCC6] hover:shadow-2xl transition-all"
+                className="card-lift bg-white rounded-[2rem] shadow-xl overflow-hidden border border-[#E4DCC6] hover:shadow-2xl transition-all flex flex-col"
               >
-                <div className="p-6 text-white" style={{ backgroundColor: program.color }}>
+                <div className="p-7 text-white" style={{ backgroundColor: program.color }}>
                   <program.icon className="w-10 h-10 mb-4" />
                   <h3 className="text-2xl font-bold leading-tight">{program.title}</h3>
                 </div>
-                <div className="p-7">
+                <div className="p-7 flex flex-col flex-1">
                   <p className="text-gray-700 leading-relaxed mb-5">{program.description}</p>
-                  <ul className="space-y-3 mb-6">
+                  <ul className="space-y-3 mb-7">
                     {program.points.map((point) => (
                       <li key={point} className="flex items-start gap-3 text-gray-700">
                         <BookOpen className="w-5 h-5 mt-1 flex-shrink-0" style={{ color: program.color }} />
@@ -446,10 +496,10 @@ export function Home() {
                   </ul>
                   <Link
                     to={program.link}
-                    className="inline-block text-white px-6 py-3 rounded-full font-semibold transition-all hover:scale-105"
+                    className="mt-auto inline-flex items-center gap-2 self-start text-white px-6 py-3 rounded-full font-semibold transition-all hover:scale-105"
                     style={{ backgroundColor: program.color }}
                   >
-                    Learn More
+                    Learn More <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
               </motion.div>
@@ -458,22 +508,65 @@ export function Home() {
         </div>
       </section>
 
-      {/* After School Program */}
-      <section className="py-16 bg-white">
+      {/* Neurodiversity Course Banner */}
+      <section className="py-6 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-center max-w-4xl mx-auto mb-12"
-          >
-            <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Ages 4 to 15 Years</p>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">After School Program</h2>
-            <p className="text-lg text-gray-700 leading-relaxed">
-              A supportive after-school program for children who need extra therapeutic care, learning support, and confidence-building after regular school hours.
-            </p>
-          </motion.div>
+          <div className="relative overflow-hidden bg-gradient-to-br from-[#42581F] via-[#4E6327] to-[#2FB3A3] animated-gradient rounded-[2.5rem] shadow-2xl">
+            <div aria-hidden className="pattern-dots absolute inset-0 opacity-50" />
+            <div className="relative grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr]">
+              <div className="p-8 md:p-12 lg:p-14 text-white">
+                <Eyebrow light>Featured Course</Eyebrow>
+                <h2 className="text-3xl md:text-5xl font-bold leading-[1.12] tracking-tight mb-4">
+                  Understanding Neurodiversity
+                </h2>
+                <p className="text-lg md:text-xl text-white/90 leading-relaxed mb-7">
+                  A Learning Journey for Parents, Teachers &amp; Caregivers
+                </p>
+                <div className="flex flex-wrap gap-3 mb-9">
+                  <span className="inline-flex items-center gap-2 bg-white/15 border border-white/25 rounded-full px-5 py-2.5 font-semibold text-sm">
+                    <CalendarDays className="w-4 h-4" /> 5 December 2026 – 3 January 2027
+                  </span>
+                  <span className="inline-flex items-center gap-2 bg-white/15 border border-white/25 rounded-full px-5 py-2.5 font-semibold text-sm">
+                    <Wallet className="w-4 h-4" /> PKR 20,000
+                  </span>
+                </div>
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    to="/courses/neurodiversity"
+                    className="inline-flex items-center gap-2 bg-white text-[#4E6327] px-8 py-3.5 rounded-full font-bold shadow-lg transition-all hover:scale-105"
+                  >
+                    Explore the Course <ArrowRight className="w-4 h-4" />
+                  </Link>
+                  <Link
+                    to="/courses/neurodiversity"
+                    className="inline-block border-2 border-white text-white px-8 py-3.5 rounded-full font-bold transition-all hover:bg-white hover:text-[#4E6327]"
+                  >
+                    Register Now
+                  </Link>
+                </div>
+              </div>
+              <div className="relative min-h-[260px] lg:min-h-full">
+                <img
+                  src="/course-carousel/neurodiversity-slide-2.webp"
+                  alt="Introducing Understanding Neurodiversity — a learning journey for parents, teachers and caregivers, slide 2 of 9"
+                  loading="lazy"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-[#42581F]/50 to-transparent lg:bg-gradient-to-r" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* After School Program */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHead
+            eyebrow="Ages 4 to 15 Years"
+            title="After School Program"
+            lead="A supportive after-school program for children who need extra therapeutic care, learning support, and confidence-building after regular school hours."
+          />
 
           <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-8 items-stretch">
             <motion.div
@@ -481,16 +574,19 @@ export function Home() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="bg-gradient-to-br from-[#4E6327] to-[#A67C52] rounded-3xl p-8 md:p-10 text-white shadow-xl"
+              className="relative overflow-hidden bg-gradient-to-br from-[#4E6327] to-[#A67C52] rounded-[2rem] p-8 md:p-10 text-white shadow-xl"
             >
-              <Sparkles className="w-14 h-14 mb-6" />
-              <h3 className="text-3xl font-bold mb-5">Care Beyond School Hours</h3>
-              <p className="text-white/90 leading-relaxed text-lg mb-6">
-                Children receive targeted support in a calm, nurturing environment where therapists and educators work on each child's individual goals.
-              </p>
-              <div className="bg-white/15 rounded-2xl p-5">
-                <p className="font-bold mb-2">Best for children who need:</p>
-                <p className="text-white/90">Behavior support, academic help, speech development, physical support, social skills, and structured therapeutic guidance.</p>
+              <div aria-hidden className="pattern-dots absolute inset-0 opacity-40" />
+              <div className="relative">
+                <Sparkles className="w-14 h-14 mb-6" />
+                <h3 className="text-3xl font-bold mb-5">Care Beyond School Hours</h3>
+                <p className="text-white/90 leading-relaxed text-lg mb-6">
+                  Children receive targeted support in a calm, nurturing environment where therapists and educators work on each child's individual goals.
+                </p>
+                <div className="bg-white/15 rounded-2xl p-5">
+                  <p className="font-bold mb-2">Best for children who need:</p>
+                  <p className="text-white/90">Behavior support, academic help, speech development, physical support, social skills, and structured therapeutic guidance.</p>
+                </div>
               </div>
             </motion.div>
 
@@ -502,10 +598,11 @@ export function Home() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   viewport={{ once: true }}
-                  className="card-lift bg-[#F7F4EC] rounded-2xl p-6 border border-[#E4DCC6] shadow-md hover:shadow-lg transition-shadow"
+                  className="card-lift bg-[#F7F4EC] rounded-3xl p-6 border border-[#E4DCC6] shadow-md hover:shadow-lg transition-shadow overflow-hidden"
                 >
+                  <div aria-hidden className="h-1.5 -mx-6 -mt-6 mb-5" style={{ backgroundColor: therapy.color }} />
                   <div
-                    className="w-14 h-14 rounded-full flex items-center justify-center mb-4"
+                    className="w-14 h-14 rounded-2xl flex items-center justify-center mb-4"
                     style={{ backgroundColor: `${therapy.color}20` }}
                   >
                     <therapy.icon className="w-7 h-7" style={{ color: therapy.color }} />
@@ -520,27 +617,28 @@ export function Home() {
       </section>
 
       {/* Internship Program */}
-      <section className="py-16 bg-white">
+      <section className="py-20 bg-white pt-0">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-gradient-to-r from-[#4E6327] via-[#2FB3A3] to-[#6FA83C] animated-gradient rounded-3xl p-8 md:p-12 text-white shadow-2xl"
+            className="relative overflow-hidden bg-gradient-to-r from-[#4E6327] via-[#2FB3A3] to-[#6FA83C] animated-gradient rounded-[2.5rem] p-8 md:p-12 text-white shadow-2xl"
           >
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-8 items-center">
+            <div aria-hidden className="pattern-dots absolute inset-0 opacity-40" />
+            <div className="relative grid grid-cols-1 lg:grid-cols-[1fr_1.2fr] gap-8 items-center">
               <div>
-                <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mb-5">
+                <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-5">
                   <GraduationCap className="w-9 h-9" />
                 </div>
-                <p className="uppercase tracking-[0.2em] text-sm text-white/75 mb-3">Career Growth Program</p>
+                <Eyebrow light>Career Growth Program</Eyebrow>
                 <h2 className="text-3xl md:text-5xl font-bold mb-4">Unpaid Internship Program</h2>
                 <p className="text-lg text-white/90 leading-relaxed">
                   The Willow Village offers a 3-month unpaid internship program for passionate learners who want real experience in a caring, professional school environment.
                 </p>
               </div>
-              <div className="bg-white rounded-2xl p-6 text-gray-700 shadow-xl">
+              <div className="bg-white rounded-3xl p-6 md:p-7 text-gray-700 shadow-xl">
                 <h3 className="text-2xl font-bold text-[#4E6327] mb-5 flex items-center gap-3">
                   <BriefcaseBusiness className="w-7 h-7" />
                   Open across multiple domains
@@ -567,8 +665,9 @@ export function Home() {
         </div>
       </section>
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="relative overflow-hidden py-24 bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white">
+        <div aria-hidden className="pattern-dots absolute inset-0 opacity-50" />
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -578,7 +677,7 @@ export function Home() {
             <h2 className="text-3xl md:text-5xl font-bold mb-6">
               Give Your Child a Bright Start!
             </h2>
-            <p className="text-xl md:text-2xl mb-8 text-white/90">
+            <p className="text-xl md:text-2xl mb-9 text-white/90">
               Limited seats available. Secure your child's place today.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
@@ -599,7 +698,5 @@ export function Home() {
         </div>
       </section>
     </div>
-    </div>
   );
 }
-

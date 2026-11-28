@@ -177,6 +177,20 @@ img {
   transform: scale(1.07);
 }
 
+/* ---- Modern agency redesign helpers ---- */
+
+/* Subtle dot pattern overlay for hero / CTA bands */
+.pattern-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+/* Sticky side summaries clear the fixed header */
+.sticky-summary {
+  position: sticky;
+  top: 6.5rem;
+}
+
 /* Respect users who prefer reduced motion */
 @media (prefers-reduced-motion: reduce) {
   .animated-gradient,

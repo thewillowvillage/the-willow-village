@@ -5,7 +5,7 @@ export function Footer() {
   return (
     <footer className="bg-[#2C3D1C] text-white">
       <div aria-hidden className="h-1.5 bg-gradient-to-r from-[#6FA83C] via-[#F5A623] to-[#EF7D5C]" />
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* About */}
           <div>
@@ -21,7 +21,7 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="font-bold text-lg mb-4 text-[#F1E7CE]">Quick Links</h3>
+            <h3 className="font-bold text-lg mb-5 text-[#F1E7CE] after:content-[''] after:block after:w-9 after:h-[3px] after:rounded-full after:bg-gradient-to-r after:from-[#6FA83C] after:to-[#F5A623] after:mt-2.5">Quick Links</h3>
             <ul className="space-y-2.5">
               <li><Link to="/about" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">About Us</Link></li>
               <li><Link to="/programs" className="text-sm text-white/85 hover:text-[#F1E7CE] transition-colors">Programs</Link></li>
@@ -35,7 +35,7 @@ export function Footer() {
 
           {/* Programs */}
           <div>
-            <h3 className="font-bold text-lg mb-4 text-[#F1E7CE]">Our Programs</h3>
+            <h3 className="font-bold text-lg mb-5 text-[#F1E7CE] after:content-[''] after:block after:w-9 after:h-[3px] after:rounded-full after:bg-gradient-to-r after:from-[#6FA83C] after:to-[#F5A623] after:mt-2.5">Our Programs</h3>
             <ul className="space-y-2.5 text-sm text-white/85">
               <li className="flex items-center gap-2"><Leaf className="w-4 h-4 text-[#9DBE6B] shrink-0" /> Montessori (2.5-6 years)</li>
               <li className="flex items-center gap-2"><Leaf className="w-4 h-4 text-[#9DBE6B] shrink-0" /> Therapy Center</li>
@@ -47,7 +47,7 @@ export function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h3 className="font-bold text-lg mb-4 text-[#F1E7CE]">Contact Us</h3>
+            <h3 className="font-bold text-lg mb-5 text-[#F1E7CE] after:content-[''] after:block after:w-9 after:h-[3px] after:rounded-full after:bg-gradient-to-r after:from-[#6FA83C] after:to-[#F5A623] after:mt-2.5">Contact Us</h3>
             <ul className="space-y-3.5">
               <li className="flex items-center gap-2.5 text-sm">
                 <Phone className="w-4 h-4 text-[#9DBE6B] shrink-0" />

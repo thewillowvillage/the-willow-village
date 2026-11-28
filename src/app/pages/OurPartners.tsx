@@ -1,3 +1,5 @@
+import { PageHero, Eyebrow } from "../components/design";
+
 export function OurPartners() {
   const partners = [
     {
@@ -56,18 +58,18 @@ export function OurPartners() {
   const categories = [...new Set(partners.map((p) => p.category))];
 
   return (
-    <div className="pt-24 min-h-screen bg-[#F7F4EC]">
-      <div className="bg-gradient-to-br from-[#6FA83C] via-[#2FB3A3] to-[#42581F] animated-gradient text-white py-16 px-4 text-center">
-        <h1 className="text-4xl sm:text-5xl font-bold mb-3">Our Partners</h1>
-        <p className="text-white/90 text-lg max-w-2xl mx-auto">
-          Trusted organizations and institutions we collaborate with to give every child the best possible care and education
-        </p>
-      </div>
+    <div className="pt-[72px] min-h-screen bg-[#F7F4EC]">
+      <PageHero
+        eyebrow="Working Together"
+        title="Our Partners"
+        subtitle="Trusted organizations and institutions we collaborate with to give every child the best possible care and education"
+      />
 
-      <div className="max-w-6xl mx-auto px-4 py-14">
-        <div className="bg-white rounded-2xl p-8 shadow-md border border-[#E4DCC6] mb-10 text-center">
-          <h2 className="text-2xl font-bold text-[#4E6327] mb-3">Stronger Together</h2>
-          <p className="text-gray-700 leading-relaxed max-w-3xl mx-auto">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div className="bg-white rounded-[2rem] p-8 md:p-12 shadow-lg border border-[#E4DCC6] mb-14 text-center">
+          <Eyebrow center>Collaboration</Eyebrow>
+          <h2 className="text-2xl md:text-4xl font-bold text-[#4E6327] tracking-tight mb-4">Stronger Together</h2>
+          <p className="text-gray-700 leading-relaxed max-w-3xl mx-auto text-lg">
             At The Willow Village, we believe no school can do it alone. We have built meaningful relationships
             with leading healthcare providers, educational institutions, government bodies, advocacy groups, and creative collaborators
             to ensure our students receive holistic support at every step of their journey.
@@ -75,21 +77,24 @@ export function OurPartners() {
         </div>
 
         {categories.map((category) => (
-          <div key={category} className="mb-10">
-            <h3 className="text-lg font-bold text-[#A67C52] uppercase tracking-wide mb-4 pl-1">{category}</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div key={category} className="mb-12">
+            <div className="flex items-center gap-4 mb-6">
+              <h3 className="text-lg font-bold text-[#A67C52] uppercase tracking-[0.14em] shrink-0">{category}</h3>
+              <div aria-hidden className="h-px flex-1 bg-[#E4DCC6]" />
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {partners
                 .filter((p) => p.category === category)
                 .map((partner) => (
-                  <div key={partner.name} className="bg-white rounded-2xl p-6 shadow-md border border-[#E4DCC6] hover:shadow-lg transition-shadow">
-                    <div className="w-12 h-12 rounded-full bg-[#6FA83C]/15 text-[#4E6327] font-bold flex items-center justify-center mb-4">
+                  <div key={partner.name} className="card-lift bg-white rounded-3xl p-7 shadow-lg border border-[#E4DCC6] hover:shadow-xl transition-shadow">
+                    <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#6FA83C] to-[#4E6327] text-white font-bold flex items-center justify-center mb-5 shadow-md">
                       {partner.icon}
                     </div>
-                    <h3 className="text-base font-bold text-[#4E6327] mb-1">{partner.name}</h3>
-                    <span className="inline-block bg-[#E4DCC6] text-[#4E6327] text-xs font-semibold px-3 py-0.5 rounded-full mb-3">{partner.category}</span>
+                    <h3 className="text-lg font-bold text-[#4E6327] mb-1.5 leading-snug">{partner.name}</h3>
+                    <span className="inline-block bg-[#EDF2E1] text-[#4E6327] text-xs font-bold px-3 py-1 rounded-full mb-3.5">{partner.category}</span>
                     <p className="text-gray-600 text-sm leading-relaxed mb-3">{partner.desc}</p>
                     {((partner as any).instagram || (partner as any).facebook || (partner as any).whatsapp || (partner as any).email || (partner as any).location || (partner as any).link) && (
-                      <div className="space-y-1.5 mt-2 border-t border-gray-100 pt-3">
+                      <div className="space-y-1.5 mt-2 border-t border-[#E4DCC6] pt-3.5">
                         {(partner as any).link && (
                           <a href={(partner as any).link} className="flex items-center gap-2 text-xs text-[#4E6327] hover:text-[#6FA83C] font-bold">
                             View MOU details →
@@ -128,19 +133,22 @@ export function OurPartners() {
           </div>
         ))}
 
-        <div className="bg-[#6FA83C] rounded-2xl p-10 text-white text-center mt-6">
-          <h2 className="text-3xl font-bold mb-3">Become a Partner</h2>
-          <p className="text-white/90 mb-2 max-w-xl mx-auto leading-relaxed">
-            Are you an organization, clinic, studio, or institution that shares our commitment to inclusive, compassionate education?
-            We'd love to explore how we can work together to make a greater impact.
-          </p>
-          <p className="text-white/70 text-sm mb-6">We welcome partnerships from healthcare providers, educational institutions, NGOs, studios, and community organizations.</p>
-          <a
-            href="/contact"
-            className="inline-block bg-white text-[#4E6327] font-semibold px-10 py-3 rounded-full hover:bg-[#E4DCC6] transition-colors text-base"
-          >
-            Get in Touch
-          </a>
+        <div className="relative overflow-hidden bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient rounded-[2rem] p-10 md:p-12 text-white text-center mt-8 shadow-xl">
+          <div aria-hidden className="pattern-dots absolute inset-0 opacity-40" />
+          <div className="relative">
+            <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-3">Become a Partner</h2>
+            <p className="text-white/90 mb-2 max-w-xl mx-auto leading-relaxed">
+              Are you an organization, clinic, studio, or institution that shares our commitment to inclusive, compassionate education?
+              We'd love to explore how we can work together to make a greater impact.
+            </p>
+            <p className="text-white/70 text-sm mb-7">We welcome partnerships from healthcare providers, educational institutions, NGOs, studios, and community organizations.</p>
+            <a
+              href="/contact"
+              className="inline-block bg-white text-[#4E6327] font-bold px-10 py-3.5 rounded-full shadow-lg hover:bg-[#E4DCC6] hover:scale-105 transition-all text-base"
+            >
+              Get in Touch
+            </a>
+          </div>
         </div>
       </div>
     </div>

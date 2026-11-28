@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { Link } from "react-router";
 import { BadgeCheck, BriefcaseBusiness, GraduationCap, HandHeart, Heart, Ribbon, School, Users } from "lucide-react";
+import { PageHero, SectionHead, Eyebrow } from "../components/design";
 
 export function Programs() {
   const programs = [
@@ -164,26 +165,17 @@ export function Programs() {
   ];
 
   return (
-    <div className="pt-24 pb-16">
-      <section className="bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-center"
-          >
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">Our Programs</h1>
-            <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
-              Meaningful programs for children, mothers, schools, interns, and the community around them.
-            </p>
-          </motion.div>
-        </div>
-      </section>
+    <div className="pt-[72px] bg-[#F7F4EC]">
+      <PageHero
+        eyebrow="What We Offer"
+        title="Our Programs"
+        subtitle="Meaningful programs for children, mothers, schools, interns, and the community around them."
+      />
 
-      <section className="py-16 bg-white">
+      {/* Program overview — bento-style cards */}
+      <section className="py-20 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {programs.map((program, index) => (
               <motion.div
                 key={program.title}
@@ -191,14 +183,17 @@ export function Programs() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.12 }}
                 viewport={{ once: true }}
-                className="card-lift bg-gradient-to-br from-white to-[#F7F4EC] rounded-3xl shadow-xl border-2 border-[#E4DCC6] overflow-hidden hover:shadow-2xl transition-all"
+                className="card-lift bg-white rounded-[2rem] shadow-xl border border-[#E4DCC6] overflow-hidden hover:shadow-2xl transition-all"
               >
-                <div className="p-7 text-white" style={{ backgroundColor: program.color }}>
-                  <program.icon className="w-12 h-12 mb-4" />
-                  <p className="text-white/80 font-semibold mb-2">{program.subtitle}</p>
-                  <h2 className="text-2xl md:text-3xl font-bold">{program.title}</h2>
+                <div className="p-7 md:p-8 text-white relative overflow-hidden" style={{ backgroundColor: program.color }}>
+                  <div aria-hidden className="pattern-dots absolute inset-0 opacity-40" />
+                  <div className="relative">
+                    <program.icon className="w-12 h-12 mb-4" />
+                    <p className="text-white/80 font-semibold mb-2">{program.subtitle}</p>
+                    <h2 className="text-2xl md:text-3xl font-bold">{program.title}</h2>
+                  </div>
                 </div>
-                <div className="p-7">
+                <div className="p-7 md:p-8">
                   <p className="text-gray-700 leading-relaxed mb-6">{program.description}</p>
                   <ul className="space-y-3">
                     {program.points.map((point) => (
@@ -215,15 +210,14 @@ export function Programs() {
         </div>
       </section>
 
-      <section className="py-16 bg-[#F7F4EC]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          <div className="text-center max-w-3xl mx-auto">
-            <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Learn More</p>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">Program Experience for Parents and Clients</h2>
-            <p className="text-lg text-gray-700 leading-relaxed">
-              Each program is designed to feel warm, professional, and purposeful, so families understand exactly how The Willow Village supports children beyond the classroom.
-            </p>
-          </div>
+      {/* Program experience — alternating deep-dives with sticky summary panel */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          <SectionHead
+            eyebrow="Learn More"
+            title="Program Experience for Parents and Clients"
+            lead="Each program is designed to feel warm, professional, and purposeful, so families understand exactly how The Willow Village supports children beyond the classroom."
+          />
 
           {programDetails.map((program, index) => (
             <motion.div
@@ -233,31 +227,34 @@ export function Programs() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.08 }}
               viewport={{ once: true }}
-              className="scroll-mt-28 bg-white rounded-3xl shadow-xl border-2 border-[#E4DCC6] overflow-hidden"
+              className="scroll-mt-28 bg-[#F7F4EC] rounded-[2rem] shadow-xl border border-[#E4DCC6] overflow-hidden"
             >
               <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1.2fr]">
-                <div className="p-8 md:p-10 text-white" style={{ backgroundColor: program.color }}>
-                  <program.icon className="w-14 h-14 mb-6" />
-                  <p className="uppercase tracking-[0.18em] text-sm text-white/75 font-bold mb-3">{program.eyebrow}</p>
-                  <h3 className="text-3xl md:text-4xl font-bold mb-5">{program.title}</h3>
-                  <p className="text-white/90 leading-relaxed text-lg">{program.intro}</p>
+                <div className="relative p-8 md:p-10 text-white overflow-hidden" style={{ backgroundColor: program.color }}>
+                  <div aria-hidden className="pattern-dots absolute inset-0 opacity-40" />
+                  <div className="relative lg:sticky lg:top-28">
+                    <program.icon className="w-14 h-14 mb-6" />
+                    <p className="uppercase tracking-[0.18em] text-sm text-white/75 font-bold mb-3">{program.eyebrow}</p>
+                    <h3 className="text-3xl md:text-4xl font-bold mb-5">{program.title}</h3>
+                    <p className="text-white/90 leading-relaxed text-lg">{program.intro}</p>
+                  </div>
                 </div>
 
                 <div className="p-8 md:p-10">
                   <h4 className="text-2xl font-bold text-[#4E6327] mb-4">What parents experience</h4>
-                  <p className="text-gray-700 leading-relaxed mb-6">{program.experience}</p>
+                  <p className="text-gray-700 leading-relaxed mb-7">{program.experience}</p>
 
                   <h4 className="text-xl font-bold text-[#4E6327] mb-4">Key benefits</h4>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-7">
                     {program.outcomes.map((item) => (
-                      <div key={item} className="flex items-start gap-3 bg-[#F7F4EC] rounded-xl p-4">
+                      <div key={item} className="flex items-start gap-3 bg-white rounded-2xl p-4 shadow-sm border border-[#E4DCC6]">
                         <BadgeCheck className="w-5 h-5 mt-1 flex-shrink-0" style={{ color: program.color }} />
                         <span className="text-gray-700">{item}</span>
                       </div>
                     ))}
                   </div>
 
-                  <div className="rounded-2xl p-5 border-l-4 bg-[#F7F4EC]" style={{ borderColor: program.color }}>
+                  <div className="rounded-2xl p-5 border-l-4 bg-white shadow-sm" style={{ borderColor: program.color }}>
                     <p className="text-gray-700 font-semibold leading-relaxed">{program.clientNote}</p>
                   </div>
                 </div>
@@ -267,15 +264,14 @@ export function Programs() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      {/* Staff training */}
+      <section className="py-20 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center mb-12">
-            <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Investing in our team</p>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">Staff Training & Skill Development</h2>
-            <p className="text-lg text-gray-700 leading-relaxed">
-              Our training programs help teachers, therapists, and support staff grow their expertise and provide more confident, consistent, and compassionate care.
-            </p>
-          </div>
+          <SectionHead
+            eyebrow="Investing in our team"
+            title="Staff Training & Skill Development"
+            lead="Our training programs help teachers, therapists, and support staff grow their expertise and provide more confident, consistent, and compassionate care."
+          />
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {staffTrainingPrograms.map((training, index) => (
@@ -285,10 +281,11 @@ export function Programs() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="card-lift rounded-2xl border-2 border-[#E4DCC6] bg-[#F7F4EC] p-7 shadow-md hover:shadow-lg"
+                className="card-lift rounded-3xl border border-[#E4DCC6] bg-white p-7 shadow-md hover:shadow-xl overflow-hidden"
               >
+                <div aria-hidden className="h-1.5 -mx-7 -mt-7 mb-6" style={{ backgroundColor: trainingAccents[index % trainingAccents.length] }} />
                 <div
-                  className="w-14 h-14 rounded-full flex items-center justify-center mb-5"
+                  className="w-14 h-14 rounded-2xl flex items-center justify-center mb-5"
                   style={{ backgroundColor: `${trainingAccents[index % trainingAccents.length]}20` }}
                 >
                   <training.icon className="w-7 h-7" style={{ color: trainingAccents[index % trainingAccents.length] }} />
@@ -307,31 +304,32 @@ export function Programs() {
             ))}
           </div>
 
-          <div className="mt-10 text-center">
+          <div className="mt-12 text-center">
             <p className="text-gray-700 mb-4">Interested in arranging staff training or a professional workshop?</p>
-            <Link to="/contact" className="inline-block bg-[#6FA83C] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-colors">
+            <Link to="/contact" className="inline-block bg-[#6FA83C] text-white px-8 py-3.5 rounded-full font-semibold shadow-lg hover:bg-[#4E6327] hover:scale-105 transition-all">
               Enquire About Training
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="py-16 bg-[#F7F4EC]">
+      {/* Internship */}
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl border-2 border-[#E4DCC6] p-8 md:p-12"
+            className="bg-[#F7F4EC] rounded-[2.5rem] shadow-xl border border-[#E4DCC6] p-8 md:p-12"
           >
             <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-10 items-center">
               <div>
-                <div className="w-16 h-16 bg-[#6FA83C]/15 rounded-full flex items-center justify-center mb-5">
+                <div className="w-16 h-16 bg-[#6FA83C]/15 rounded-2xl flex items-center justify-center mb-5">
                   <GraduationCap className="w-9 h-9 text-[#6FA83C]" />
                 </div>
-                <p className="uppercase tracking-[0.2em] text-sm text-[#A67C52] font-bold mb-3">Career Growth</p>
-                <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] mb-4">Unpaid Internship Program</h2>
+                <Eyebrow>Career Growth</Eyebrow>
+                <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] leading-[1.12] tracking-tight mb-4">Unpaid Internship Program</h2>
                 <p className="text-lg text-gray-700 leading-relaxed">
                   We provide a 3-month unpaid internship program with certification for candidates who want to learn inside a caring, inclusive, and professional school setting.
                 </p>
@@ -341,9 +339,9 @@ export function Programs() {
                   <BriefcaseBusiness className="w-7 h-7" />
                   Internship domains
                 </h3>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-7">
                   {internshipHighlights.map((item) => (
-                    <div key={item} className="flex items-start gap-3 bg-[#F7F4EC] rounded-xl p-4">
+                    <div key={item} className="flex items-start gap-3 bg-white rounded-2xl p-4 shadow-sm border border-[#E4DCC6]">
                       <BadgeCheck className="w-5 h-5 text-[#6FA83C] mt-1 flex-shrink-0" />
                       <span className="text-gray-700">{item}</span>
                     </div>
@@ -353,7 +351,7 @@ export function Programs() {
                   href={whatsappInternshipLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block bg-[#6FA83C] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all"
+                  className="inline-block bg-[#6FA83C] text-white px-8 py-3.5 rounded-full font-semibold shadow-lg hover:bg-[#4E6327] hover:scale-105 transition-all"
                 >
                   Apply for Internship
                 </a>
@@ -363,18 +361,21 @@ export function Programs() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      {/* Closing */}
+      <section className="py-20 bg-[#F7F4EC]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <Heart className="w-14 h-14 text-[#A67C52] mx-auto mb-5" />
-          <h2 className="text-3xl md:text-4xl font-bold text-[#4E6327] mb-4">Learning Meets Individual Care</h2>
-          <p className="text-lg text-gray-700 leading-relaxed mb-8">
+          <div className="w-16 h-16 mx-auto mb-6 bg-[#A67C52]/15 rounded-2xl flex items-center justify-center">
+            <Heart className="w-8 h-8 text-[#A67C52]" />
+          </div>
+          <h2 className="text-3xl md:text-5xl font-bold text-[#4E6327] leading-[1.12] tracking-tight mb-5">Learning Meets Individual Care</h2>
+          <p className="text-lg text-gray-700 leading-relaxed mb-9">
             Alongside these programs, The Willow Village continues to provide Montessori learning, therapy support, individual plans, and family guidance for children who need extra care.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <Link to="/therapy" className="bg-[#7FB069] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#6FA83C] transition-all">
+            <Link to="/therapy" className="bg-[#7FB069] text-white px-8 py-3.5 rounded-full font-semibold shadow-lg hover:bg-[#6FA83C] hover:scale-105 transition-all">
               Explore Therapy Support
             </Link>
-            <Link to="/contact" className="bg-[#6FA83C] text-white px-7 py-3 rounded-full font-semibold hover:bg-[#4E6327] transition-all">
+            <Link to="/contact" className="bg-[#6FA83C] text-white px-8 py-3.5 rounded-full font-semibold shadow-lg hover:bg-[#4E6327] hover:scale-105 transition-all">
               Contact Us
             </Link>
           </div>

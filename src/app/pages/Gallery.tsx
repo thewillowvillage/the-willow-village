@@ -1,5 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
+import { PageHero, Eyebrow } from "../components/design";
 
 // --- DATA CONFIGURATION ---
 const categories = ["All", "Staff & Awareness", "Therapeutic Learning", "Sensory Play", "Early Development", "Creative Arts"];
@@ -142,37 +143,26 @@ export function Gallery() {
     : galleryImages.filter(img => img.category === selectedCategory);
 
   return (
-    <div className="pt-24 pb-16 bg-[#F7F4EC] min-h-screen">
-      {/* Page Header */}
-      <section className="bg-gradient-to-r from-[#6FA83C] via-[#2FB3A3] to-[#4E6327] animated-gradient text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-center"
-          >
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">Gallery</h1>
-            <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
-              A glimpse into our nurturing learning environment
-            </p>
-          </motion.div>
-        </div>
-      </section>
+    <div className="pt-[72px] pb-16 bg-[#F7F4EC] min-h-screen">
+      <PageHero
+        eyebrow="Life at The Willow Village"
+        title="Gallery"
+        subtitle="A glimpse into our nurturing learning environment"
+      />
 
       {/* Main Program Sections (Top Cards) */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-[#F7F4EC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             
             {/* The Willow Village School Card */}
             <motion.div 
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="flex flex-col h-full bg-[#F7F4EC] rounded-3xl p-6 shadow-sm border border-gray-100"
+              className="card-lift flex flex-col h-full bg-white rounded-[2rem] p-6 shadow-lg border border-[#E4DCC6]"
             >
-              <div className="relative h-72 w-full overflow-hidden rounded-2xl group mb-6">
+              <div className="relative h-72 w-full overflow-hidden rounded-3xl group mb-6">
                 <img 
                   src="banner1.jpeg" 
                   alt="The Willow Village School" 
@@ -180,7 +170,7 @@ export function Gallery() {
                 />
               </div>
               <div className="flex-grow">
-                <h2 className="text-3xl font-bold text-gray-900 mb-2">The Willow Village School</h2>
+                <h2 className="text-3xl font-bold text-[#4E6327] tracking-tight mb-2">The Willow Village School</h2>
                 <p className="text-[#6FA83C] font-semibold mb-4">Inclusive Education</p>
                 <p className="text-gray-700 leading-relaxed">
                   Our main campus offers a holistic, inspired education where children develop independence, 
@@ -194,9 +184,9 @@ export function Gallery() {
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="flex flex-col h-full bg-[#F7F4EC] rounded-3xl p-6 shadow-sm border border-gray-100"
+              className="card-lift flex flex-col h-full bg-white rounded-[2rem] p-6 shadow-lg border border-[#E4DCC6]"
             >
-              <div className="relative h-72 w-full overflow-hidden rounded-2xl group mb-6">
+              <div className="relative h-72 w-full overflow-hidden rounded-3xl group mb-6">
                 <img 
                   src="im15.jpeg" 
                   alt="Therapy Programs" 
@@ -204,7 +194,7 @@ export function Gallery() {
                 />
               </div>
               <div className="flex-grow">
-                <h2 className="text-3xl font-bold text-gray-900 mb-2">Therapy Programs</h2>
+                <h2 className="text-3xl font-bold text-[#4E6327] tracking-tight mb-2">Therapy Programs</h2>
                 <p className="text-[#6FA83C] font-semibold mb-4">Developmental Support</p>
                 <p className="text-gray-700 leading-relaxed">
                   Providing individualized therapeutic support, our programs focus on occupational, speech, 
@@ -220,7 +210,8 @@ export function Gallery() {
       {/* Category Filter */}
       <section className="pt-12 pb-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h3 className="text-3xl font-bold text-gray-800 mb-8">Community Gallery</h3>
+          <div className="flex justify-center"><Eyebrow center>Browse Photos</Eyebrow></div>
+          <h3 className="text-3xl md:text-4xl font-bold text-[#4E6327] tracking-tight mb-8">Community Gallery</h3>
           <motion.div className="flex flex-wrap justify-center gap-3">
             {categories.map((category) => (
               <button
@@ -252,7 +243,7 @@ export function Gallery() {
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.9 }}
                   transition={{ duration: 0.4 }}
-                  className="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl bg-white cursor-pointer flex flex-col"
+                  className="group relative overflow-hidden rounded-[2rem] shadow-lg hover:shadow-2xl bg-white cursor-pointer flex flex-col border border-[#E4DCC6]"
                   onClick={() => setSelectedImage(image.url)}
                 >
                   <div className="relative aspect-square overflow-hidden">
