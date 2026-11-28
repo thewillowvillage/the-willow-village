@@ -16,6 +16,7 @@ const navConfig = [
   },
   { path: "/programs", label: "Programs" },
   { path: "/therapy", label: "Therapy" },
+  { path: "/courses/neurodiversity", label: "Neurodiversity Course" },
   {
     label: "Admissions",
     dropdown: [

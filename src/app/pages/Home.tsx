@@ -328,6 +328,12 @@ export function Home() {
       <div className="h-1 flex-grow mx-4 bg-[#6b7c3f]/10 rounded-full" />
     </div>
 
+    <div className="mb-8 text-center">
+      <Link to="/courses/neurodiversity" className="inline-block bg-[#7A9B3A] text-white font-semibold px-8 py-3 rounded-full hover:bg-[#6B7A3A] transition-colors">
+        🧠 Understanding Neurodiversity Course — Registration Open, Register Now →
+      </Link>
+    </div>
+
     <div className="announcement-drawer">
       <Slider {...drawerSettings}>
         {drawerImages.map((src, index) => (
