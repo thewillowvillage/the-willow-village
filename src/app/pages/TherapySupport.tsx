@@ -191,6 +191,90 @@ export function TherapySupport() {
         </div>
       </section>
 
+      {/* Session Fees & Therapists */}
+      <section className="py-16 bg-[#F9F5EE]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+            className="text-center mb-12"
+          >
+            <h2 className="text-3xl md:text-4xl font-bold text-[#6B7A3A] mb-4">
+              Session Fees &amp; Our Therapists
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              Every therapy session is PKR 1,500 for 30 minutes
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            {[
+              { title: "Speech Therapy", therapist: "Ms. Muskan Zuberi" },
+              { title: "Occupational Therapy", therapist: "Ms. Maliha Sajid (Head of Occupational Therapy) & Sir Mustafa Ghazanfar" },
+              { title: "Behaviour Therapy", therapist: "Sir Manzar Abbas" },
+              { title: "Remedial Therapy", therapist: "Ms. Urooj Anees" }
+            ].map((item, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                viewport={{ once: true }}
+                className="bg-white rounded-2xl shadow-lg border-2 border-[#E8DCC4] p-6 text-center"
+              >
+                <h3 className="text-xl font-bold text-[#6B7A3A] mb-3">{item.title}</h3>
+                <p className="text-2xl font-bold text-[#7A9B3A] mb-1">PKR 1,500</p>
+                <p className="text-gray-500 text-sm mb-4">per session • 30 minutes</p>
+                <p className="text-gray-700 text-sm">
+                  <span className="font-semibold text-[#6B7A3A]">Therapist: </span>
+                  {item.therapist}
+                </p>
+              </motion.div>
+            ))}
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+            className="bg-white rounded-2xl shadow-lg border-2 border-[#E8DCC4] p-6 text-center"
+          >
+            <h3 className="text-xl font-bold text-[#6B7A3A] mb-2">Initial Assessment</h3>
+            <p className="text-gray-700">
+              <span className="text-2xl font-bold text-[#7A9B3A]">PKR 1,500</span>
+              <span className="text-gray-500 text-sm"> • 30 minutes</span>
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Evening OPD */}
+      <section className="py-16 bg-gradient-to-r from-[#7A9B3A] to-[#6B7A3A] text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Evening OPD</h2>
+            <p className="text-xl text-white/90 mb-8">
+              Monday – Friday • 6:00 PM – 9:00 PM
+            </p>
+            <div className="flex flex-wrap justify-center gap-3">
+              {["Occupational Therapy", "Behaviour Therapy", "Speech Therapy", "Adult Counseling", "Remedial & Special Education"].map((service) => (
+                <span key={service} className="bg-white/15 border border-white/30 text-white font-semibold px-5 py-2 rounded-full">
+                  {service}
+                </span>
+              ))}
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Our Process */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
