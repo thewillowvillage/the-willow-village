@@ -42,7 +42,7 @@ export function ApplyNow() {
               </p>
               <div className="bg-[#F9F5EE] rounded-xl p-5 text-sm text-gray-600 mb-6">
                 <p className="mb-1">📞 <strong>+92-322-0277871</strong></p>
-                <p>✉️ <strong>Thewillovillage@gmail.com</strong></p>
+                <p>✉️ <strong>thewillovillage@gmail.com</strong></p>
               </div>
               <button
                 onClick={() => setSubmitted(false)}
@@ -143,7 +143,7 @@ export function ApplyNow() {
           <p className="text-gray-700 text-sm">
             Prefer to contact us directly? Call{" "}
             <strong className="text-[#6B7A3A]">+92 322 0277871</strong> or email{" "}
-            <strong className="text-[#6B7A3A]">Thewillovillage@gmail.com</strong>
+            <strong className="text-[#6B7A3A]">thewillovillage@gmail.com</strong>
           </p>
         </div>
       </div>
