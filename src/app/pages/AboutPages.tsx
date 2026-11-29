@@ -66,18 +66,36 @@ export function OurStory() {
 
 export function OurTeam() {
   const team: { name: string; role: string; bio: string; image: string; initials?: string }[] = [
+    { name: "Shahzad Akhter", role: "Director", bio: "", image: "", initials: "SA" },
     { name: "Ms. Urooj Shahzad", role: "CEO & Founder", bio: "Ms. Urooj Shahzad is the CEO and Founder of The Willow Village. Through her vision and leadership, she has built a compassionate, inclusive, and child-centered environment focused on development, independence, and well-being.", image: "/urooj-shahzad.jpg" },
+    { name: "Ms. Urooj Anees", role: "Administrative Officer", bio: "Ms. Urooj Anees supports employee coordination, recruitment, staff support, and smooth workplace operations, and also serves as a remedial therapist and Academic Coordinator. Her people-focused approach helps maintain a positive and professional work environment.", image: "/hr-msurooj.webp" },
+    { name: "Ms. Amna Qamar", role: "Clinical/Therapy Coordinator", bio: "Ms. Amna Qamar supports children’s emotional, behavioural, and social development through a compassionate and individualized approach that builds confidence and essential life skills.", image: "/msamnaqamar.webp" },
+    { name: "Sir Manzar Abbas Naqvi", role: "Clinical/Therapy Coordinator (Afternoon)", bio: "Sir Manzar Abbas supports children through behaviour therapy with a commitment to professional, compassionate, and individualized care that helps individuals work toward their developmental goals.", image: "/sirmazhernaqvi.webp" },
+    { name: "Syed Naushad Shaukat", role: "Head of Speech Department", bio: "Syed Naushad Shaukat supports individuals in developing effective communication and speech skills through compassionate, individualized care and a patient-centered approach.", image: "/sirnaushad.webp" },
     { name: "Ms. Maliha Sajid", role: "Head of Occupational Therapy", bio: "Ms. Maliha Sajid holds a Doctor of Occupational Therapy degree from Ziauddin University and is currently pursuing an MBA in Healthcare Management. She brings valuable expertise in evidence-based care and research.", image: "/maliha-sajid.jpg" },
-    { name: "Ms. Urooj Anees", role: "HR + Remedial Therapist (Academic Coordinator)", bio: "Ms. Urooj Anees supports employee coordination, recruitment, staff support, and smooth workplace operations, and also serves as a remedial therapist and Academic Coordinator. Her people-focused approach helps maintain a positive and professional work environment.", image: "/hr-msurooj.webp" },
-    { name: "Sir Mustafa Ghazanfar", role: "Occupational Therapist", bio: "Sir Mustafa Ghazanfar supports functional development, independence, and overall well-being through a patient-centered approach. His commitment and compassion make him a valuable member of the occupational therapy team.", image: "/sirmustufa.webp" },
-    { name: "Ms. Amna Qamar", role: "Associate Psychologist", bio: "Ms. Amna Qamar supports children’s emotional, behavioural, and social development through a compassionate and individualized approach that builds confidence and essential life skills.", image: "/msamnaqamar.webp" },
     { name: "Ms. Hania Afzal", role: "Behavior Therapist", bio: "Ms. Hania Afzal is the Behavior Therapist at The Willow Village, supporting children with compassionate, individualized care.", image: "/hania-afzal.webp" },
-    { name: "Sir Manzar Abbas", role: "Associate Psychologist (Behaviour Therapist)", bio: "Sir Manzar Abbas supports children through behaviour therapy with a commitment to professional, compassionate, and individualized care that helps individuals work toward their developmental goals.", image: "/sirmazhernaqvi.webp" },
-    { name: "Syed Naushad Shaukat", role: "Speech Therapist (ST)", bio: "Syed Naushad Shaukat supports individuals in developing effective communication and speech skills through compassionate, individualized care and a patient-centered approach.", image: "/sirnaushad.webp" },
+    { name: "Sir Mustafa Ghazanfar", role: "Occupational Therapist", bio: "Sir Mustafa Ghazanfar supports functional development, independence, and overall well-being through a patient-centered approach. His commitment and compassion make him a valuable member of the occupational therapy team.", image: "/sirmustufa.webp" },
     { name: "Ms. Muskan Zuberi", role: "Speech Therapist", bio: "Ms. Muskan Zuberi is the Speech Therapist at The Willow Village, supporting children with compassionate, individualized care.", image: "", initials: "MZ" },
   ];
 
-  const [founder, ...members] = team;
+  const [director, founder, ...members] = team;
+
+  const renderCard = (member: (typeof team)[number]) => (
+    <div key={member.name} className="card-lift bg-white rounded-[2rem] p-6 shadow-lg border border-[#E4DCC6] hover:shadow-xl transition-shadow">
+      {member.image ? (
+        <div className="img-zoom rounded-3xl mb-5">
+          <img src={member.image} alt={member.name} loading="lazy" decoding="async" className="w-full aspect-[4/5] object-cover" />
+        </div>
+      ) : (
+        <div className="w-full aspect-[4/5] rounded-3xl mb-5 bg-gradient-to-br from-[#EDF2E1] to-[#E4DCC6] flex items-center justify-center">
+          <span className="text-6xl font-bold text-[#4E6327]">{member.initials ?? ""}</span>
+        </div>
+      )}
+      <h3 className="text-lg font-bold text-[#4E6327]">{member.name}</h3>
+      <p className="inline-block bg-[#F7F4EC] border border-[#E4DCC6] text-[#A67C52] text-xs font-bold px-3 py-1 rounded-full mt-1.5 mb-3">{member.role}</p>
+      <p className="text-gray-600 text-sm leading-relaxed">{member.bio}</p>
+    </div>
+  );
 
   return (
     <div className="pt-[72px] min-h-screen bg-[#F7F4EC]">
@@ -87,6 +105,11 @@ export function OurTeam() {
         subtitle="Passionate professionals dedicated to every child's growth"
       />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        {/* Director — first in the hierarchy */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+          {renderCard(director)}
+        </div>
+
         {/* Featured founder card */}
         <div className="bg-white rounded-[2.5rem] shadow-xl border border-[#E4DCC6] overflow-hidden grid grid-cols-1 md:grid-cols-[0.85fr_1.15fr] mb-10">
           <div className="img-zoom relative min-h-[320px]">
@@ -101,22 +124,7 @@ export function OurTeam() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {members.map((member) => (
-            <div key={member.name} className="card-lift bg-white rounded-[2rem] p-6 shadow-lg border border-[#E4DCC6] hover:shadow-xl transition-shadow">
-              {member.image ? (
-                <div className="img-zoom rounded-3xl mb-5">
-                  <img src={member.image} alt={member.name} loading="lazy" decoding="async" className="w-full aspect-[4/5] object-cover" />
-                </div>
-              ) : (
-                <div className="w-full aspect-[4/5] rounded-3xl mb-5 bg-gradient-to-br from-[#EDF2E1] to-[#E4DCC6] flex items-center justify-center">
-                  <span className="text-6xl font-bold text-[#4E6327]">{member.initials ?? ""}</span>
-                </div>
-              )}
-              <h3 className="text-lg font-bold text-[#4E6327]">{member.name}</h3>
-              <p className="inline-block bg-[#F7F4EC] border border-[#E4DCC6] text-[#A67C52] text-xs font-bold px-3 py-1 rounded-full mt-1.5 mb-3">{member.role}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">{member.bio}</p>
-            </div>
-          ))}
+          {members.map((member) => renderCard(member))}
         </div>
 
         <div className="mt-14 relative overflow-hidden bg-[#2C3D1C] rounded-[2rem] p-8 md:p-10 text-center shadow-xl">
