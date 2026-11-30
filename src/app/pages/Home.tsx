@@ -121,6 +121,8 @@ const signaturePrograms = [
   {
     icon: School,
     title: "Care Bridge Initiative",
+    image: "/im12.jpeg",
+    imageAlt: "Children exploring a busy board wall in an inclusive classroom at The Willow Village",
     description: "We collaborate with mainstream schools to make classrooms more inclusive for children with special needs.",
     color: "#6FA83C",
     points: [
@@ -134,6 +136,8 @@ const signaturePrograms = [
   {
     icon: Ribbon,
     title: "Aanchal Circle",
+    image: "/aanchal-circle.jpg",
+    imageAlt: "Mothers with their babies sitting in a support circle, talking and smiling",
     description: "Inspired by a mother's protective care, this circle gives mothers a safe space for emotional support and mental health.",
     color: "#D96C7B",
     points: [
@@ -147,6 +151,8 @@ const signaturePrograms = [
   {
     icon: HandHeart,
     title: "Together We Care",
+    image: "/im10.jpeg",
+    imageAlt: "Children playing outdoors with parents at a Willow Village community session",
     description: "Our community service program provides free workshops and camps for parents who want to support and empower their children.",
     color: "#2FB3A3",
     points: [
@@ -173,24 +179,32 @@ const afterSchoolTherapies = [
   {
     icon: Brain,
     title: "Behavioral Therapy",
+    image: "/im6.jpeg",
+    imageAlt: "Young girl calmly playing with a sensory tray at The Willow Village",
     description: "Support for attention, emotional regulation, behavior routines, social skills, and confidence.",
     color: "#EF7D5C"
   },
   {
     icon: BookOpen,
     title: "Remedial Therapy",
+    image: "/im23.jpeg",
+    imageAlt: "Boy reading a picture book aloud at The Willow Village",
     description: "Academic support for reading, writing, concepts, learning gaps, and school readiness.",
     color: "#F5A623"
   },
   {
     icon: Users,
     title: "Physio Support",
+    image: "/im19.jpeg",
+    imageAlt: "Boy balancing inside a painted tyre during a movement activity at The Willow Village",
     description: "Movement-based support that helps children improve strength, posture, balance, and coordination.",
     color: "#45A5C9"
   },
   {
     icon: Heart,
     title: "Speech Therapy",
+    image: "/im15.jpeg",
+    imageAlt: "Therapist using a puppet to engage children in a speech session at The Willow Village",
     description: "Language, communication, articulation, expression, and confidence-building support.",
     color: "#2FB3A3"
   }
@@ -497,6 +511,13 @@ export function Home() {
                 viewport={{ once: true }}
                 className="card-lift bg-white rounded-[2rem] shadow-xl overflow-hidden border border-[#E4DCC6] hover:shadow-2xl transition-all flex flex-col"
               >
+                <img
+                  src={program.image}
+                  alt={program.imageAlt}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-48 object-cover"
+                />
                 <div className="p-7 text-white" style={{ backgroundColor: program.color }}>
                   <program.icon className="w-10 h-10 mb-4" />
                   <h3 className="text-2xl font-bold leading-tight">{program.title}</h3>
@@ -625,7 +646,14 @@ export function Home() {
                   viewport={{ once: true }}
                   className="card-lift bg-[#F7F4EC] rounded-3xl p-6 border border-[#E4DCC6] shadow-md hover:shadow-lg transition-shadow overflow-hidden"
                 >
-                  <div aria-hidden className="h-1.5 -mx-6 -mt-6 mb-5" style={{ backgroundColor: therapy.color }} />
+                  <img
+                    src={therapy.image}
+                    alt={therapy.imageAlt}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-44 w-[calc(100%+3rem)] max-w-none -mx-6 -mt-6 object-cover"
+                  />
+                  <div aria-hidden className="h-1.5 -mx-6 mb-5" style={{ backgroundColor: therapy.color }} />
                   <div
                     className="w-14 h-14 rounded-2xl flex items-center justify-center mb-4"
                     style={{ backgroundColor: `${therapy.color}20` }}
