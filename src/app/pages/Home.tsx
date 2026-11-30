@@ -202,24 +202,28 @@ const quickFacts = [
     color: "#6FA83C",
     title: "Montessori Program",
     text: "Child-led learning for ages 2.5–6 years",
+    link: "/programs",
   },
   {
     icon: Users,
     color: "#45A5C9",
     title: "Admissions Open",
     text: "Children aged 2.5 to 15 years",
+    link: "/admissions",
   },
   {
     icon: Brain,
     color: "#EF7D5C",
     title: "Therapy & Support Services",
     text: "Speech, Occupational, Behaviour & Remedial Therapy",
+    link: "/therapy",
   },
   {
     icon: Clock,
     color: "#F5A623",
     title: "School Hours",
     text: "Monday - Friday: 9:00 AM - 9:00 PM",
+    link: "/contact",
   },
 ];
 
@@ -299,14 +303,23 @@ export function Home() {
             <ArrowRight className="w-4 h-4" />
           </Link>
           {currentSlide.secondaryButton && currentSlide.secondaryLink && (
-            <a
-              href={currentSlide.secondaryLink}
-              target={currentSlide.secondaryLink.startsWith("mailto") ? "_blank" : undefined}
-              rel="noreferrer"
-              className="inline-block whitespace-nowrap rounded-full border-2 border-white bg-white/10 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#4E6327] sm:px-9 sm:py-4 sm:text-base"
-            >
-              {currentSlide.secondaryButton}
-            </a>
+            currentSlide.secondaryLink.startsWith("mailto") ? (
+              <a
+                href={currentSlide.secondaryLink}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-block whitespace-nowrap rounded-full border-2 border-white bg-white/10 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#4E6327] sm:px-9 sm:py-4 sm:text-base"
+              >
+                {currentSlide.secondaryButton}
+              </a>
+            ) : (
+              <Link
+                to={currentSlide.secondaryLink}
+                className="inline-block whitespace-nowrap rounded-full border-2 border-white bg-white/10 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#4E6327] sm:px-9 sm:py-4 sm:text-base"
+              >
+                {currentSlide.secondaryButton}
+              </Link>
+            )
           )}
         </div>
       </div>
@@ -319,9 +332,10 @@ export function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 -mt-12">
             {quickFacts.map((fact) => (
-              <div
+              <Link
                 key={fact.title}
-                className="card-lift bg-white rounded-3xl shadow-xl border border-[#E4DCC6] p-6 flex items-start gap-4"
+                to={fact.link}
+                className="card-lift block bg-white rounded-3xl shadow-xl border border-[#E4DCC6] p-6 flex items-start gap-4"
               >
                 <div
                   className="w-12 h-12 shrink-0 rounded-2xl flex items-center justify-center"
@@ -333,7 +347,7 @@ export function Home() {
                   <h3 className="font-bold text-[#4E6327] leading-snug">{fact.title}</h3>
                   <p className="text-sm text-gray-600 leading-relaxed mt-1">{fact.text}</p>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
@@ -582,6 +596,13 @@ export function Home() {
             >
               <div aria-hidden className="pattern-dots absolute inset-0 opacity-40" />
               <div className="relative">
+                <img
+                  src="/im13.jpeg"
+                  alt="Therapist guiding a child in a one-on-one therapy session at The Willow Village"
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-52 sm:h-64 object-cover rounded-2xl mb-6 shadow-lg"
+                />
                 <Sparkles className="w-14 h-14 mb-6" />
                 <h3 className="text-3xl font-bold mb-5">Care Beyond School Hours</h3>
                 <p className="text-white/90 leading-relaxed text-lg mb-6">
