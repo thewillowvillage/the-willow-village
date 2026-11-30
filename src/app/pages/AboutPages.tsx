@@ -66,7 +66,7 @@ export function OurStory() {
 
 export function OurTeam() {
   const team: { name: string; role: string; bio: string; image: string; initials?: string }[] = [
-    { name: "Shahzad Akhter", role: "Director", bio: "", image: "", initials: "SA" },
+    { name: "Shahzad Akhter", role: "Director", bio: "", image: "/shahzad-akhter.webp", initials: "SA" },
     { name: "Ms. Urooj Shahzad", role: "CEO & Founder", bio: "Ms. Urooj Shahzad is the CEO and Founder of The Willow Village. Through her vision and leadership, she has built a compassionate, inclusive, and child-centered environment focused on development, independence, and well-being.", image: "/urooj-shahzad.jpg" },
     { name: "Ms. Urooj Anees", role: "Administrative Officer", bio: "Ms. Urooj Anees supports employee coordination, recruitment, staff support, and smooth workplace operations, and also serves as a remedial therapist and Academic Coordinator. Her people-focused approach helps maintain a positive and professional work environment.", image: "/hr-msurooj.webp" },
     { name: "Ms. Amna Qamar", role: "Clinical/Therapy Coordinator", bio: "Ms. Amna Qamar supports children’s emotional, behavioural, and social development through a compassionate and individualized approach that builds confidence and essential life skills.", image: "/msamnaqamar.webp" },
